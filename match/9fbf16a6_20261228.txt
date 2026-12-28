@@ -1,0 +1,189 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 9fbf16a6-4178-4aab-b9b7-56da3eb9fee3
+开始时间 : 2026-12-28T05:58:14
+结束时间 : 2026-12-28T06:05:34
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Ogimus  vs  我方 cureall
+我的套牌 : 2-destroy kill his VD
+掷骰先后 : 敌方=12, 我方=17 -> 我方先手 | 我方调度次数: 0
+我方起手 : Forest, Prismatic Vista, Glissa Sunslayer, The Meathook Massacre, Morbid Opportunist, Go for the Throat, Swamp
+我方牌表 : (60张) 2x Aclazotz, Deepest Betrayal // Temple of the Dead, 1x Assassin's Trophy, 2x Blooming Marsh, 1x Boseiju, Who Endures, 2x Cavern of Souls, 2x Deathcap Glade, 4x Deep-Cavern Bat, 4x Fatal Push, 2x Forest, 3x Glissa Sunslayer, 2x Go for the Throat, 2x Llanowar Wastes, 2x Mirrex, 2x Morbid Opportunist, 2x Outland Liberator // Frenzied Trapbreaker, 1x Path of Peril, 2x Prismatic Vista, 2x Sheoldred's Edict, 4x Sheoldred, the Apocalypse, 8x Swamp, 1x Takenuma, Abandoned Mire, 2x Tear Asunder, 2x The Meathook Massacre, 2x Thoughtseize, 2x Tyvar's Stand, 1x Virtue of Persistence // Locthwain Scorn
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 维持] 敌方 Leyline of Abundance: 手牌 -> 战场 (Put)
+[T1 主2] 我方 下地: Swamp
+
+--- Turn 2 [敌方 Ogimus] ---
+[T2 主1] 敌方 下地: Snow-Covered Forest
+[T2 主1] 敌方 施放: Elvish Mystic
+[T2 主1] 敌方 结算进场: Elvish Mystic
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Glissa Sunslayer
+[T3 主1] 我方 下地: Forest
+
+--- Turn 4 [敌方 Ogimus] ---
+[T4 主1] 敌方 下地: Snow-Covered Forest
+[T4 主1] 敌方 施放: Elvish Warmaster
+[T4 主1] 敌方 结算进场: Elvish Warmaster
+[T4 主1] 敌方 施放: Llanowar Elves
+[T4 主1] 我方 施放: Go for the Throat
+[T4 主1] 敌方 的 Elvish Warmaster 被消灭进坟场 [来自 Go for the Throat]
+[T4 主1] 我方 结算进坟场: Go for the Throat
+[T4 主1] 敌方 结算进场: Llanowar Elves
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Go for the Throat
+[T5 主1] 我方 下地: Prismatic Vista
+[T5 主1] 我方 Swamp: 牌库 -> 战场 (Put)
+[T5 主1] 我方 洗牌库 [来自 Prismatic Vista]
+[T5 主1] 我方 施放: The Meathook Massacre
+[T5 主1] 我方 施放选项: ChooseX
+[T5 主1] 我方 结算进场: The Meathook Massacre
+[T5 主1] 我方 异能结算: The Meathook Massacre
+[T5 主1] 敌方 的 Elvish Mystic 防御力归零进坟场
+[T5 主1] 敌方 的 Llanowar Elves 防御力归零进坟场
+[T5 主1] 我方 异能结算: The Meathook Massacre
+[T5 主1] 生命变化: 我方 20 -> 21 (+1) [来自 The Meathook Massacre]
+
+--- Turn 6 [敌方 Ogimus] ---
+[T6 主1] 敌方 施放: Dwynen's Elite
+[T6 主1] 敌方 结算进场: Dwynen's Elite
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Assassin's Trophy
+[T7 主1] 我方 施放: Glissa Sunslayer
+[T7 主1] 我方 结算进场: Glissa Sunslayer
+
+--- Turn 8 [敌方 Ogimus] ---
+[T8 主1] 敌方 下地: Snow-Covered Forest
+[T8 主1] 敌方 施放: Elvish Archdruid
+[T8 主1] 敌方 结算进场: Elvish Archdruid
+[T8 先攻伤害] 伤害: Glissa Sunslayer 对 Dwynen's Elite 造成 3 点伤害
+[T8 先攻伤害] 敌方 的 Dwynen's Elite 致命伤害死亡进坟场
+[T8 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T8 先攻伤害] 生命变化: 我方 21 -> 22 (+1) [来自 The Meathook Massacre]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Outland Liberator // Frenzied Trapbreaker
+[T9 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Ogimus 造成 3 点伤害
+[T9 先攻伤害] 生命变化: 敌方 20 -> 17 (-3) [来自 Glissa Sunslayer]
+[T9 先攻伤害] 我方 施放选项: 模式选择 (ability#143570)
+[T9 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T9 先攻伤害] 敌方 的 Leyline of Abundance 被消灭进坟场 [来自 Glissa Sunslayer]
+
+--- Turn 10 [敌方 Ogimus] ---
+[T10 主1] 敌方 施放: Collected Company
+[T10 主1] 敌方 Llanowar Elves: 牌库 -> 战场 (Put) [来自 Collected Company]
+[T10 主1] 敌方 Imperious Perfect: 牌库 -> 战场 (Put) [来自 Collected Company]
+[T10 主1] 敌方 结算进坟场: Collected Company
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Deathcap Glade
+[T11 主1] 我方 下地: Deathcap Glade
+[T11 主1] 我方 施放: Morbid Opportunist
+[T11 主1] 我方 结算进场: Morbid Opportunist
+[T11 先攻伤害] 伤害: Glissa Sunslayer 对 Llanowar Elves 造成 1 点伤害
+[T11 先攻伤害] 伤害: Glissa Sunslayer 对 Imperious Perfect 造成 2 点伤害
+[T11 先攻伤害] 敌方 的 Llanowar Elves 死触死亡进坟场
+[T11 先攻伤害] 敌方 的 Imperious Perfect 死触死亡进坟场
+[T11 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T11 先攻伤害] 生命变化: 我方 22 -> 23 (+1) [来自 The Meathook Massacre]
+[T11 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T11 先攻伤害] 生命变化: 我方 23 -> 24 (+1) [来自 The Meathook Massacre]
+[T11 先攻伤害] 我方 异能结算: Morbid Opportunist
+[T11 先攻伤害] 我方 抓牌: Deep-Cavern Bat [来自 Morbid Opportunist]
+
+--- Turn 12 [敌方 Ogimus] ---
+[T12 主1] 敌方 施放: Elvish Archdruid
+[T12 主1] 敌方 结算进场: Elvish Archdruid
+[T12 主1] 敌方 施放: Dwynen's Elite
+[T12 主1] 敌方 结算进场: Dwynen's Elite
+[T12 主1] 敌方 异能结算: Dwynen's Elite
+[T12 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 3/3] [来自 Dwynen's Elite]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Tyvar's Stand
+[T13 主1] 我方 施放: Deep-Cavern Bat
+[T13 主1] 我方 结算进场: Deep-Cavern Bat
+[T13 主1] 我方 异能结算: Deep-Cavern Bat
+[T13 主1] 敌方 的 Imperious Perfect 从手牌被放逐 [来自 Deep-Cavern Bat]
+[T13 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Ogimus 造成 3 点伤害
+[T13 先攻伤害] 生命变化: 敌方 17 -> 14 (-3) [来自 Glissa Sunslayer]
+[T13 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T13 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T13 先攻伤害] 我方 抓牌: Morbid Opportunist [来自 Glissa Sunslayer]
+[T13 先攻伤害] 生命变化: 我方 24 -> 23 (-1) [来自 Glissa Sunslayer]
+
+--- Turn 14 [敌方 Ogimus] ---
+[T14 主1] 敌方 下地: Snow-Covered Forest
+[T14 宣告攻击] 我方 施放: Go for the Throat
+[T14 宣告攻击] 敌方 的 Elvish Archdruid 被消灭进坟场 [来自 Go for the Throat]
+[T14 宣告攻击] 我方 结算进坟场: Go for the Throat
+[T14 宣告攻击] 我方 异能结算: The Meathook Massacre
+[T14 宣告攻击] 生命变化: 我方 23 -> 24 (+1) [来自 The Meathook Massacre]
+[T14 宣告攻击] 我方 异能结算: Morbid Opportunist
+[T14 宣告攻击] 我方 抓牌: Aclazotz, Deepest Betrayal // Temple of the Dead [来自 Morbid Opportunist]
+[T14 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 2/2] 对 Morbid Opportunist 造成 2 点伤害
+[T14 战斗伤害] 伤害: Morbid Opportunist 对 Token [G, 生物, Elf Warrior, 2/2] 造成 1 点伤害
+[T14 战斗伤害] 伤害: Elvish Archdruid 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 3 点伤害
+[T14 战斗伤害] 生命变化: 我方 24 -> 19 (-5) [来自 Elvish Archdruid]
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Forest
+[T15 主1] 我方 下地: Forest
+[T15 主1] 我方 施放: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T15 主1] 我方 结算进场: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T15 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Ogimus 造成 3 点伤害
+[T15 先攻伤害] 生命变化: 敌方 14 -> 11 (-3) [来自 Glissa Sunslayer]
+[T15 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T15 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T15 先攻伤害] 我方 抓牌: Glissa Sunslayer
+[T15 先攻伤害] 生命变化: 我方 19 -> 18 (-1) [来自 Glissa Sunslayer]
+[T15 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Ogimus 造成 1 点伤害
+[T15 战斗伤害] 生命变化: 敌方 11 -> 10 (-1) [来自 Deep-Cavern Bat]
+[T15 战斗伤害] 生命变化: 我方 18 -> 19 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 16 [敌方 Ogimus] ---
+[T16 主1] 敌方 下地: Snow-Covered Forest
+
+--- Turn 17 [我方 cureall] ---
+[T17 抓牌] 我方 抓牌: Thoughtseize
+[T17 主1] 我方 施放: Morbid Opportunist
+[T17 主1] 我方 结算进场: Morbid Opportunist
+[T17 宣告攻击] 我方 异能结算: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T17 宣告攻击] 我方 抓牌: Llanowar Wastes [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T17 先攻伤害] 伤害: Glissa Sunslayer 对 Elvish Archdruid 造成 1 点伤害
+[T17 先攻伤害] 伤害: Glissa Sunslayer 对 Dwynen's Elite 造成 1 点伤害
+[T17 先攻伤害] 伤害: Glissa Sunslayer 对 Token [G, 生物, Elf Warrior, 2/2] 造成 1 点伤害
+[T17 先攻伤害] 敌方 的 Elvish Archdruid 死触死亡进坟场
+[T17 先攻伤害] 敌方 的 Dwynen's Elite 死触死亡进坟场
+[T17 先攻伤害] 敌方 的 Token [G, 生物, Elf Warrior, 2/2] 死触死亡进坟场
+[T17 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T17 先攻伤害] 生命变化: 我方 19 -> 20 (+1) [来自 The Meathook Massacre]
+[T17 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T17 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 The Meathook Massacre]
+[T17 先攻伤害] 我方 异能结算: The Meathook Massacre
+[T17 先攻伤害] 生命变化: 我方 21 -> 22 (+1) [来自 The Meathook Massacre]
+[T17 先攻伤害] 我方 异能结算: Morbid Opportunist
+[T17 先攻伤害] 我方 抓牌: Sheoldred, the Apocalypse [来自 Morbid Opportunist]
+[T17 先攻伤害] 我方 异能结算: Morbid Opportunist
+[T17 先攻伤害] 我方 抓牌: Path of Peril [来自 Morbid Opportunist]
+[T17 战斗伤害] 伤害: Aclazotz, Deepest Betrayal // Temple of the Dead 对 敌方 Ogimus 造成 4 点伤害
+[T17 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Ogimus 造成 1 点伤害
+[T17 战斗伤害] 生命变化: 敌方 10 -> 5 (-5) [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T17 战斗伤害] 生命变化: 我方 22 -> 27 (+5) [来自 Deep-Cavern Bat]
+[T17 主2] 我方 下地: Llanowar Wastes
+
+--- Turn 18 [敌方 Ogimus] ---
+[T18 维持] 我方 弃牌: Glissa Sunslayer
+[T18 主1] 敌方 施放: Collected Company
+[T18 主1] 敌方 Leaf-Crowned Visionary: 牌库 -> 战场 (Put) [来自 Collected Company]
+[T18 主1] 敌方 Elvish Mystic: 牌库 -> 战场 (Put) [来自 Collected Company]
+[T18 主1] 敌方 结算进坟场: Collected Company
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 18 ===

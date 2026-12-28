@@ -1,0 +1,129 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 474dd76a-02e3-492b-8475-3436508ec171
+开始时间 : 2026-12-28T05:19:14
+结束时间 : 2026-12-28T05:24:22
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 kolorin  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=18, 我方=1 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Delney, Streetwise Lookout, Duty Beyond Death, Sheltered by Ghosts, Brushland, Reprieve, Gala Greeters, Plains
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 kolorin] ---
+[T1 主1] 敌方 下地: Mountain
+[T1 主1] 敌方 施放: Fervent Champion
+[T1 主1] 敌方 结算进场: Fervent Champion
+[T1 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 1 点伤害
+[T1 先攻伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Fervent Champion]
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Gala Greeters
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Haliya, Guided by Light
+[T2 主1] 我方 结算进场: Haliya, Guided by Light
+[T2 主1] 我方 异能结算: Haliya, Guided by Light
+[T2 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T2 结束] 我方 异能结算: Haliya, Guided by Light
+[T2 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 3 [敌方 kolorin] ---
+[T3 主1] 敌方 下地: Mountain
+[T3 主1] 敌方 施放: Fervent Champion
+[T3 主1] 敌方 结算进场: Fervent Champion
+[T3 宣告攻击] 敌方 异能结算: Fervent Champion
+[T3 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T3 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T3 先攻伤害] 生命变化: 我方 20 -> 16 (-4) [来自 Fervent Champion]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Brushland
+[T4 主1] 我方 施放: Gala Greeters
+[T4 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T4 主1] 生命变化: 我方 16 -> 15 (-1) [来自 Brushland]
+[T4 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 5 [敌方 kolorin] ---
+[T5 主1] 敌方 下地: Castle Embereth
+[T5 主1] 敌方 施放: Robber of the Rich
+[T5 主1] 敌方 结算进场: Robber of the Rich
+[T5 宣告攻击] 敌方 异能结算: Fervent Champion
+[T5 宣告攻击] 敌方 异能结算: Robber of the Rich
+[T5 宣告攻击] 我方 的 Brushland 从牌库被放逐 [来自 Robber of the Rich]
+[T5 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T5 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T5 先攻伤害] 生命变化: 我方 15 -> 11 (-4) [来自 Fervent Champion]
+[T5 战斗伤害] 伤害: Robber of the Rich 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 我方 11 -> 9 (-2) [来自 Robber of the Rich]
+[T5 主2] 敌方 施放: Scorch Spitter
+[T5 主2] 敌方 结算进场: Scorch Spitter
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Reprieve
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Delney, Streetwise Lookout
+[T6 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T6 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T6 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 指示物: Gala Greeters +1 指示物#1
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 生命变化: 我方 9 -> 11 (+2) [来自 Gala Greeters]
+
+--- Turn 7 [敌方 kolorin] ---
+[T7 主1] 敌方 下地: Ramunap Ruins
+[T7 主1] 敌方 施放: Anax, Hardened in the Forge
+[T7 主1] 敌方 结算进场: Anax, Hardened in the Forge
+[T7 宣告攻击] 敌方 异能结算: Fervent Champion
+[T7 宣告攻击] 敌方 异能结算: Robber of the Rich
+[T7 宣告攻击] 我方 的 Razorverge Thicket 从牌库被放逐 [来自 Robber of the Rich]
+[T7 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T7 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 2 点伤害
+[T7 先攻伤害] 生命变化: 我方 11 -> 7 (-4) [来自 Fervent Champion]
+[T7 战斗伤害] 伤害: Robber of the Rich 对 Delney, Streetwise Lookout 造成 2 点伤害
+[T7 战斗伤害] 伤害: Delney, Streetwise Lookout 对 Robber of the Rich 造成 2 点伤害
+[T7 战斗伤害] 敌方 的 Robber of the Rich 致命伤害死亡进坟场
+[T7 战斗伤害] 我方 的 Delney, Streetwise Lookout 致命伤害死亡进坟场
+[T7 战斗伤害] 敌方 异能结算: Anax, Hardened in the Forge
+[T7 战斗伤害] 敌方 派出衍生物: Token [R, 生物, Satyr, 1/1] [来自 Anax, Hardened in the Forge]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Soul Warden
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T8 主1] 我方 异能结算: Gala Greeters
+[T8 主1] 生命变化: 我方 7 -> 9 (+2) [来自 Gala Greeters]
+[T8 主1] 我方 施放: Sheltered by Ghosts
+[T8 主1] 我方 结算进场: Sheltered by Ghosts
+[T8 主1] 贴附: Sheltered by Ghosts -> Gala Greeters
+[T8 主1] 我方 异能结算: Sheltered by Ghosts
+[T8 主1] 敌方 的 Anax, Hardened in the Forge 从战场被放逐 [来自 Sheltered by Ghosts]
+
+--- Turn 9 [敌方 kolorin] ---
+[T9 宣告攻击] 敌方 异能结算: Fervent Champion
+[T9 宣告攻击] 敌方 异能结算: Scorch Spitter
+[T9 宣告攻击] 伤害: Scorch Spitter 对 我方 cureall 造成 1 点伤害
+[T9 宣告攻击] 生命变化: 我方 9 -> 8 (-1) [来自 Scorch Spitter]
+[T9 宣告阻挡] 敌方 异能结算: Castle Embereth
+[T9 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 3 点伤害
+[T9 先攻伤害] 伤害: Fervent Champion 对 我方 cureall 造成 3 点伤害
+[T9 先攻伤害] 生命变化: 我方 8 -> 2 (-6) [来自 Fervent Champion]
+[T9 战斗伤害] 伤害: Scorch Spitter 对 Gala Greeters 造成 2 点伤害
+[T9 战斗伤害] 伤害: Gala Greeters 对 Scorch Spitter 造成 3 点伤害
+[T9 战斗伤害] 伤害: Token [R, 生物, Satyr, 2/1] 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 我方 的 Gala Greeters 致命伤害死亡进坟场
+[T9 战斗伤害] 敌方 的 Scorch Spitter 致命伤害死亡进坟场
+[T9 战斗伤害] 我方 的灵气 Sheltered by Ghosts 脱落进坟场
+[T9 战斗伤害] 敌方 的 Anax, Hardened in the Forge 从放逐区回到战场 [来自 Sheltered by Ghosts]
+[T9 战斗伤害] 生命变化: 我方 2 -> 3 (+1) [来自 Gala Greeters]
+[T9 战斗伤害] 我方 异能结算: Soul Warden
+[T9 战斗伤害] 生命变化: 我方 3 -> 4 (+1) [来自 Soul Warden]
+[T9 主2] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 kolorin 获胜 (Concede) | 总回合(半回合): 9 ===

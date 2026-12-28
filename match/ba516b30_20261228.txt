@@ -1,0 +1,95 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : ba516b30-63a8-423d-9cc5-1e8a1b520cf1
+开始时间 : 2026-12-28T05:29:15
+结束时间 : 2026-12-28T05:32:32
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Architector
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=5, 敌方=11 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Brushland, Mirrex, Delney, Streetwise Lookout, Patriar's Humiliation, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Plains, Duty Beyond Death
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Architector] ---
+[T1 主1] 敌方 下地: Swamp
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Duty Beyond Death
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Soul Warden
+[T2 主1] 我方 结算进场: Soul Warden
+[T2 战斗开始] 敌方 施放: Fatal Push
+[T2 战斗开始] 我方 的 Soul Warden 被消灭进坟场 [来自 Fatal Push]
+[T2 战斗开始] 敌方 结算进坟场: Fatal Push
+
+--- Turn 3 [敌方 Architector] ---
+[T3 主1] 敌方 下地: Blood Crypt
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Razorverge Thicket
+[T4 主1] 我方 下地: Razorverge Thicket
+[T4 主1] 我方 施放: Essence Channeler
+[T4 主1] 我方 结算进场: Essence Channeler
+
+--- Turn 5 [敌方 Architector] ---
+[T5 主1] 敌方 下地: Blood Crypt
+[T5 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T5 主1] 敌方 施放: Fiery Temper
+[T5 主1] 伤害: Fiery Temper 对 Essence Channeler 造成 3 点伤害
+[T5 主1] 敌方 结算进坟场: Fiery Temper
+[T5 主1] 我方 的 Essence Channeler 致命伤害死亡进坟场
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Brushland
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 7 [敌方 Architector] ---
+[T7 主1] 敌方 下地: Voldaren Estate
+[T7 主1] 敌方 施放: Indulgent Aristocrat
+[T7 主1] 敌方 结算进场: Indulgent Aristocrat
+[T7 主1] 敌方 施放: Cordial Vampire
+[T7 主1] 敌方 结算进场: Cordial Vampire
+[T7 主1] 敌方 施放: Markov Baron
+[T7 主1] 敌方 结算进场: Markov Baron
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Brushland
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 9 [敌方 Architector] ---
+[T9 主1] 敌方 施放: Bloodghast
+[T9 主1] 敌方 结算进场: Bloodghast
+[T9 宣告阻挡] 敌方 牺牲: Bloodghast [来自 Indulgent Aristocrat]
+[T9 宣告阻挡] 敌方 异能结算: Cordial Vampire
+[T9 宣告阻挡] 指示物: Indulgent Aristocrat +1 指示物#1
+[T9 宣告阻挡] 指示物: Cordial Vampire +1 指示物#1
+[T9 宣告阻挡] 指示物: Markov Baron +1 指示物#1
+[T9 宣告阻挡] 敌方 异能结算: Indulgent Aristocrat
+[T9 宣告阻挡] 指示物: Indulgent Aristocrat +1 指示物#1
+[T9 宣告阻挡] 指示物: Cordial Vampire +1 指示物#1
+[T9 宣告阻挡] 指示物: Markov Baron +1 指示物#1
+[T9 战斗伤害] 伤害: Cordial Vampire 对 我方 cureall 造成 4 点伤害
+[T9 战斗伤害] 伤害: Markov Baron 对 我方 cureall 造成 4 点伤害
+[T9 战斗伤害] 伤害: Indulgent Aristocrat 对 我方 cureall 造成 4 点伤害
+[T9 战斗伤害] 生命变化: 我方 22 -> 10 (-12) [来自 Cordial Vampire]
+[T9 战斗伤害] 生命变化: 敌方 18 -> 26 (+8) [来自 Indulgent Aristocrat]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Plains
+[T10 主1] 我方 下地: Brushland
+[T10 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Architector 获胜 (Concede) | 总回合(半回合): 10 ===

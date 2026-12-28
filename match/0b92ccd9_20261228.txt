@@ -1,0 +1,418 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 0b92ccd9-cf67-4519-bd99-c037583e2440
+开始时间 : 2026-12-28T04:29:34
+结束时间 : 2026-12-28T04:45:01
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Zekofred  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=2, 我方=14 -> 我方先手 | 我方调度次数: 0
+我方起手 : Plains, Ocelot Pride, Overgrown Farmland, Brushland, Soul Warden, Skrelv, Defector Mite, Reprieve
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Skrelv, Defector Mite
+[T1 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 2 [敌方 Zekofred] ---
+[T2 主1] 敌方 下地: Snow-Covered Mountain
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Plains
+[T3 主1] 我方 下地: Brushland
+[T3 主1] 我方 施放: Soul Warden
+[T3 主1] 敌方 施放: Unknown#84177 [R, 瞬间]
+[T3 主1] 伤害: Unknown#84177 [R, 瞬间] 对 Skrelv, Defector Mite 造成 2 点伤害
+[T3 主1] 敌方 结算进坟场: Unknown#84177 [R, 瞬间]
+[T3 主1] 我方 的 Skrelv, Defector Mite 致命伤害死亡进坟场
+[T3 主1] 我方 结算进场: Soul Warden
+[T3 主1] 我方 施放: Ocelot Pride
+[T3 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T3 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T3 主1] 我方 结算进场: Ocelot Pride
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Soul Warden
+[T3 结束] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+
+--- Turn 4 [敌方 Zekofred] ---
+[T4 主1] 敌方 下地: Den of the Bugbear
+[T4 主1] 敌方 施放: Hexing Squelcher
+[T4 主1] 敌方 结算进场: Hexing Squelcher
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Soul Warden
+[T5 主1] 我方 下地: Overgrown Farmland
+[T5 主1] 我方 施放: Soul Warden
+[T5 主1] 我方 结算进场: Soul Warden
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+
+--- Turn 6 [敌方 Zekofred] ---
+[T6 主1] 敌方 下地: Nykthos, Shrine to Nyx
+[T6 主1] 敌方 施放: Rundvelt Hordemaster
+[T6 主1] 敌方 结算进场: Rundvelt Hordemaster
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 施放: Legion Loyalist
+[T6 主1] 敌方 结算进场: Legion Loyalist
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T6 战斗伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
+[T6 战斗伤害] 伤害: Legion Loyalist 对 我方 cureall 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 我方 29 -> 24 (-5) [来自 Hexing Squelcher]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Razorverge Thicket
+[T7 主1] 我方 下地: Razorverge Thicket
+[T7 先攻伤害] 伤害: Ocelot Pride 对 敌方 Zekofred 造成 1 点伤害
+[T7 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T7 先攻伤害] 生命变化: 我方 24 -> 25 (+1) [来自 Ocelot Pride]
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Zekofred 造成 1 点伤害
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Zekofred 造成 1 点伤害
+[T7 战斗伤害] 生命变化: 敌方 19 -> 17 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+[T7 结束] 我方 异能结算: Ocelot Pride
+[T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T7 结束] 我方 异能结算: Soul Warden
+[T7 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T7 结束] 我方 异能结算: Soul Warden
+[T7 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T7 结束] 我方 异能结算: Soul Warden
+[T7 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T7 结束] 我方 异能结算: Soul Warden
+[T7 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+
+--- Turn 8 [敌方 Zekofred] ---
+[T8 主1] 敌方 下地: Fabled Passage
+[T8 主1] 敌方 牺牲: Fabled Passage
+[T8 主1] 敌方 异能结算: Fabled Passage
+[T8 主1] 敌方 Snow-Covered Mountain: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T8 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T8 主1] 敌方 施放: Conspicuous Snoop
+[T8 主1] 敌方 结算进场: Conspicuous Snoop
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T8 宣告攻击] 敌方 异能结算: Legion Loyalist
+[T8 先攻伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
+[T8 先攻伤害] 伤害: Rundvelt Hordemaster 对 我方 cureall 造成 1 点伤害
+[T8 先攻伤害] 伤害: Legion Loyalist 对 我方 cureall 造成 2 点伤害
+[T8 先攻伤害] 生命变化: 我方 31 -> 25 (-6) [来自 Hexing Squelcher]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Plains
+[T9 主1] 我方 下地: Plains
+
+--- Turn 10 [敌方 Zekofred] ---
+[T10 抓牌] 敌方 抓 1 张牌
+[T10 抓牌] 展示卡牌 (敌方): [General Kreat, the Boltbringer]
+[T10 主1] 敌方 施放: General Kreat, the Boltbringer
+[T10 主1] 敌方 结算进场: General Kreat, the Boltbringer
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T10 宣告攻击] 敌方 异能结算: General Kreat, the Boltbringer
+[T10 宣告攻击] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 General Kreat, the Boltbringer]
+[T10 宣告攻击] 我方 异能结算: Soul Warden
+[T10 宣告攻击] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T10 宣告攻击] 我方 异能结算: Soul Warden
+[T10 宣告攻击] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T10 宣告攻击] 敌方 异能结算: General Kreat, the Boltbringer
+[T10 宣告攻击] 伤害: General Kreat, the Boltbringer 对 我方 cureall 造成 1 点伤害
+[T10 宣告攻击] 生命变化: 我方 29 -> 28 (-1) [来自 General Kreat, the Boltbringer]
+[T10 宣告攻击] 敌方 异能结算: Legion Loyalist
+[T10 先攻伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
+[T10 先攻伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T10 先攻伤害] 伤害: Conspicuous Snoop 对 我方 cureall 造成 3 点伤害
+[T10 先攻伤害] 伤害: Legion Loyalist 对 我方 cureall 造成 2 点伤害
+[T10 先攻伤害] 生命变化: 我方 28 -> 18 (-10) [来自 Hexing Squelcher]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Plains
+[T11 主1] 我方 下地: Plains
+
+--- Turn 12 [敌方 Zekofred] ---
+[T12 抓牌] 敌方 抓 1 张牌
+[T12 抓牌] 展示卡牌 (敌方): [Cavern of Souls]
+[T12 主1] 敌方 下地: Cavern of Souls
+[T12 主1] 敌方 施放: Howlsquad Heavy
+[T12 主1] 敌方 结算进场: Howlsquad Heavy
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T12 主1] 敌方 异能结算: General Kreat, the Boltbringer
+[T12 主1] 伤害: General Kreat, the Boltbringer 对 我方 cureall 造成 1 点伤害
+[T12 主1] 生命变化: 我方 20 -> 19 (-1) [来自 General Kreat, the Boltbringer]
+[T12 主1] 敌方 异能结算: 触发源(Unknown#96296)
+[T12 主1] 敌方 施放: Krenko, Mob Boss
+[T12 主1] 我方 施放: Reprieve
+[T12 主1] 敌方 的 Krenko, Mob Boss 从堆叠回到手牌 [来自 Reprieve]
+[T12 主1] 我方 抓牌: Duty Beyond Death [来自 Reprieve]
+[T12 主1] 我方 结算进坟场: Reprieve
+[T12 主1] 展示卡牌 (敌方): [Krenko, Mob Boss]
+[T12 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T12 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
+[T12 战斗开始] 我方 异能结算: Soul Warden
+[T12 战斗开始] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T12 战斗开始] 我方 异能结算: Soul Warden
+[T12 战斗开始] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T12 战斗开始] 敌方 异能结算: General Kreat, the Boltbringer
+[T12 战斗开始] 伤害: General Kreat, the Boltbringer 对 我方 cureall 造成 1 点伤害
+[T12 战斗开始] 生命变化: 我方 21 -> 20 (-1) [来自 General Kreat, the Boltbringer]
+[T12 宣告攻击] 敌方 异能结算: General Kreat, the Boltbringer
+[T12 宣告攻击] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 General Kreat, the Boltbringer]
+[T12 宣告攻击] 我方 异能结算: Soul Warden
+[T12 宣告攻击] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T12 宣告攻击] 我方 异能结算: Soul Warden
+[T12 宣告攻击] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T12 宣告攻击] 我方 施放: Duty Beyond Death
+[T12 宣告攻击] 我方 牺牲: Token [W, 生物, Cat, 1/1] [来自 Duty Beyond Death]
+[T12 宣告攻击] 指示物: Soul Warden +1 指示物#1
+[T12 宣告攻击] 指示物: Ocelot Pride +1 指示物#1
+[T12 宣告攻击] 指示物: Soul Warden +1 指示物#1
+[T12 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T12 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T12 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T12 宣告攻击] 我方 结算进坟场: Duty Beyond Death
+[T12 宣告攻击] 敌方 异能结算: General Kreat, the Boltbringer
+[T12 宣告攻击] 伤害: General Kreat, the Boltbringer 对 我方 cureall 造成 1 点伤害
+[T12 宣告攻击] 生命变化: 我方 22 -> 21 (-1) [来自 General Kreat, the Boltbringer]
+[T12 宣告攻击] 敌方 异能结算: Legion Loyalist
+[T12 先攻伤害] 伤害: Legion Loyalist 对 Ocelot Pride 造成 2 点伤害
+[T12 先攻伤害] 伤害: General Kreat, the Boltbringer 对 Soul Warden 造成 2 点伤害
+[T12 先攻伤害] 伤害: General Kreat, the Boltbringer 对 Soul Warden 造成 1 点伤害
+[T12 先攻伤害] 伤害: Ocelot Pride 对 Legion Loyalist 造成 2 点伤害
+[T12 先攻伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 先攻伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
+[T12 先攻伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 先攻伤害] 伤害: Conspicuous Snoop 对 我方 cureall 造成 3 点伤害
+[T12 先攻伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 先攻伤害] 敌方 的 Legion Loyalist 致命伤害死亡进坟场
+[T12 先攻伤害] 生命变化: 我方 21 -> 11 (-10) [来自 Ocelot Pride]
+[T12 先攻伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T12 先攻伤害] 敌方 的 Cavern of Souls 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T12 战斗伤害] 伤害: Soul Warden 对 General Kreat, the Boltbringer 造成 2 点伤害
+[T12 战斗伤害] 伤害: Soul Warden 对 General Kreat, the Boltbringer 造成 2 点伤害
+[T12 战斗伤害] 敌方 的 General Kreat, the Boltbringer 致命伤害死亡进坟场
+[T12 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T12 战斗伤害] 敌方 的 Howlsquad Heavy 从牌库被放逐 [来自 Rundvelt Hordemaster]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T13 主1] 我方 下地: Plains
+[T13 主1] 我方 施放: Haliya, Guided by Light
+[T13 主1] 我方 结算进场: Haliya, Guided by Light
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 12 -> 13 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 我方 13 -> 14 (+1) [来自 Haliya, Guided by Light]
+[T13 结束] 我方 异能结算: Ocelot Pride
+[T13 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T13 结束] 我方 异能结算: Soul Warden
+[T13 结束] 生命变化: 我方 14 -> 15 (+1) [来自 Soul Warden]
+[T13 结束] 我方 异能结算: Soul Warden
+[T13 结束] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
+[T13 结束] 我方 异能结算: Haliya, Guided by Light
+[T13 结束] 生命变化: 我方 16 -> 17 (+1) [来自 Haliya, Guided by Light]
+[T13 结束] 我方 异能结算: Soul Warden
+[T13 结束] 生命变化: 我方 17 -> 18 (+1) [来自 Soul Warden]
+[T13 结束] 我方 异能结算: Soul Warden
+[T13 结束] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
+[T13 结束] 我方 异能结算: Haliya, Guided by Light
+[T13 结束] 生命变化: 我方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T13 结束] 我方 异能结算: Haliya, Guided by Light
+[T13 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+
+--- Turn 14 [敌方 Zekofred] ---
+[T14 抓牌] 敌方 抓 1 张牌
+[T14 抓牌] 展示卡牌 (敌方): [Snow-Covered Mountain]
+[T14 主1] 敌方 下地: Snow-Covered Mountain
+[T14 主1] 敌方 施放: Howlsquad Heavy
+[T14 主1] 敌方 结算进场: Howlsquad Heavy
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T14 主1] 敌方 施放: Krenko, Mob Boss
+[T14 主1] 敌方 结算进场: Krenko, Mob Boss
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T14 主1] 敌方 异能结算: Krenko, Mob Boss
+[T14 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Krenko, Mob Boss]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 33 -> 34 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 34 -> 35 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 35 -> 36 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 38 -> 39 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 39 -> 40 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 40 -> 41 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 41 -> 42 (+1) [来自 Soul Warden]
+[T14 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T14 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
+[T14 战斗开始] 我方 异能结算: Soul Warden
+[T14 战斗开始] 生命变化: 我方 42 -> 43 (+1) [来自 Soul Warden]
+[T14 战斗开始] 我方 异能结算: Soul Warden
+[T14 战斗开始] 生命变化: 我方 43 -> 44 (+1) [来自 Soul Warden]
+[T14 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T14 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
+[T14 战斗开始] 我方 异能结算: Soul Warden
+[T14 战斗开始] 生命变化: 我方 44 -> 45 (+1) [来自 Soul Warden]
+[T14 战斗开始] 我方 异能结算: Soul Warden
+[T14 战斗开始] 生命变化: 我方 45 -> 46 (+1) [来自 Soul Warden]
+[T14 先攻伤害] 伤害: Ocelot Pride 对 Token [R, 生物, Goblin, 2/2] 造成 2 点伤害
+[T14 先攻伤害] 敌方 的 Token [R, 生物, Goblin, 2/2] 致命伤害死亡进坟场
+[T14 先攻伤害] 生命变化: 我方 46 -> 48 (+2) [来自 Ocelot Pride]
+[T14 先攻伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T14 先攻伤害] 敌方 的 Snow-Covered Mountain 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 Haliya, Guided by Light 造成 2 点伤害
+[T14 战斗伤害] 伤害: Conspicuous Snoop 对 Token [W, 生物, Cat, 2/2] 造成 2 点伤害
+[T14 战斗伤害] 伤害: Conspicuous Snoop 对 Token [W, 生物, Cat, 2/2] 造成 1 点伤害
+[T14 战斗伤害] 伤害: Howlsquad Heavy 对 Soul Warden 造成 2 点伤害
+[T14 战斗伤害] 伤害: Howlsquad Heavy 对 Token [W, 生物, Cat, 2/2] 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 Conspicuous Snoop 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Howlsquad Heavy 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 Conspicuous Snoop 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 Howlsquad Heavy 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Howlsquad Heavy 造成 1 点伤害
+[T14 战斗伤害] 伤害: Soul Warden 对 Howlsquad Heavy 造成 2 点伤害
+[T14 战斗伤害] 伤害: Haliya, Guided by Light 对 Token [R, 生物, Goblin, 2/2] 造成 3 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T14 战斗伤害] 伤害: Howlsquad Heavy 对 我方 cureall 造成 3 点伤害
+[T14 战斗伤害] 我方 的 Soul Warden 致命伤害死亡进坟场
+[T14 战斗伤害] 我方 的 Token [W, 生物, Cat, 2/2] 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Conspicuous Snoop 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Howlsquad Heavy 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 2/2] 致命伤害死亡进坟场
+[T14 战斗伤害] 生命变化: 我方 48 -> 18 (-30) [来自 Token [R, 生物, Goblin, 2/2]]
+[T14 战斗伤害] 敌方 异能结算: 触发源(Unknown#96296)
+[T14 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T14 战斗伤害] 敌方 的 Goblin Warchief 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T14 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T14 战斗伤害] 敌方 的 Snow-Covered Mountain 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T14 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T14 战斗伤害] 敌方 的 Snow-Covered Mountain 从牌库被放逐 [来自 Rundvelt Hordemaster]
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Sheltered by Ghosts
+[T15 主1] 我方 下地: Plains
+[T15 主1] 我方 施放: Sheltered by Ghosts
+[T15 主1] 我方 结算进场: Sheltered by Ghosts
+[T15 主1] 贴附: Sheltered by Ghosts -> Ocelot Pride
+[T15 主1] 敌方 异能结算: Krenko, Mob Boss
+[T15 主1] 生命变化: 我方 18 -> 16 (-2) [来自 Krenko, Mob Boss]
+[T15 主1] 我方 异能结算: Sheltered by Ghosts
+[T15 主1] 敌方 的 Krenko, Mob Boss 从战场被放逐 [来自 Sheltered by Ghosts]
+[T15 先攻伤害] 伤害: Ocelot Pride 对 敌方 Zekofred 造成 3 点伤害
+[T15 先攻伤害] 生命变化: 敌方 17 -> 14 (-3) [来自 Ocelot Pride]
+[T15 先攻伤害] 生命变化: 我方 16 -> 19 (+3) [来自 Ocelot Pride]
+[T15 结束] 我方 异能结算: Ocelot Pride
+[T15 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T15 结束] 我方 异能结算: Soul Warden
+[T15 结束] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T15 结束] 我方 异能结算: Haliya, Guided by Light
+[T15 结束] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T15 结束] 我方 异能结算: Soul Warden
+[T15 结束] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T15 结束] 我方 异能结算: Haliya, Guided by Light
+[T15 结束] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T15 结束] 我方 异能结算: Haliya, Guided by Light
+[T15 结束] 我方 抓牌: Essence Channeler [来自 Haliya, Guided by Light]
+
+--- Turn 16 [敌方 Zekofred] ---
+[T16 主1] 敌方 下地: Snow-Covered Mountain
+[T16 主1] 敌方 施放: Goblin Warchief
+[T16 主1] 敌方 结算进场: Goblin Warchief
+[T16 主1] 我方 异能结算: Soul Warden
+[T16 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T16 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T16 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
+[T16 战斗开始] 我方 异能结算: Soul Warden
+[T16 战斗开始] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T16 战斗伤害] 敌方 异能结算: 触发源(Unknown#96296)
+[T16 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T16 战斗伤害] 敌方 的 Den of the Bugbear 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T16 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T16 战斗伤害] 敌方 的 Unknown#84177 [R, 瞬间] 从牌库被放逐 [来自 Rundvelt Hordemaster]
+[T16 战斗伤害] 敌方 异能结算: Rundvelt Hordemaster
+[T16 战斗伤害] 敌方 的 Battle Cry Goblin 从牌库被放逐 [来自 Rundvelt Hordemaster]
+
+--- Turn 17 [我方 cureall] ---
+[T17 维持] 生命变化: 我方 25 -> 5 (-20)
+[T17 抓牌] 我方 抓牌: Plains
+[T17 主1] 我方 下地: Plains
+[T17 主1] 我方 施放: Essence Channeler
+[T17 主1] 我方 结算进场: Essence Channeler
+[T17 主1] 我方 异能结算: Soul Warden
+[T17 主1] 生命变化: 我方 5 -> 6 (+1) [来自 Soul Warden]
+[T17 主1] 我方 异能结算: Essence Channeler
+[T17 主1] 指示物: Essence Channeler +1 指示物#1
+[T17 主1] 我方 异能结算: Haliya, Guided by Light
+[T17 主1] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
+[T17 主1] 我方 异能结算: Essence Channeler
+[T17 主1] 指示物: Essence Channeler +1 指示物#1
+[T17 宣告攻击] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Zekofred 获胜 (Concede) | 总回合(半回合): 17 ===

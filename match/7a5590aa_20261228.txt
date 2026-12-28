@@ -1,0 +1,171 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 7a5590aa-a6e4-470b-9705-60a525f8a6e3
+开始时间 : 2026-12-28T04:24:34
+结束时间 : 2026-12-28T04:29:34
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 SirTape
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=16, 敌方=1 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Soul Warden, Ocelot Pride, Brushland, Reprieve, Mirrex, Unknown#106453 [W, 结界]
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Brushland
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T1 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 SirTape] ---
+[T2 主1] 敌方 下地: Island
+[T2 主1] 敌方 施放: Opt
+[T2 主1] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Opt]
+[T2 主1] 敌方 结算进坟场: Opt
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Gala Greeters
+[T3 主1] 我方 下地: Mirrex
+[T3 主1] 我方 施放: Gala Greeters
+[T3 主1] 我方 结算进场: Gala Greeters
+[T3 先攻伤害] 伤害: Ocelot Pride 对 敌方 SirTape 造成 1 点伤害
+[T3 先攻伤害] 生命变化: 我方 19 -> 20 (+1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 施放选项: 模式选择 (ability#149495)
+[T3 结束] 我方 异能结算: Gala Greeters
+[T3 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+
+--- Turn 4 [敌方 SirTape] ---
+[T4 主1] 敌方 下地: Island
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Belladonna Took
+[T5 主1] 我方 施放: Belladonna Took
+[T5 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T5 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T5 主1] 我方 结算进场: Belladonna Took
+[T5 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T5 主1] 我方 异能结算: Gala Greeters
+[T5 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T5 主1] 我方 异能结算: Belladonna Took
+[T5 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Belladonna Took]
+[T5 先攻伤害] 伤害: Ocelot Pride 对 敌方 SirTape 造成 1 点伤害
+[T5 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T5 先攻伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Ocelot Pride]
+[T5 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 SirTape 造成 1 点伤害
+[T5 战斗伤害] 伤害: Gala Greeters 对 敌方 SirTape 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T5 结束] 我方 异能结算: Gala Greeters
+[T5 结束] 指示物: Gala Greeters +1 指示物#1
+[T5 结束] 我方 异能结算: Belladonna Took
+[T5 结束] 我方 抓牌: Plains [来自 Belladonna Took]
+
+--- Turn 6 [敌方 SirTape] ---
+[T6 主1] 敌方 下地: Hengegate Pathway // Mistgate Pathway
+[T6 主1] 敌方 施放: Scrawling Crawler
+[T6 主1] 敌方 结算进场: Scrawling Crawler
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Razorverge Thicket
+[T7 抓牌] 敌方 异能结算: Scrawling Crawler
+[T7 抓牌] 生命变化: 我方 21 -> 20 (-1) [来自 Scrawling Crawler]
+[T7 主1] 我方 下地: Razorverge Thicket
+[T7 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T7 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T7 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T7 主1] 我方 异能结算: Belladonna Took
+[T7 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Belladonna Took]
+[T7 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] -3 忠诚
+[T7 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚3]
+[T7 主1] 我方 抓牌: Essence Channeler [来自 Token [U, 鹏洛客, Jace, 忠诚3]]
+[T7 主1] 敌方 异能结算: Scrawling Crawler
+[T7 主1] 生命变化: 我方 21 -> 20 (-1) [来自 Scrawling Crawler]
+[T7 战斗伤害] 伤害: Belladonna Took 对 敌方 SirTape 造成 2 点伤害
+[T7 战斗伤害] 生命变化: 敌方 16 -> 14 (-2) [来自 Belladonna Took]
+[T7 结束] 我方 异能结算: Ocelot Pride
+[T7 结束] 我方 的 Token [U, 鹏洛客, Jace] 忠诚归零进坟场
+[T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T7 结束] 我方 施放选项: 模式选择 (ability#149495)
+[T7 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T7 结束] 我方 异能结算: Gala Greeters
+[T7 结束] 指示物: Gala Greeters +1 指示物#1
+[T7 结束] 我方 异能结算: Gala Greeters
+[T7 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T7 结束] 我方 异能结算: Belladonna Took
+[T7 结束] 我方 抓牌: Brushland [来自 Belladonna Took]
+[T7 结束] 敌方 异能结算: Scrawling Crawler
+[T7 结束] 生命变化: 我方 20 -> 19 (-1) [来自 Scrawling Crawler]
+[T7 结束] 我方 异能结算: Belladonna Took
+[T7 结束] 指示物: Ocelot Pride +1 指示物#1
+[T7 结束] 指示物: Gala Greeters +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Belladonna Took +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 我方 异能结算: Belladonna Took
+
+--- Turn 8 [敌方 SirTape] ---
+[T8 维持] 敌方 异能结算: Scrawling Crawler
+[T8 维持] 我方 抓牌: Duty Beyond Death [来自 Scrawling Crawler]
+[T8 维持] 敌方 异能结算: Scrawling Crawler
+[T8 维持] 生命变化: 我方 19 -> 18 (-1) [来自 Scrawling Crawler]
+[T8 主1] 敌方 下地: Clearwater Pathway // Murkwater Pathway (背面)
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Plains
+[T9 抓牌] 敌方 异能结算: Scrawling Crawler
+[T9 抓牌] 生命变化: 我方 18 -> 17 (-1) [来自 Scrawling Crawler]
+[T9 主1] 我方 下地: Plains
+[T9 主1] 我方 施放: Soul Warden
+[T9 主1] 我方 结算进场: Soul Warden
+[T9 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T9 主1] 我方 异能结算: Gala Greeters
+[T9 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T9 主1] 我方 异能结算: Belladonna Took
+[T9 主1] 生命变化: 我方 17 -> 18 (+1) [来自 Belladonna Took]
+[T9 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T9 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T9 主1] 我方 抓牌: Erode [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T9 主1] 我方 施放: Erode
+[T9 主1] 敌方 的 Scrawling Crawler 被消灭进坟场 [来自 Erode]
+[T9 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Erode]
+[T9 主1] 敌方 洗牌库 [来自 Erode]
+[T9 主1] 我方 结算进坟场: Erode
+[T9 主1] 敌方 异能结算: Scrawling Crawler
+[T9 主1] 生命变化: 我方 18 -> 17 (-1) [来自 Scrawling Crawler]
+[T9 宣告攻击] 敌方 施放: Aetherize
+[T9 宣告攻击] 我方 施放: Reprieve
+[T9 宣告攻击] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T9 宣告攻击] 生命变化: 我方 17 -> 16 (-1) [来自 Brushland]
+[T9 宣告攻击] 敌方 的 Aetherize 从堆叠回到手牌 [来自 Reprieve]
+[T9 宣告攻击] 我方 抓牌: Soul Warden [来自 Reprieve]
+[T9 宣告攻击] 我方 结算进坟场: Reprieve
+[T9 宣告攻击] 展示卡牌 (敌方): [Aetherize]
+[T9 先攻伤害] 伤害: Ocelot Pride 对 敌方 SirTape 造成 2 点伤害
+[T9 先攻伤害] 生命变化: 我方 16 -> 18 (+2) [来自 Ocelot Pride]
+[T9 先攻伤害] 生命变化: 敌方 14 -> 12 (-2) [来自 Ocelot Pride]
+[T9 先攻伤害] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 先攻伤害] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 SirTape 造成 2 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 SirTape 造成 2 点伤害
+[T9 战斗伤害] 伤害: Gala Greeters 对 敌方 SirTape 造成 4 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 SirTape 造成 2 点伤害
+[T9 战斗伤害] 伤害: Belladonna Took 对 敌方 SirTape 造成 3 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 SirTape 造成 2 点伤害
+[T9 战斗伤害] 生命变化: 敌方 12 -> -3 (-15) [来自 Token [W, 生物, Cat, 2/2]]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 9 ===

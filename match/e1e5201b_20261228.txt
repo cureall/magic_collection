@@ -1,0 +1,188 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e1e5201b-05a4-494c-9eca-9cd93a3fa346
+开始时间 : 2026-12-28T06:14:14
+结束时间 : 2026-12-28T06:24:58
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 KOH | 敌方行侣: Yorion, Sky Nomad
+我的套牌 : 2-destroy kill his VD
+掷骰先后 : 我方=9, 敌方=19 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Deep-Cavern Bat, Llanowar Wastes, Prismatic Vista, Go for the Throat, Swamp, Swamp, Virtue of Persistence // Locthwain Scorn
+我方牌表 : (60张) 2x Aclazotz, Deepest Betrayal // Temple of the Dead, 1x Assassin's Trophy, 2x Blooming Marsh, 1x Boseiju, Who Endures, 2x Cavern of Souls, 2x Deathcap Glade, 4x Deep-Cavern Bat, 4x Fatal Push, 2x Forest, 3x Glissa Sunslayer, 2x Go for the Throat, 2x Llanowar Wastes, 2x Mirrex, 2x Morbid Opportunist, 2x Outland Liberator // Frenzied Trapbreaker, 1x Path of Peril, 2x Prismatic Vista, 2x Sheoldred's Edict, 4x Sheoldred, the Apocalypse, 8x Swamp, 1x Takenuma, Abandoned Mire, 2x Tear Asunder, 2x The Meathook Massacre, 2x Thoughtseize, 2x Tyvar's Stand, 1x Virtue of Persistence // Locthwain Scorn
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 KOH] ---
+[T1 主1] 敌方 下地: Zagoth Triome
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Outland Liberator // Frenzied Trapbreaker
+[T2 主1] 我方 下地: Swamp
+
+--- Turn 3 [敌方 KOH] ---
+[T3 主1] 敌方 施放: Oath of Nissa
+[T3 主1] 敌方 结算进场: Oath of Nissa
+[T3 主1] 敌方 异能结算: Oath of Nissa
+[T3 主1] 展示卡牌 (敌方): [Narset, Parter of Veils]
+[T3 主1] 敌方 下地: Island
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: The Meathook Massacre
+[T4 主1] 我方 下地: Swamp
+[T4 主1] 我方 施放: Deep-Cavern Bat
+[T4 主1] 我方 结算进场: Deep-Cavern Bat
+[T4 主1] 我方 异能结算: Deep-Cavern Bat
+[T4 主1] 敌方 的 Teferi, Time Raveler 从手牌被放逐 [来自 Deep-Cavern Bat]
+[T4 主1] 展示卡牌 (敌方): [Oath of Nissa, Interplanar Beacon, Tasha, Unholy Archmage, Unknown#106461 [U, 鹏洛客, Jace, 忠诚5]]
+
+--- Turn 5 [敌方 KOH] ---
+[T5 主1] 敌方 施放: Oath of Nissa
+[T5 主1] 敌方 结算进场: Oath of Nissa
+[T5 主1] 敌方 的 Oath of Nissa 传奇规则进坟场
+[T5 主1] 敌方 异能结算: Oath of Nissa
+[T5 主1] 展示卡牌 (敌方): [Savai Triome]
+[T5 主1] 敌方 下地: Savai Triome
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Mirrex
+[T6 主1] 我方 下地: Llanowar Wastes
+[T6 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T6 主1] 伤害: Llanowar Wastes 对 我方 cureall 造成 1 点伤害
+[T6 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Llanowar Wastes]
+[T6 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+[T6 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 KOH 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 19 -> 20 (+1) [来自 Deep-Cavern Bat]
+[T6 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Deep-Cavern Bat]
+
+--- Turn 7 [敌方 KOH] ---
+[T7 主1] 敌方 下地: Interplanar Beacon
+[T7 主1] 敌方 施放: Tasha, Unholy Archmage
+[T7 主1] 敌方 异能结算: Interplanar Beacon
+[T7 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Interplanar Beacon]
+[T7 主1] 敌方 结算进场: Tasha, Unholy Archmage
+[T7 主1] 指示物: Tasha, Unholy Archmage +4 忠诚
+[T7 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T7 主1] 敌方 异能结算: Tasha, Unholy Archmage
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Mirrex
+[T8 主1] 我方 下地: Mirrex
+[T8 宣告攻击] 敌方 异能结算: Tasha, Unholy Archmage
+[T8 宣告攻击] 指示物: Outland Liberator // Frenzied Trapbreaker +1 指示物#2
+[T8 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 Tasha, Unholy Archmage 造成 1 点伤害
+[T8 战斗伤害] 指示物: Tasha, Unholy Archmage -1 忠诚
+
+--- Turn 9 [敌方 KOH] ---
+[T9 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T9 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T9 主1] 敌方 施放: Narset, Parter of Veils
+[T9 主1] 敌方 异能结算: Interplanar Beacon
+[T9 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Interplanar Beacon]
+[T9 主1] 敌方 结算进场: Narset, Parter of Veils
+[T9 主1] 指示物: Narset, Parter of Veils +5 忠诚
+[T9 主1] 指示物: Narset, Parter of Veils -2 忠诚
+[T9 主1] 敌方 异能结算: Narset, Parter of Veils
+[T9 主1] 敌方 洗牌库 [来自 Narset, Parter of Veils]
+[T9 主1] 展示卡牌 (敌方): [Karn, the Great Creator]
+[T9 主1] 敌方 下地: Raffine's Tower
+[T9 结束] 我方 异能结算: Mirrex
+[T9 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Deathcap Glade
+[T10 主1] 我方 下地: Deathcap Glade
+[T10 宣告攻击] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker (背面)
+[T10 宣告攻击] 敌方 的 Oath of Nissa 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T10 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker (背面) 对 Narset, Parter of Veils 造成 2 点伤害
+[T10 战斗伤害] 指示物: Narset, Parter of Veils -2 忠诚
+
+--- Turn 11 [敌方 KOH] ---
+[T11 主1] 敌方 下地: Forest
+[T11 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T11 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T11 主1] 敌方 施放: Up the Beanstalk
+[T11 主1] 敌方 结算进场: Up the Beanstalk
+[T11 主1] 敌方 异能结算: Up the Beanstalk
+[T11 主1] 敌方 施放: Teferi, Time Raveler
+[T11 主1] 敌方 异能结算: Interplanar Beacon
+[T11 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Interplanar Beacon]
+[T11 主1] 敌方 结算进场: Teferi, Time Raveler
+[T11 主1] 指示物: Teferi, Time Raveler +4 忠诚
+[T11 主1] 指示物: Teferi, Time Raveler -3 忠诚
+[T11 主1] 敌方 异能结算: Teferi, Time Raveler
+[T11 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker 从战场回到手牌 [来自 Teferi, Time Raveler]
+[T11 结束] 我方 异能结算: Mirrex
+[T11 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Fatal Push
+[T12 主1] 我方 下地: Mirrex
+[T12 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T12 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+
+--- Turn 13 [敌方 KOH] ---
+[T13 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T13 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T13 主1] 指示物: Teferi, Time Raveler +1 忠诚
+[T13 主1] 敌方 异能结算: Teferi, Time Raveler
+[T13 主1] 敌方 下地: Glacial Fortress
+[T13 主1] 展示卡牌 (敌方): [Yorion, Sky Nomad]
+[T13 主1] 敌方 施放: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3]
+[T13 主1] 敌方 异能结算: Interplanar Beacon
+[T13 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Interplanar Beacon]
+[T13 主1] 敌方 结算进场: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3]
+[T13 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3] +3 忠诚
+[T13 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4] +1 忠诚
+[T13 主1] 敌方 异能结算: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4]
+[T13 主1] 敌方 刺探置入坟场: Teferi, Hero of Dominaria [来自 Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4]]
+[T13 主1] 展示卡牌 (敌方): [Teferi, Hero of Dominaria]
+[T13 结束] 我方 异能结算: Mirrex
+[T13 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Swamp
+[T14 主1] 我方 下地: Swamp
+[T14 主1] 我方 施放: Virtue of Persistence // Locthwain Scorn
+[T14 主1] 我方 结算进场: Virtue of Persistence // Locthwain Scorn
+[T14 宣告攻击] 敌方 异能结算: Tasha, Unholy Archmage
+[T14 宣告攻击] 指示物: Outland Liberator // Frenzied Trapbreaker +1 指示物#2
+[T14 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 Tasha, Unholy Archmage 造成 1 点伤害
+[T14 战斗伤害] 指示物: Tasha, Unholy Archmage -1 忠诚
+
+--- Turn 15 [敌方 KOH] ---
+[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚5] +1 忠诚
+[T15 主1] 敌方 异能结算: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚5]
+[T15 主1] 敌方 施放: Karn, the Great Creator
+[T15 主1] 敌方 异能结算: Interplanar Beacon
+[T15 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Interplanar Beacon]
+[T15 主1] 敌方 结算进场: Karn, the Great Creator
+[T15 主1] 指示物: Karn, the Great Creator +5 忠诚
+[T15 主1] 指示物: Karn, the Great Creator -2 忠诚
+[T15 主1] 敌方 异能结算: Karn, the Great Creator
+[T15 主1] 展示卡牌 (敌方): [Ichormoon Gauntlet]
+[T15 主1] 敌方 施放: Ichormoon Gauntlet
+[T15 主1] 敌方 结算进场: Ichormoon Gauntlet
+[T15 主1] 敌方 异能结算: Narset, Parter of Veils
+[T15 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T15 主1] 指示物: Outland Liberator // Frenzied Trapbreaker +1 指示物#2
+[T15 主1] 指示物: Narset, Parter of Veils +1 忠诚
+[T15 主1] 指示物: Teferi, Time Raveler +1 忠诚
+[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚6] +1 忠诚
+[T15 主1] 指示物: Karn, the Great Creator +1 忠诚
+[T15 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker 防御力归零进坟场
+[T15 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T15 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T15 主1] 指示物: Narset, Parter of Veils +1 忠诚
+[T15 主1] 指示物: Teferi, Time Raveler +1 忠诚
+[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚7] +1 忠诚
+[T15 主1] 指示物: Karn, the Great Creator +1 忠诚
+[T15 主1] 指示物: Teferi, Time Raveler -3 忠诚
+[T15 主1] 敌方 异能结算: Teferi, Time Raveler
+[T15 主1] 我方 的 Virtue of Persistence // Locthwain Scorn 从战场回到手牌 [来自 Teferi, Time Raveler]
+[T15 主1] 我方 主动投降
+[T15 主1] 敌方 下地: Interplanar Beacon
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Glissa Sunslayer
+
+============================================================
+=== 对局结束: 敌方 KOH 获胜 (Concede) | 总回合(半回合): 16 ===
