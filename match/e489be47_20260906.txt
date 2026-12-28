@@ -1,0 +1,379 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
+开始时间 : 2026-09-06T23:23:34
+结束时间 : 2026-09-07T00:16:51
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Mr.Macphisto
+我的套牌 : 2-destroy kill his V2
+掷骰先后 : 我方=6, 敌方=13 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Forest, Virtue of Persistence // Locthwain Scorn, Tear Asunder, Mirrex, A-The One Ring, Deep-Cavern Bat, Swamp
+我方牌表 : (60张) 3x Adarkar Wastes, 4x Cavern of Souls, 4x Coppercoat Vanguard, 2x Deserted Beach, 2x Halo Fountain, 1x Harbin, Vanguard Aviator, 2x Leonin Vanguard, 3x Myrel, Shield of Argive, 2x Ossification, 13x Plains, 1x Platoon Dispenser, 4x Protect the Negotiators, 1x Recruitment Officer, 4x Resolute Reinforcements, 1x Seachrome Coast, 2x Siege Veteran, 1x Skystrike Officer, 1x Valiant Veteran, 2x Warden of the Inner Sky, 3x Yotian Frontliner, 4x Zephyr Sentinel
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Mr.Macphisto] ---
+[T1 主1] 敌方 下地: Plains
+[T1 主1] 敌方 施放: Soul Warden
+[T1 主1] 敌方 结算进场: Soul Warden
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Cavern of Souls
+[T2 主1] 我方 下地: Forest
+
+--- Turn 3 [敌方 Mr.Macphisto] ---
+[T3 主1] 敌方 下地: Plains
+[T3 主1] 敌方 施放: Speaker of the Heavens
+[T3 主1] 敌方 结算进场: Speaker of the Heavens
+[T3 主1] 敌方 异能结算: Soul Warden
+[T3 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Soul Warden]
+[T3 战斗伤害] 伤害: Soul Warden 对 我方 cureall 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Soul Warden]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Outland Liberator // Frenzied Trapbreaker
+[T4 主1] 我方 下地: Swamp
+[T4 主1] 我方 施放: Deep-Cavern Bat
+[T4 主1] 我方 结算进场: Deep-Cavern Bat
+[T4 主1] 敌方 异能结算: Soul Warden
+[T4 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+[T4 主1] 我方 异能结算: Deep-Cavern Bat
+[T4 主1] 敌方 的 Basri Ket 从手牌被放逐 [来自 Deep-Cavern Bat]
+[T4 主1] 展示卡牌 (敌方): [Plains, Plains, Ixalan's Binding]
+
+--- Turn 5 [敌方 Mr.Macphisto] ---
+[T5 主1] 敌方 下地: Plains
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Llanowar Wastes
+[T6 主1] 我方 下地: Cavern of Souls
+[T6 主1] 我方 施放: Unknown#86812 [B, 法术, Adventure]
+[T6 主1] 我方 结算进入放逐区: Virtue of Persistence // Locthwain Scorn
+[T6 主1] 敌方 的 Speaker of the Heavens 防御力归零进坟场
+[T6 主1] 生命变化: 我方 19 -> 21 (+2) [来自 Unknown#86812 [B, 法术, Adventure]]
+[T6 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 21 -> 22 (+1) [来自 Deep-Cavern Bat]
+[T6 战斗伤害] 生命变化: 敌方 22 -> 21 (-1) [来自 Deep-Cavern Bat]
+
+--- Turn 7 [敌方 Mr.Macphisto] ---
+[T7 主1] 敌方 下地: Plains
+[T7 主1] 敌方 施放: Ixalan's Binding
+[T7 主1] 敌方 结算进场: Ixalan's Binding
+[T7 主1] 敌方 异能结算: Ixalan's Binding
+[T7 主1] 我方 的 Deep-Cavern Bat 从战场被放逐 [来自 Ixalan's Binding]
+[T7 主1] 敌方 的 Basri Ket 从放逐区回到手牌 [来自 Deep-Cavern Bat]
+[T7 主1] 展示卡牌 (敌方): [Basri Ket]
+[T7 战斗伤害] 伤害: Soul Warden 对 我方 cureall 造成 1 点伤害
+[T7 战斗伤害] 生命变化: 我方 22 -> 21 (-1) [来自 Soul Warden]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Sheoldred's Edict
+[T8 主1] 我方 下地: Llanowar Wastes
+[T8 主1] 我方 施放: Tear Asunder
+[T8 主1] 我方 施放选项: Done
+[T8 主1] 敌方 的 Ixalan's Binding 从战场被放逐 [来自 Tear Asunder]
+[T8 主1] 我方 的 Deep-Cavern Bat 从放逐区回到战场 [来自 Ixalan's Binding]
+[T8 主1] 我方 结算进坟场: Tear Asunder
+[T8 主1] 敌方 异能结算: Soul Warden
+[T8 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Deep-Cavern Bat
+[T8 主1] 敌方 的 Basri Ket 从手牌被放逐 [来自 Deep-Cavern Bat]
+[T8 主1] 展示卡牌 (敌方): [Plains, A-Guide of Souls]
+
+--- Turn 9 [敌方 Mr.Macphisto] ---
+[T9 主1] 敌方 下地: Plains
+[T9 主1] 敌方 施放: A-Guide of Souls
+[T9 主1] 敌方 结算进场: A-Guide of Souls
+[T9 主1] 我方 施放: Sheoldred's Edict
+[T9 主1] 我方 施放选项: 模式选择 (ability#186261)
+[T9 主1] 敌方 牺牲: Soul Warden [来自 Sheoldred's Edict]
+[T9 主1] 我方 结算进坟场: Sheoldred's Edict
+[T9 主1] 敌方 异能结算: Soul Warden
+[T9 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 施放: Cleric Class
+[T9 主1] 敌方 结算进场: Cleric Class
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Deep-Cavern Bat
+[T10 主1] 我方 下地: Mirrex
+[T10 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+[T10 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T10 战斗伤害] 生命变化: 我方 21 -> 22 (+1) [来自 Deep-Cavern Bat]
+[T10 战斗伤害] 生命变化: 敌方 23 -> 22 (-1) [来自 Deep-Cavern Bat]
+
+--- Turn 11 [敌方 Mr.Macphisto] ---
+[T11 主1] 敌方 异能结算: Cleric Class
+[T11 结束] 我方 牺牲: Outland Liberator // Frenzied Trapbreaker
+[T11 结束] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker
+[T11 结束] 敌方 的 Cleric Class 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Swamp
+[T12 主1] 我方 下地: Swamp
+[T12 主1] 我方 施放: Deep-Cavern Bat
+[T12 主1] 我方 结算进场: Deep-Cavern Bat
+[T12 主1] 我方 异能结算: Deep-Cavern Bat
+[T12 主1] 展示卡牌 (敌方): [Plains]
+[T12 主1] 我方 施放: A-The One Ring
+[T12 主1] 我方 结算进场: A-The One Ring
+[T12 主1] 我方 异能结算: A-The One Ring
+[T12 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T12 战斗伤害] 生命变化: 我方 22 -> 23 (+1) [来自 Deep-Cavern Bat]
+[T12 战斗伤害] 生命变化: 敌方 22 -> 21 (-1) [来自 Deep-Cavern Bat]
+
+--- Turn 13 [敌方 Mr.Macphisto] ---
+[T13 主1] 敌方 下地: Plains
+[T13 主1] 敌方 施放: Soul Warden
+[T13 主1] 敌方 结算进场: Soul Warden
+[T13 主1] 敌方 异能结算: A-Guide of Souls
+[T13 主1] 指示物: 敌方 Mr.Macphisto +1 指示物#35
+[T13 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 A-Guide of Souls]
+
+--- Turn 14 [我方 cureall] ---
+[T14 维持] 我方 异能结算: A-The One Ring
+[T14 抓牌] 我方 抓牌: Swamp
+[T14 主1] 我方 下地: Swamp
+[T14 主1] 我方 施放: Virtue of Persistence // Locthwain Scorn
+[T14 主1] 我方 结算进场: Virtue of Persistence // Locthwain Scorn
+[T14 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T14 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T14 战斗伤害] 生命变化: 我方 23 -> 25 (+2) [来自 Deep-Cavern Bat]
+[T14 战斗伤害] 生命变化: 敌方 22 -> 20 (-2) [来自 Deep-Cavern Bat]
+
+--- Turn 15 [敌方 Mr.Macphisto] ---
+[T15 主1] 敌方 施放: Swift Response
+[T15 主1] 我方 的 Deep-Cavern Bat 被消灭进坟场 [来自 Swift Response]
+[T15 主1] 敌方 的 Basri Ket 从放逐区回到手牌 [来自 Deep-Cavern Bat]
+[T15 主1] 敌方 结算进坟场: Swift Response
+[T15 主1] 展示卡牌 (敌方): [Basri Ket]
+[T15 主1] 敌方 施放: Basri Ket
+[T15 主1] 敌方 结算进场: Basri Ket
+[T15 主1] 指示物: Basri Ket +3 忠诚
+[T15 主1] 指示物: Basri Ket +1 忠诚
+[T15 主1] 敌方 异能结算: Basri Ket
+[T15 主1] 指示物: A-Guide of Souls +1 指示物#1
+[T15 宣告攻击] 敌方 异能结算: A-Guide of Souls
+[T15 战斗伤害] 伤害: A-Guide of Souls 对 我方 cureall 造成 2 点伤害
+[T15 战斗伤害] 伤害: Soul Warden 对 我方 cureall 造成 1 点伤害
+[T15 战斗伤害] 生命变化: 我方 25 -> 22 (-3) [来自 A-Guide of Souls]
+
+--- Turn 16 [我方 cureall] ---
+[T16 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T16 维持] 我方 Speaker of the Heavens: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T16 维持] 敌方 异能结算: Soul Warden
+[T16 维持] 生命变化: 敌方 20 -> 21 (+1) [来自 Soul Warden]
+[T16 维持] 我方 异能结算: A-The One Ring
+[T16 抓牌] 我方 抓牌: Cut Down
+[T16 主1] 我方 施放: Cut Down
+[T16 主1] 敌方 的 A-Guide of Souls 被消灭进坟场 [来自 Cut Down]
+[T16 主1] 我方 结算进坟场: Cut Down
+[T16 主1] 我方 异能结算: A-The One Ring
+[T16 主1] 指示物: A-The One Ring +1 指示物#178
+[T16 主1] 我方 抓牌: Glissa Sunslayer [来自 A-The One Ring]
+[T16 主1] 我方 施放: Glissa Sunslayer
+[T16 主1] 我方 结算进场: Glissa Sunslayer
+[T16 主1] 敌方 异能结算: Soul Warden
+[T16 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+[T16 战斗伤害] 伤害: Deep-Cavern Bat 对 Basri Ket 造成 1 点伤害
+[T16 战斗伤害] 指示物: Basri Ket -1 忠诚
+[T16 战斗伤害] 生命变化: 我方 22 -> 23 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 17 [敌方 Mr.Macphisto] ---
+[T17 主1] 敌方 施放: A-Ocelot Pride
+[T17 主1] 敌方 结算进场: A-Ocelot Pride
+[T17 主1] 敌方 异能结算: Soul Warden
+[T17 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+[T17 主1] 指示物: Basri Ket +1 忠诚
+[T17 主1] 敌方 异能结算: Basri Ket
+[T17 主1] 指示物: A-Ocelot Pride +1 指示物#1
+[T17 结束] 敌方 异能结算: A-Ocelot Pride
+[T17 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T17 结束] 敌方 异能结算: Soul Warden
+[T17 结束] 生命变化: 敌方 23 -> 24 (+1) [来自 Soul Warden]
+[T17 结束] 敌方 异能结算: Soul Warden
+[T17 结束] 生命变化: 敌方 24 -> 25 (+1) [来自 Soul Warden]
+
+--- Turn 18 [我方 cureall] ---
+[T18 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T18 维持] 我方 Soul Warden: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T18 维持] 敌方 异能结算: Soul Warden
+[T18 维持] 生命变化: 敌方 25 -> 26 (+1) [来自 Soul Warden]
+[T18 维持] 我方 异能结算: A-The One Ring
+[T18 维持] 生命变化: 我方 23 -> 22 (-1) [来自 A-The One Ring]
+[T18 抓牌] 我方 抓牌: Fatal Push
+[T18 主1] 我方 施放: Fatal Push
+[T18 主1] 敌方 的 A-Ocelot Pride 被消灭进坟场 [来自 Fatal Push]
+[T18 主1] 我方 结算进坟场: Fatal Push
+[T18 主1] 我方 异能结算: A-The One Ring
+[T18 主1] 指示物: A-The One Ring +1 指示物#178
+[T18 主1] 我方 抓牌: Mirrex [来自 A-The One Ring]
+[T18 主1] 我方 抓牌: Cut Down [来自 A-The One Ring]
+[T18 主1] 我方 施放: Cut Down
+[T18 主1] 敌方 的 Soul Warden 被消灭进坟场 [来自 Cut Down]
+[T18 主1] 我方 结算进坟场: Cut Down
+[T18 主1] 我方 下地: Mirrex
+[T18 主1] 我方 异能结算: Mirrex
+[T18 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T18 主1] 我方 异能结算: Soul Warden
+[T18 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T18 先攻伤害] 伤害: Glissa Sunslayer 对 Token [W, 生物, Cat, 1/1] 造成 3 点伤害
+[T18 先攻伤害] 敌方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T18 战斗伤害] 伤害: Deep-Cavern Bat 对 Basri Ket 造成 1 点伤害
+[T18 战斗伤害] 指示物: Basri Ket -1 忠诚
+[T18 战斗伤害] 生命变化: 我方 23 -> 24 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 19 [敌方 Mr.Macphisto] ---
+[T19 主1] 敌方 下地: Plains
+[T19 主1] 指示物: Basri Ket +1 忠诚
+[T19 主1] 敌方 异能结算: Basri Ket
+[T19 主1] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+
+--- Turn 20 [我方 cureall] ---
+[T20 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T20 维持] 我方 A-Ocelot Pride: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T20 维持] 我方 异能结算: Soul Warden
+[T20 维持] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T20 维持] 我方 异能结算: A-The One Ring
+[T20 维持] 生命变化: 我方 25 -> 23 (-2) [来自 A-The One Ring]
+[T20 抓牌] 我方 抓牌: Swamp
+[T20 主1] 我方 下地: Swamp
+[T20 主1] 我方 异能结算: A-The One Ring
+[T20 主1] 指示物: A-The One Ring +1 指示物#178
+[T20 主1] 我方 抓牌: Swamp [来自 A-The One Ring]
+[T20 主1] 我方 抓牌: Sheoldred, the Apocalypse [来自 A-The One Ring]
+[T20 主1] 我方 抓牌: Glissa Sunslayer [来自 A-The One Ring]
+[T20 主1] 我方 施放: Sheoldred, the Apocalypse
+[T20 主1] 我方 结算进场: Sheoldred, the Apocalypse
+[T20 主1] 我方 异能结算: Soul Warden
+[T20 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T20 主1] 我方 异能结算: Mirrex
+[T20 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T20 主1] 我方 异能结算: Soul Warden
+[T20 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T20 先攻伤害] 伤害: Glissa Sunslayer 对 Basri Ket 造成 3 点伤害
+[T20 先攻伤害] 指示物: Basri Ket -3 忠诚
+[T20 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Token [W, 生物, Cat, 2/2] 造成 1 点伤害
+[T20 战斗伤害] 伤害: Deep-Cavern Bat 对 Basri Ket 造成 1 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 2 点伤害
+[T20 战斗伤害] 指示物: Basri Ket -1 忠诚
+[T20 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T20 战斗伤害] 敌方 的 Basri Ket 忠诚归零进坟场
+[T20 战斗伤害] 生命变化: 我方 25 -> 26 (+1) [来自 Deep-Cavern Bat]
+[T20 结束] 我方 异能结算: A-Ocelot Pride
+[T20 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T20 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 A-Ocelot Pride]
+[T20 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T20 结束] 我方 异能结算: Soul Warden
+[T20 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T20 结束] 我方 异能结算: Soul Warden
+[T20 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T20 结束] 我方 异能结算: Soul Warden
+[T20 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+
+--- Turn 21 [敌方 Mr.Macphisto] ---
+[T21 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T21 抓牌] 生命变化: 敌方 26 -> 24 (-2) [来自 Sheoldred, the Apocalypse]
+[T21 主1] 敌方 施放: Shadowspear
+[T21 主1] 敌方 结算进场: Shadowspear
+[T21 主1] 敌方 异能结算: Shadowspear
+[T21 主1] 贴附: Shadowspear -> Token [W, 生物, Cat, 3/3]
+
+--- Turn 22 [我方 cureall] ---
+[T22 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T22 维持] 我方 A-Guide of Souls: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T22 维持] 我方 异能结算: Soul Warden
+[T22 维持] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T22 维持] 我方 异能结算: A-The One Ring
+[T22 维持] 生命变化: 我方 30 -> 27 (-3) [来自 A-The One Ring]
+[T22 抓牌] 我方 抓牌: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T22 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 抓牌] 生命变化: 我方 27 -> 29 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 主1] 我方 异能结算: Speaker of the Heavens
+[T22 主1] 我方 派出衍生物: Token [W, 生物, Angel, 4/4] [来自 Speaker of the Heavens]
+[T22 主1] 我方 异能结算: A-Guide of Souls
+[T22 主1] 指示物: 我方 cureall +1 指示物#35
+[T22 主1] 生命变化: 我方 29 -> 30 (+1) [来自 A-Guide of Souls]
+[T22 主1] 我方 异能结算: Soul Warden
+[T22 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T22 主1] 我方 下地: Swamp
+[T22 宣告攻击] 我方 异能结算: A-Guide of Souls
+[T22 宣告攻击] 我方 异能结算: A-The One Ring
+[T22 宣告攻击] 指示物: A-The One Ring +1 指示物#178
+[T22 宣告攻击] 我方 抓牌: Fatal Push [来自 A-The One Ring]
+[T22 宣告攻击] 我方 抓牌: Takenuma, Abandoned Mire [来自 A-The One Ring]
+[T22 宣告攻击] 我方 抓牌: Sheoldred, the Apocalypse [来自 A-The One Ring]
+[T22 宣告攻击] 我方 抓牌: Go for the Throat [来自 A-The One Ring]
+[T22 宣告攻击] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 宣告攻击] 生命变化: 我方 31 -> 33 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 宣告攻击] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 宣告攻击] 生命变化: 我方 33 -> 35 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 宣告攻击] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 宣告攻击] 生命变化: 我方 35 -> 37 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 宣告攻击] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 宣告攻击] 生命变化: 我方 37 -> 39 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 宣告攻击] 我方 施放: Fatal Push
+[T22 宣告攻击] 敌方 的 Token [W, 生物, Cat, 3/3] 被消灭进坟场 [来自 Fatal Push]
+[T22 宣告攻击] 我方 结算进坟场: Fatal Push
+[T22 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Mr.Macphisto 造成 3 点伤害
+[T22 先攻伤害] 生命变化: 敌方 24 -> 21 (-3) [来自 Glissa Sunslayer]
+[T22 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T22 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T22 先攻伤害] 我方 抓牌: Llanowar Wastes [来自 Glissa Sunslayer]
+[T22 先攻伤害] 生命变化: 我方 39 -> 38 (-1) [来自 Glissa Sunslayer]
+[T22 先攻伤害] 我方 异能结算: Sheoldred, the Apocalypse
+[T22 先攻伤害] 生命变化: 我方 38 -> 40 (+2) [来自 Sheoldred, the Apocalypse]
+[T22 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T22 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T22 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 敌方 Mr.Macphisto 造成 4 点伤害
+[T22 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T22 战斗伤害] 指示物: 敌方 Mr.Macphisto +2 指示物#3
+[T22 战斗伤害] 生命变化: 我方 40 -> 41 (+1) [来自 Deep-Cavern Bat]
+[T22 战斗伤害] 生命变化: 敌方 21 -> 14 (-7) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+[T22 结束] 我方 异能结算: A-Ocelot Pride
+[T22 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T22 结束] 我方 派出衍生物: Token [W, 生物, Angel, 4/4] [来自 A-Ocelot Pride]
+[T22 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T22 结束] 我方 异能结算: A-Guide of Souls
+[T22 结束] 指示物: 我方 cureall +1 指示物#35
+[T22 结束] 生命变化: 我方 41 -> 42 (+1) [来自 A-Guide of Souls]
+[T22 结束] 我方 异能结算: A-Guide of Souls
+[T22 结束] 指示物: 我方 cureall +1 指示物#35
+[T22 结束] 生命变化: 我方 42 -> 43 (+1) [来自 A-Guide of Souls]
+[T22 结束] 我方 异能结算: A-Guide of Souls
+[T22 结束] 指示物: 我方 cureall +1 指示物#35
+[T22 结束] 生命变化: 我方 43 -> 44 (+1) [来自 A-Guide of Souls]
+[T22 结束] 我方 异能结算: Soul Warden
+[T22 结束] 生命变化: 我方 44 -> 45 (+1) [来自 Soul Warden]
+[T22 结束] 我方 异能结算: Soul Warden
+[T22 结束] 生命变化: 我方 45 -> 46 (+1) [来自 Soul Warden]
+[T22 结束] 我方 异能结算: Soul Warden
+[T22 结束] 生命变化: 我方 46 -> 47 (+1) [来自 Soul Warden]
+
+--- Turn 23 [敌方 Mr.Macphisto] ---
+[T23 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T23 抓牌] 生命变化: 敌方 14 -> 12 (-2) [来自 Sheoldred, the Apocalypse]
+[T23 主1] 敌方 施放: A-Ocelot Pride
+[T23 主1] 敌方 结算进场: A-Ocelot Pride
+[T23 主1] 我方 异能结算: Soul Warden
+[T23 主1] 生命变化: 我方 47 -> 48 (+1) [来自 Soul Warden]
+[T23 主1] 我方 施放: Go for the Throat
+[T23 主1] 敌方 的 A-Ocelot Pride 被消灭进坟场 [来自 Go for the Throat]
+[T23 主1] 我方 结算进坟场: Go for the Throat
+
+--- Turn 24 [我方 cureall] ---
+[T24 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T24 维持] 我方 A-Ocelot Pride: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T24 维持] 我方 异能结算: A-Guide of Souls
+[T24 维持] 指示物: 我方 cureall +1 指示物#35
+[T24 维持] 生命变化: 我方 48 -> 49 (+1) [来自 A-Guide of Souls]
+[T24 维持] 我方 异能结算: Soul Warden
+[T24 维持] 生命变化: 我方 49 -> 50 (+1) [来自 Soul Warden]
+[T24 维持] 我方 异能结算: A-The One Ring
+[T24 维持] 生命变化: 我方 50 -> 46 (-4) [来自 A-The One Ring]
+[T24 抓牌] 我方 抓牌: Tear Asunder
+[T24 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T24 抓牌] 生命变化: 我方 46 -> 48 (+2) [来自 Sheoldred, the Apocalypse]
+[T24 宣告攻击] 我方 异能结算: A-Guide of Souls
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 24 ===

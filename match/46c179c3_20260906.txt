@@ -1,0 +1,194 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
+开始时间 : 2026-09-06T22:39:41
+结束时间 : 2026-09-06T22:57:54
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 敌方 Spencerhauk  vs  我方 cureall
+我的套牌 : 4-mono blue his V3
+掷骰先后 : 敌方=7, 我方=4 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Essence Scatter, Island, Island, Picklock Prankster // Free the Fae, Shore Up, Island, Haughty Djinn
+我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 2x Negate, 2x Picklock Prankster // Free the Fae, 22x Plains, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Spencerhauk] ---
+[T1 主1] 敌方 下地: Darkslick Shores
+[T1 主1] 敌方 施放: Champion of the Perished
+[T1 主1] 敌方 结算进场: Champion of the Perished
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Sleight of Hand
+[T2 主1] 我方 下地: Island
+[T2 主1] 我方 施放: Sleight of Hand
+[T2 主1] 我方 结算进坟场: Sleight of Hand
+
+--- Turn 3 [敌方 Spencerhauk] ---
+[T3 主1] 敌方 下地: Swamp
+[T3 主1] 敌方 施放: Wretched Throng
+[T3 主1] 敌方 结算进场: Wretched Throng
+[T3 主1] 敌方 异能结算: Champion of the Perished
+[T3 主1] 指示物: Champion of the Perished +1 指示物#1
+[T3 战斗伤害] 伤害: Champion of the Perished 对 我方 cureall 造成 2 点伤害
+[T3 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Champion of the Perished]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Fading Hope
+[T4 主1] 我方 下地: Island
+
+--- Turn 5 [敌方 Spencerhauk] ---
+[T5 主1] 敌方 下地: Shipwreck Marsh
+[T5 主1] 敌方 施放: Unknown#81215 [U, 生物, Zombie, 2/1]
+[T5 主1] 敌方 结算进场: Unknown#81215 [U, 生物, Zombie, 2/1]
+[T5 主1] 敌方 异能结算: Champion of the Perished
+[T5 主1] 指示物: Champion of the Perished +1 指示物#1
+[T5 主1] 敌方 异能结算: Unknown#81215 [U, 生物, Zombie, 2/1]
+[T5 主1] 敌方 牺牲: Wretched Throng [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+[T5 主1] 我方 施放: Fading Hope
+[T5 主1] 敌方 的 Champion of the Perished 从战场回到手牌 [来自 Fading Hope]
+[T5 主1] 展示卡牌 (敌方): [Champion of the Perished]
+[T5 主1] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Fading Hope]
+[T5 主1] 我方 结算进坟场: Fading Hope
+[T5 主1] 敌方 异能结算: Wretched Throng
+[T5 主1] 展示卡牌 (敌方): [Wretched Throng]
+[T5 主1] 敌方 洗牌库 [来自 Wretched Throng]
+[T5 主1] 敌方 异能结算: Unknown#81215 [U, 生物, Zombie, 2/1]
+[T5 主1] 未知 占卜: 放牌库顶 2 张, 放牌库底 0 张 [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+[T5 主1] 敌方 施放: Champion of the Perished
+[T5 主1] 敌方 结算进场: Champion of the Perished
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Island
+[T6 主1] 我方 下地: Island
+
+--- Turn 7 [敌方 Spencerhauk] ---
+[T7 主1] 敌方 下地: Swamp
+[T7 主1] 敌方 施放: Wretched Throng
+[T7 主1] 我方 施放: Essence Scatter
+[T7 主1] 敌方 的 Wretched Throng 被反击进坟场 [来自 Essence Scatter]
+[T7 主1] 我方 结算进坟场: Essence Scatter
+[T7 主1] 敌方 施放: Larder Zombie
+[T7 主1] 敌方 结算进场: Larder Zombie
+[T7 主1] 敌方 异能结算: Champion of the Perished
+[T7 主1] 指示物: Champion of the Perished +1 指示物#1
+[T7 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 2/1] 对 我方 cureall 造成 2 点伤害
+[T7 战斗伤害] 伤害: Champion of the Perished 对 我方 cureall 造成 2 点伤害
+[T7 战斗伤害] 生命变化: 我方 18 -> 14 (-4) [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Island
+[T8 主1] 我方 下地: Island
+[T8 主1] 我方 施放: Haughty Djinn
+[T8 主1] 我方 结算进场: Haughty Djinn
+
+--- Turn 9 [敌方 Spencerhauk] ---
+[T9 主1] 敌方 下地: Island
+[T9 主1] 敌方 施放: Fell Stinger
+[T9 主1] 我方 施放: Essence Scatter
+[T9 主1] 敌方 的 Fell Stinger 被反击进坟场 [来自 Essence Scatter]
+[T9 主1] 我方 结算进坟场: Essence Scatter
+[T9 主1] 敌方 异能结算: Larder Zombie
+[T9 主1] 敌方 刺探置入坟场: Swamp [来自 Larder Zombie]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Fading Hope
+[T10 主1] 我方 下地: Island
+[T10 主1] 我方 施放: Unknown#86755 [U, 瞬间, Adventure]
+[T10 主1] 我方 磨牌: Island [来自 Unknown#86755 [U, 瞬间, Adventure]]
+[T10 主1] 我方 磨牌: Surgical Extraction [来自 Unknown#86755 [U, 瞬间, Adventure]]
+[T10 主1] 我方 磨牌: Spell Pierce [来自 Unknown#86755 [U, 瞬间, Adventure]]
+[T10 主1] 我方 磨牌: Consider [来自 Unknown#86755 [U, 瞬间, Adventure]]
+[T10 主1] 我方 结算进入放逐区: Picklock Prankster // Free the Fae
+[T10 战斗伤害] 伤害: Haughty Djinn 对 敌方 Spencerhauk 造成 6 点伤害
+[T10 战斗伤害] 生命变化: 敌方 20 -> 14 (-6) [来自 Haughty Djinn]
+
+--- Turn 11 [敌方 Spencerhauk] ---
+[T11 主1] 敌方 下地: Swamp
+[T11 主1] 敌方 施放: Death Baron
+[T11 主1] 敌方 结算进场: Death Baron
+[T11 主1] 我方 施放: Fading Hope
+[T11 主1] 敌方 的 Death Baron 从战场回到手牌 [来自 Fading Hope]
+[T11 主1] 展示卡牌 (敌方): [Death Baron]
+[T11 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Fading Hope]
+[T11 主1] 我方 结算进坟场: Fading Hope
+[T11 主1] 我方 施放: Consider
+[T11 主1] 我方 刺探置入坟场: Consider
+[T11 主1] 我方 抓牌: Flow of Knowledge [来自 Consider]
+[T11 主1] 我方 结算进坟场: Consider
+[T11 主1] 敌方 异能结算: Champion of the Perished
+[T11 主1] 指示物: Champion of the Perished +1 指示物#1
+[T11 主1] 敌方 施放: Geralf, Visionary Stitcher
+[T11 主1] 敌方 结算进场: Geralf, Visionary Stitcher
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Island
+[T12 主1] 我方 下地: Island
+[T12 主1] 我方 施放: Picklock Prankster // Free the Fae
+[T12 主1] 我方 结算进场: Picklock Prankster // Free the Fae
+[T12 结束] 敌方 异能结算: Larder Zombie
+
+--- Turn 13 [敌方 Spencerhauk] ---
+[T13 主1] 敌方 施放: Liliana of the Veil
+[T13 主1] 敌方 结算进场: Liliana of the Veil
+[T13 主1] 指示物: Liliana of the Veil +3 忠诚
+[T13 主1] 敌方 施放: Death Baron
+[T13 主1] 敌方 结算进场: Death Baron
+[T13 主1] 敌方 异能结算: Champion of the Perished
+[T13 主1] 指示物: Champion of the Perished +1 指示物#1
+[T13 主1] 指示物: Liliana of the Veil +1 忠诚
+[T13 主1] 敌方 异能结算: Liliana of the Veil
+[T13 主1] 我方 弃牌: Shore Up [来自 Liliana of the Veil]
+[T13 战斗开始] 我方 施放: Flow of Knowledge
+[T13 战斗开始] 我方 抓牌: Haughty Djinn [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 抓牌: Island [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 抓牌: Island [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 抓牌: Island [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 抓牌: Consider [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 抓牌: Surgical Extraction [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 弃牌: Island [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 弃牌: Island [来自 Flow of Knowledge]
+[T13 战斗开始] 我方 结算进坟场: Flow of Knowledge
+[T13 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 3/2] 对 Picklock Prankster // Free the Fae 造成 3 点伤害
+[T13 战斗伤害] 伤害: Picklock Prankster // Free the Fae 对 Unknown#81215 [U, 生物, Zombie, 3/2] 造成 1 点伤害
+[T13 战斗伤害] 我方 的 Picklock Prankster // Free the Fae 致命伤害死亡进坟场
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Tolarian Terror
+[T14 主1] 我方 下地: Island
+[T14 主1] 我方 施放: Consider
+[T14 主1] 我方 刺探置入坟场: Island [来自 Consider]
+[T14 主1] 我方 抓牌: Island [来自 Consider]
+[T14 主1] 我方 结算进坟场: Consider
+[T14 主1] 我方 施放: Tolarian Terror
+[T14 主1] 我方 结算进场: Tolarian Terror
+[T14 主1] 我方 施放: Haughty Djinn
+[T14 主1] 我方 结算进场: Haughty Djinn
+
+--- Turn 15 [敌方 Spencerhauk] ---
+[T15 主1] 敌方 施放: Champion of the Perished
+[T15 主1] 敌方 结算进场: Champion of the Perished
+[T15 主1] 敌方 异能结算: Champion of the Perished
+[T15 主1] 指示物: Champion of the Perished +1 指示物#1
+[T15 主1] 指示物: Liliana of the Veil -2 忠诚
+[T15 主1] 敌方 异能结算: Liliana of the Veil
+[T15 主1] 我方 牺牲: Tolarian Terror [来自 Liliana of the Veil]
+[T15 主1] 敌方 牺牲: Larder Zombie [来自 Geralf, Visionary Stitcher]
+[T15 主1] 敌方 异能结算: Geralf, Visionary Stitcher
+[T15 主1] 敌方 派出衍生物: Token [U, 生物, Zombie, 5/5] [来自 Geralf, Visionary Stitcher]
+[T15 主1] 敌方 异能结算: Champion of the Perished
+[T15 主1] 指示物: Champion of the Perished +1 指示物#1
+[T15 主1] 敌方 异能结算: Champion of the Perished
+[T15 主1] 指示物: Champion of the Perished +1 指示物#1
+[T15 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 3/2] 对 我方 cureall 造成 3 点伤害
+[T15 战斗伤害] 生命变化: 我方 14 -> 11 (-3) [来自 Unknown#81215 [U, 生物, Zombie, 3/2]]
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Consider
+[T16 主1] 我方 下地: Island
+[T16 主1] 我方 施放: Consider
+[T16 主1] 我方 刺探置入坟场: Shore Up [来自 Consider]
+[T16 主1] 我方 抓牌: Negate [来自 Consider]
+[T16 主1] 我方 结算进坟场: Consider
+[T16 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Spencerhauk 获胜 (Concede) | 总回合(半回合): 16 ===

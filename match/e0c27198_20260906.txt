@@ -1,0 +1,215 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e0c27198-f80e-4b02-bf17-386cc937b211
+开始时间 : 2026-09-06T22:57:54
+结束时间 : 2026-09-06T23:06:08
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Igor  vs  我方 cureall
+我的套牌 : 2-destroy kill his V2
+掷骰先后 : 敌方=6, 我方=18 -> 我方先手 | 我方调度次数: 0
+我方起手 : Deathcap Glade, Swamp, Outland Liberator // Frenzied Trapbreaker, Glissa Sunslayer, Sheoldred, the Apocalypse, Cavern of Souls, Aclazotz, Deepest Betrayal // Temple of the Dead
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Deathcap Glade
+
+--- Turn 2 [敌方 Igor] ---
+[T2 主1] 敌方 下地: Plains
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Cut Down
+[T3 主1] 我方 下地: Swamp
+[T3 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T3 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+
+--- Turn 4 [敌方 Igor] ---
+[T4 主1] 敌方 下地: Plains
+[T4 主1] 敌方 施放: Reckoner Bankbuster
+[T4 主1] 敌方 结算进场: Reckoner Bankbuster
+[T4 主1] 指示物: Reckoner Bankbuster +3 指示物#19
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Maelstrom Pulse
+[T5 主1] 我方 下地: Cavern of Souls
+[T5 主1] 我方 施放: Glissa Sunslayer
+[T5 主1] 我方 结算进场: Glissa Sunslayer
+[T5 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 敌方 Igor 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Outland Liberator // Frenzied Trapbreaker]
+
+--- Turn 6 [敌方 Igor] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 指示物: Reckoner Bankbuster -1 指示物#19
+[T6 主1] 敌方 异能结算: Reckoner Bankbuster
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+[T7 宣告攻击] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker (背面)
+[T7 宣告攻击] 敌方 的 Reckoner Bankbuster 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T7 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Igor 造成 3 点伤害
+[T7 先攻伤害] 生命变化: 敌方 18 -> 15 (-3) [来自 Glissa Sunslayer]
+[T7 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T7 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T7 先攻伤害] 我方 抓牌: Swamp [来自 Glissa Sunslayer]
+[T7 先攻伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Glissa Sunslayer]
+[T7 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker (背面) 对 敌方 Igor 造成 3 点伤害
+[T7 战斗伤害] 生命变化: 敌方 15 -> 12 (-3) [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T7 主2] 我方 下地: Swamp
+
+--- Turn 8 [敌方 Igor] ---
+[T8 主1] 敌方 下地: Plains
+[T8 主1] 敌方 施放: The Wandering Emperor
+[T8 主1] 敌方 结算进场: The Wandering Emperor
+[T8 主1] 指示物: The Wandering Emperor +3 忠诚
+[T8 主1] 指示物: The Wandering Emperor -2 忠诚
+[T8 主1] 敌方 异能结算: The Wandering Emperor
+[T8 主1] 我方 的 Glissa Sunslayer 从战场被放逐 [来自 The Wandering Emperor]
+[T8 主1] 生命变化: 敌方 12 -> 14 (+2) [来自 The Wandering Emperor]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Swamp
+[T9 主1] 我方 下地: Swamp
+[T9 主1] 我方 施放: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T9 主1] 我方 结算进场: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T9 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker (背面) 对 The Wandering Emperor 造成 3 点伤害
+[T9 战斗伤害] 指示物: The Wandering Emperor -1 忠诚
+[T9 战斗伤害] 敌方 的 The Wandering Emperor 忠诚归零进坟场
+
+--- Turn 10 [敌方 Igor] ---
+[T10 主1] 敌方 下地: Roadside Reliquary
+[T10 主1] 敌方 施放: Ossification
+[T10 主1] 敌方 结算进场: Ossification
+[T10 主1] 贴附: Ossification -> Plains
+[T10 主1] 敌方 异能结算: Ossification
+[T10 主1] 我方 的 Aclazotz, Deepest Betrayal // Temple of the Dead 从战场被放逐 [来自 Ossification]
+[T10 主1] 敌方 施放: Ambitious Farmhand // Seasoned Cathar
+[T10 主1] 敌方 结算进场: Ambitious Farmhand // Seasoned Cathar
+[T10 主1] 敌方 异能结算: Ambitious Farmhand // Seasoned Cathar
+[T10 主1] 展示卡牌 (敌方): [Plains]
+[T10 主1] 敌方 洗牌库 [来自 Ambitious Farmhand // Seasoned Cathar]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Tear Asunder
+[T11 主1] 我方 施放: Sheoldred, the Apocalypse
+[T11 主1] 我方 结算进场: Sheoldred, the Apocalypse
+[T11 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 Ambitious Farmhand // Seasoned Cathar 造成 2 点伤害
+[T11 战斗伤害] 伤害: Ambitious Farmhand // Seasoned Cathar 对 Outland Liberator // Frenzied Trapbreaker 造成 1 点伤害
+[T11 战斗伤害] 敌方 的 Ambitious Farmhand // Seasoned Cathar 致命伤害死亡进坟场
+
+--- Turn 12 [敌方 Igor] ---
+[T12 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T12 抓牌] 生命变化: 敌方 14 -> 12 (-2) [来自 Sheoldred, the Apocalypse]
+[T12 主1] 敌方 下地: Plains
+[T12 主1] 敌方 施放: Farewell
+[T12 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker 从战场被放逐 [来自 Farewell]
+[T12 主1] 我方 的 Sheoldred, the Apocalypse 从战场被放逐 [来自 Farewell]
+[T12 主1] 敌方 结算进坟场: Farewell
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Forest
+[T13 主1] 我方 下地: Forest
+[T13 主1] 我方 施放: Sheoldred, the Apocalypse
+[T13 主1] 我方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 14 [敌方 Igor] ---
+[T14 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T14 抓牌] 生命变化: 敌方 12 -> 10 (-2) [来自 Sheoldred, the Apocalypse]
+[T14 主1] 敌方 施放: Ossification
+[T14 主1] 敌方 结算进场: Ossification
+[T14 主1] 贴附: Ossification -> Plains
+[T14 主1] 敌方 异能结算: Ossification
+[T14 主1] 我方 的 Sheoldred, the Apocalypse 从战场被放逐 [来自 Ossification]
+[T14 主1] 敌方 下地: Eiganjo, Seat of the Empire
+[T14 主1] 敌方 施放: Loran of the Third Path
+[T14 主1] 敌方 结算进场: Loran of the Third Path
+[T14 主1] 敌方 异能结算: Loran of the Third Path
+[T14 结束] 我方 施放: Cut Down
+[T14 结束] 敌方 的 Loran of the Third Path 被消灭进坟场 [来自 Cut Down]
+[T14 结束] 我方 结算进坟场: Cut Down
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Glissa Sunslayer
+[T15 主1] 我方 施放: Maelstrom Pulse
+[T15 主1] 敌方 的 Ossification 被消灭进坟场 [来自 Maelstrom Pulse]
+[T15 主1] 敌方 的 Ossification 被消灭进坟场 [来自 Maelstrom Pulse]
+[T15 主1] 我方 的 Aclazotz, Deepest Betrayal // Temple of the Dead 从放逐区回到战场 [来自 Ossification]
+[T15 主1] 我方 的 Sheoldred, the Apocalypse 从放逐区回到战场 [来自 Ossification]
+[T15 主1] 我方 结算进坟场: Maelstrom Pulse
+
+--- Turn 16 [敌方 Igor] ---
+[T16 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T16 抓牌] 生命变化: 敌方 10 -> 8 (-2) [来自 Sheoldred, the Apocalypse]
+[T16 主1] 敌方 下地: Plains
+[T16 主1] 敌方 施放: The Eternal Wanderer
+[T16 主1] 敌方 结算进场: The Eternal Wanderer
+[T16 主1] 指示物: The Eternal Wanderer +5 忠诚
+[T16 主1] 指示物: The Eternal Wanderer -4 忠诚
+[T16 主1] 敌方 异能结算: The Eternal Wanderer
+[T16 主1] 我方 牺牲: Sheoldred, the Apocalypse [来自 The Eternal Wanderer]
+
+--- Turn 17 [我方 cureall] ---
+[T17 抓牌] 我方 抓牌: Virtue of Persistence // Locthwain Scorn
+[T17 宣告攻击] 我方 异能结算: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T17 宣告攻击] 敌方 弃牌: Sanctuary Warden [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T17 战斗伤害] 伤害: Aclazotz, Deepest Betrayal // Temple of the Dead 对 The Eternal Wanderer 造成 4 点伤害
+[T17 战斗伤害] 指示物: The Eternal Wanderer -1 忠诚
+[T17 战斗伤害] 敌方 的 The Eternal Wanderer 忠诚归零进坟场
+[T17 战斗伤害] 生命变化: 我方 19 -> 23 (+4) [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T17 主2] 我方 施放: Glissa Sunslayer
+[T17 主2] 我方 结算进场: Glissa Sunslayer
+
+--- Turn 18 [敌方 Igor] ---
+[T18 主1] 敌方 施放: The Restoration of Eiganjo // Architect of Restoration
+[T18 主1] 敌方 结算进场: The Restoration of Eiganjo // Architect of Restoration
+[T18 主1] 指示物: The Restoration of Eiganjo // Architect of Restoration +1 指示物#108
+[T18 主1] 敌方 异能结算: The Restoration of Eiganjo // Architect of Restoration
+[T18 主1] 展示卡牌 (敌方): [Plains]
+[T18 主1] 敌方 洗牌库 [来自 The Restoration of Eiganjo // Architect of Restoration]
+[T18 主1] 敌方 下地: Plains
+[T18 主1] 敌方 牺牲: Roadside Reliquary
+[T18 主1] 敌方 异能结算: Roadside Reliquary
+[T18 主1] 敌方 施放: Ossification
+[T18 主1] 敌方 结算进场: Ossification
+[T18 主1] 贴附: Ossification -> Plains
+[T18 主1] 我方 施放: Tear Asunder
+[T18 主1] 我方 施放选项: Done
+[T18 主1] 敌方 的 Ossification 从战场被放逐 [来自 Tear Asunder]
+[T18 主1] 我方 结算进坟场: Tear Asunder
+[T18 主1] 敌方 异能结算: Ossification
+
+--- Turn 19 [我方 cureall] ---
+[T19 抓牌] 我方 抓牌: Llanowar Wastes
+[T19 主1] 我方 下地: Llanowar Wastes
+[T19 主1] 我方 施放: Virtue of Persistence // Locthwain Scorn
+[T19 主1] 我方 结算进场: Virtue of Persistence // Locthwain Scorn
+[T19 宣告攻击] 我方 异能结算: Aclazotz, Deepest Betrayal // Temple of the Dead
+[T19 宣告攻击] 我方 抓牌: Mirrex [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T19 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Igor 造成 3 点伤害
+[T19 先攻伤害] 生命变化: 敌方 8 -> 5 (-3) [来自 Glissa Sunslayer]
+[T19 先攻伤害] 我方 施放选项: 模式选择 (ability#143570)
+[T19 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T19 先攻伤害] 敌方 的 The Restoration of Eiganjo // Architect of Restoration 被消灭进坟场 [来自 Glissa Sunslayer]
+[T19 战斗伤害] 伤害: Aclazotz, Deepest Betrayal // Temple of the Dead 对 敌方 Igor 造成 4 点伤害
+[T19 战斗伤害] 生命变化: 敌方 5 -> 1 (-4) [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T19 战斗伤害] 生命变化: 我方 23 -> 27 (+4) [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+
+--- Turn 20 [敌方 Igor] ---
+[T20 主1] 敌方 施放: Lay Down Arms
+[T20 主1] 我方 的 Aclazotz, Deepest Betrayal // Temple of the Dead 从战场被放逐 [来自 Lay Down Arms]
+[T20 主1] 敌方 结算进坟场: Lay Down Arms
+[T20 主1] 生命变化: 我方 27 -> 30 (+3) [来自 Lay Down Arms]
+
+--- Turn 21 [我方 cureall] ---
+[T21 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
+[T21 维持] 我方 Sanctuary Warden: 坟场 -> 战场 (Put) [来自 Virtue of Persistence // Locthwain Scorn]
+[T21 维持] 指示物: Sanctuary Warden +2 指示物#86
+[T21 维持] 我方 异能结算: Sanctuary Warden
+[T21 维持] 指示物: Sanctuary Warden -1 指示物#86
+[T21 维持] 我方 抓牌: Swamp [来自 Sanctuary Warden]
+[T21 维持] 我方 派出衍生物: Token [WG, 生物, Citizen, 1/1] [来自 Sanctuary Warden]
+[T21 抓牌] 我方 抓牌: Blooming Marsh
+[T21 主1] 我方 下地: Swamp
+[T21 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Igor 造成 3 点伤害
+[T21 先攻伤害] 生命变化: 敌方 1 -> -2 (-3) [来自 Glissa Sunslayer]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 21 ===

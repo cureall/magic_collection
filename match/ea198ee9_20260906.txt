@@ -1,0 +1,127 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : ea198ee9-5737-4e53-a2a7-37a70317427a
+开始时间 : 2026-09-06T23:06:34
+结束时间 : 2026-09-06T23:11:06
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 astraltemptest  vs  我方 cureall
+我的套牌 : 2-destroy kill his V2
+掷骰先后 : 敌方=6, 我方=10 -> 我方先手 | 我方调度次数: 0
+我方起手 : Deep-Cavern Bat, Glissa Sunslayer, Boseiju, Who Endures, Forest, Deathcap Glade, Sheoldred, the Apocalypse, Swamp
+我方牌表 : (60张) 1x A-The One Ring, 1x Aclazotz, Deepest Betrayal // Temple of the Dead, 1x Black Sun's Twilight, 1x Blooming Marsh, 1x Boseiju, Who Endures, 2x Cavern of Souls, 2x Cut Down, 2x Deathcap Glade, 2x Deep-Cavern Bat, 2x Duress, 3x Fatal Push, 3x Forest, 1x Gix, Yawgmoth Praetor, 4x Glissa Sunslayer, 3x Go for the Throat, 4x Llanowar Wastes, 1x Maelstrom Pulse, 1x March of Wretched Sorrow, 2x Mirrex, 2x Outland Liberator // Frenzied Trapbreaker, 1x Path of Peril, 1x Sheoldred // The True Scriptures, 1x Sheoldred's Edict, 4x Sheoldred, the Apocalypse, 8x Swamp, 1x Takenuma, Abandoned Mire, 3x Tear Asunder, 1x Virtue of Persistence // Locthwain Scorn, 1x Vraska, Betrayal's Sting
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Deathcap Glade
+
+--- Turn 2 [敌方 astraltemptest] ---
+[T2 主1] 敌方 下地: Mountain
+[T2 主1] 敌方 施放: Strike It Rich
+[T2 主1] 敌方 结算进坟场: Strike It Rich
+[T2 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Strike It Rich]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Sheoldred's Edict
+[T3 主1] 我方 下地: Swamp
+[T3 主1] 我方 施放: Deep-Cavern Bat
+[T3 主1] 我方 结算进场: Deep-Cavern Bat
+[T3 主1] 我方 异能结算: Deep-Cavern Bat
+[T3 主1] 敌方 的 Cindercone Smite 从手牌被放逐 [来自 Deep-Cavern Bat]
+[T3 主1] 展示卡牌 (敌方): [Mountain, Unknown#98883 [RG, 瞬间], Jeska's Will, Pyretic Ritual, Laelia, the Blade Reforged]
+
+--- Turn 4 [敌方 astraltemptest] ---
+[T4 主1] 敌方 下地: Mountain
+[T4 主1] 敌方 施放: Jeska's Will
+[T4 主1] 敌方 牺牲: Token [神器, Treasure]
+[T4 主1] 敌方 结算进坟场: Jeska's Will
+[T4 主1] 敌方 施放: Pyretic Ritual
+[T4 主1] 敌方 结算进坟场: Pyretic Ritual
+[T4 主1] 敌方 施放: Urabrask // The Great Work
+[T4 主1] 敌方 结算进场: Urabrask // The Great Work
+[T4 主1] 敌方 施放: Unknown#98883 [RG, 瞬间]
+[T4 主1] 敌方 异能结算: Urabrask // The Great Work
+[T4 主1] 伤害: Urabrask // The Great Work 对 我方 cureall 造成 1 点伤害
+[T4 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Urabrask // The Great Work]
+[T4 主1] 敌方 结算进坟场: Unknown#98883 [RG, 瞬间]
+[T4 主1] 敌方 施放: Laelia, the Blade Reforged
+[T4 主1] 敌方 结算进场: Laelia, the Blade Reforged
+[T4 宣告攻击] 敌方 异能结算: Laelia, the Blade Reforged
+[T4 宣告攻击] 敌方 的 Galvanic Relay 从牌库被放逐 [来自 Laelia, the Blade Reforged]
+[T4 宣告攻击] 敌方 异能结算: Laelia, the Blade Reforged
+[T4 宣告攻击] 指示物: Laelia, the Blade Reforged +1 指示物#1
+[T4 战斗伤害] 伤害: Laelia, the Blade Reforged 对 我方 cureall 造成 3 点伤害
+[T4 战斗伤害] 生命变化: 我方 19 -> 16 (-3) [来自 Laelia, the Blade Reforged]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Swamp
+[T5 主1] 我方 下地: Swamp
+[T5 主1] 我方 施放: Glissa Sunslayer
+[T5 主1] 我方 结算进场: Glissa Sunslayer
+[T5 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 astraltemptest 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Deep-Cavern Bat]
+[T5 战斗伤害] 生命变化: 我方 16 -> 17 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 6 [敌方 astraltemptest] ---
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+[T7 主1] 我方 下地: Forest
+[T7 主1] 我方 施放: Sheoldred, the Apocalypse
+[T7 主1] 我方 结算进场: Sheoldred, the Apocalypse
+[T7 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 astraltemptest 造成 3 点伤害
+[T7 先攻伤害] 生命变化: 敌方 19 -> 16 (-3) [来自 Glissa Sunslayer]
+[T7 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T7 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T7 先攻伤害] 我方 抓牌: Glissa Sunslayer
+[T7 先攻伤害] 生命变化: 我方 17 -> 16 (-1) [来自 Glissa Sunslayer]
+[T7 先攻伤害] 我方 异能结算: Sheoldred, the Apocalypse
+[T7 先攻伤害] 生命变化: 我方 16 -> 18 (+2) [来自 Sheoldred, the Apocalypse]
+[T7 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 astraltemptest 造成 1 点伤害
+[T7 战斗伤害] 生命变化: 敌方 16 -> 15 (-1) [来自 Deep-Cavern Bat]
+[T7 战斗伤害] 生命变化: 我方 18 -> 19 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 8 [敌方 astraltemptest] ---
+[T8 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T8 抓牌] 生命变化: 敌方 15 -> 13 (-2) [来自 Sheoldred, the Apocalypse]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Vraska, Betrayal's Sting
+[T9 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T9 抓牌] 生命变化: 我方 19 -> 21 (+2) [来自 Sheoldred, the Apocalypse]
+[T9 主1] 我方 下地: Boseiju, Who Endures
+[T9 主1] 我方 施放: Vraska, Betrayal's Sting
+[T9 主1] 生命变化: 我方 21 -> 19 (-2) [来自 Vraska, Betrayal's Sting]
+[T9 主1] 我方 结算进场: Vraska, Betrayal's Sting
+[T9 主1] 指示物: Vraska, Betrayal's Sting +4 忠诚
+[T9 主1] 指示物: Vraska, Betrayal's Sting -2 忠诚
+[T9 主1] 我方 异能结算: Vraska, Betrayal's Sting
+[T9 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 astraltemptest 造成 3 点伤害
+[T9 先攻伤害] 生命变化: 敌方 13 -> 10 (-3) [来自 Glissa Sunslayer]
+[T9 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T9 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T9 先攻伤害] 我方 抓牌: Aclazotz, Deepest Betrayal // Temple of the Dead [来自 Glissa Sunslayer]
+[T9 先攻伤害] 生命变化: 我方 19 -> 18 (-1) [来自 Glissa Sunslayer]
+[T9 先攻伤害] 我方 异能结算: Sheoldred, the Apocalypse
+[T9 先攻伤害] 生命变化: 我方 18 -> 20 (+2) [来自 Sheoldred, the Apocalypse]
+[T9 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 astraltemptest 造成 1 点伤害
+[T9 战斗伤害] 生命变化: 敌方 10 -> 9 (-1) [来自 Deep-Cavern Bat]
+[T9 战斗伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Deep-Cavern Bat]
+
+--- Turn 10 [敌方 astraltemptest] ---
+[T10 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T10 抓牌] 生命变化: 敌方 9 -> 7 (-2) [来自 Sheoldred, the Apocalypse]
+[T10 主1] 敌方 施放: Hex Magic
+[T10 主1] 敌方 牺牲: Urabrask // The Great Work
+[T10 主1] 敌方 的 Wish 从手牌被放逐 [来自 Hex Magic]
+[T10 主1] 敌方 的 Unknown#101316 [R, 法术/Kindred, Elemental] 从手牌被放逐 [来自 Hex Magic]
+[T10 主1] 敌方 的 Ghitu Embercoiler 从手牌被放逐 [来自 Hex Magic]
+[T10 主1] 敌方 结算进坟场: Hex Magic
+[T10 主1] 我方 异能结算: Sheoldred, the Apocalypse
+[T10 主1] 生命变化: 敌方 7 -> 5 (-2) [来自 Sheoldred, the Apocalypse]
+[T10 主1] 我方 异能结算: Sheoldred, the Apocalypse
+[T10 主1] 生命变化: 敌方 5 -> 3 (-2) [来自 Sheoldred, the Apocalypse]
+[T10 主1] 我方 异能结算: Sheoldred, the Apocalypse
+[T10 主1] 生命变化: 敌方 3 -> 1 (-2) [来自 Sheoldred, the Apocalypse]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 10 ===

@@ -1,0 +1,205 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : fa205a64-66fc-4eb2-927d-ff9e8273557a
+开始时间 : 2026-09-07T02:15:52
+结束时间 : 2026-09-07T02:23:45
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 敌方 misterich  vs  我方 cureall
+我的套牌 : 8 wu soldier his fun
+掷骰先后 : 敌方=8, 我方=15 -> 我方先手 | 我方调度次数: 0
+我方起手 : Coppercoat Vanguard, Cavern of Souls, Island, Coppercoat Vanguard, Resolute Reinforcements, Siege Veteran, Plains
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+
+--- Turn 2 [敌方 misterich] ---
+[T2 主1] 敌方 下地: Mountain
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Myrel, Shield of Argive
+[T3 主1] 我方 下地: Island
+
+--- Turn 4 [敌方 misterich] ---
+[T4 主1] 敌方 下地: Forest
+[T4 主1] 敌方 施放: Ilysian Caryatid
+[T4 主1] 敌方 结算进场: Ilysian Caryatid
+[T4 战斗开始] 我方 施放: Resolute Reinforcements
+[T4 战斗开始] 我方 结算进场: Resolute Reinforcements
+[T4 战斗开始] 我方 异能结算: Resolute Reinforcements
+[T4 战斗开始] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Resolute Reinforcements]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Protect the Negotiators
+[T5 主1] 我方 下地: Cavern of Souls
+[T5 主1] 我方 施放: Coppercoat Vanguard
+[T5 主1] 我方 结算进场: Coppercoat Vanguard
+
+--- Turn 6 [敌方 misterich] ---
+[T6 主1] 敌方 下地: Forest
+[T6 主1] 敌方 施放: Rhythm of the Wild
+[T6 主1] 敌方 结算进场: Rhythm of the Wild
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Plains
+[T7 主1] 我方 下地: Plains
+[T7 主1] 我方 施放: Coppercoat Vanguard
+[T7 主1] 我方 结算进场: Coppercoat Vanguard
+[T7 战斗伤害] 伤害: Coppercoat Vanguard 对 敌方 misterich 造成 3 点伤害
+[T7 战斗伤害] 生命变化: 敌方 20 -> 17 (-3) [来自 Coppercoat Vanguard]
+
+--- Turn 8 [敌方 misterich] ---
+[T8 主1] 敌方 下地: Forest
+[T8 主1] 敌方 施放: Halana and Alena, Partners
+[T8 主1] 敌方 结算进场: Halana and Alena, Partners
+[T8 主1] 指示物: Halana and Alena, Partners +1 指示物#1
+[T8 战斗开始] 敌方 异能结算: Halana and Alena, Partners
+[T8 战斗开始] 指示物: Ilysian Caryatid +3 指示物#1
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Plains
+[T9 主1] 我方 下地: Plains
+[T9 主1] 我方 施放: Myrel, Shield of Argive
+[T9 主1] 我方 结算进场: Myrel, Shield of Argive
+
+--- Turn 10 [敌方 misterich] ---
+[T10 主1] 敌方 下地: Mountain
+[T10 主1] 敌方 施放: Bard Class
+[T10 主1] 敌方 结算进场: Bard Class
+[T10 主1] 敌方 施放: The Great Henge
+[T10 主1] 敌方 结算进场: The Great Henge
+[T10 战斗开始] 敌方 异能结算: Halana and Alena, Partners
+[T10 战斗开始] 指示物: Ilysian Caryatid +3 指示物#1
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Leonin Vanguard
+[T11 主1] 我方 施放: Siege Veteran
+[T11 主1] 我方 结算进场: Siege Veteran
+[T11 战斗开始] 我方 异能结算: Siege Veteran
+[T11 战斗开始] 指示物: Myrel, Shield of Argive +1 指示物#1
+[T11 宣告攻击] 我方 异能结算: Myrel, Shield of Argive
+[T11 宣告攻击] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Myrel, Shield of Argive]
+[T11 战斗伤害] 伤害: Myrel, Shield of Argive 对 敌方 misterich 造成 6 点伤害
+[T11 战斗伤害] 生命变化: 敌方 17 -> 11 (-6) [来自 Myrel, Shield of Argive]
+
+--- Turn 12 [敌方 misterich] ---
+[T12 主1] 敌方 施放: Goreclaw, Terror of Qal Sisma
+[T12 主1] 生命变化: 敌方 11 -> 13 (+2) [来自 The Great Henge]
+[T12 主1] 敌方 结算进场: Goreclaw, Terror of Qal Sisma
+[T12 主1] 指示物: Goreclaw, Terror of Qal Sisma +2 指示物#1
+[T12 主1] 敌方 异能结算: The Great Henge
+[T12 主1] 指示物: Goreclaw, Terror of Qal Sisma +1 指示物#1
+[T12 主1] 敌方 下地: Detection Tower
+[T12 主1] 敌方 施放: Samut, Tyrant Smasher
+[T12 主1] 敌方 结算进场: Samut, Tyrant Smasher
+[T12 主1] 指示物: Samut, Tyrant Smasher +5 忠诚
+[T12 主1] 指示物: Samut, Tyrant Smasher -1 忠诚
+[T12 主1] 敌方 异能结算: Samut, Tyrant Smasher
+[T12 主1] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Samut, Tyrant Smasher]
+[T12 战斗开始] 敌方 异能结算: Halana and Alena, Partners
+[T12 战斗开始] 指示物: Goreclaw, Terror of Qal Sisma +5 指示物#1
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Siege Veteran
+[T13 主1] 我方 施放: Siege Veteran
+[T13 主1] 我方 结算进场: Siege Veteran
+[T13 战斗开始] 我方 异能结算: Siege Veteran
+[T13 战斗开始] 指示物: Myrel, Shield of Argive +1 指示物#1
+[T13 战斗开始] 我方 异能结算: Siege Veteran
+[T13 战斗开始] 指示物: Myrel, Shield of Argive +1 指示物#1
+
+--- Turn 14 [敌方 misterich] ---
+[T14 主1] 敌方 异能结算: Bard Class
+[T14 主1] 生命变化: 敌方 13 -> 15 (+2) [来自 The Great Henge]
+[T14 主1] 敌方 异能结算: Bard Class
+[T14 主1] 指示物: Samut, Tyrant Smasher -1 忠诚
+[T14 主1] 敌方 异能结算: Samut, Tyrant Smasher
+[T14 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Samut, Tyrant Smasher]
+[T14 战斗开始] 敌方 异能结算: Halana and Alena, Partners
+[T14 战斗开始] 指示物: Goreclaw, Terror of Qal Sisma +5 指示物#1
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Myrel, Shield of Argive
+[T15 主1] 我方 施放: Leonin Vanguard
+[T15 主1] 我方 结算进场: Leonin Vanguard
+[T15 战斗开始] 我方 异能结算: Leonin Vanguard
+[T15 战斗开始] 生命变化: 我方 20 -> 21 (+1) [来自 Leonin Vanguard]
+[T15 战斗开始] 我方 异能结算: Siege Veteran
+[T15 战斗开始] 指示物: Leonin Vanguard +1 指示物#1
+[T15 战斗开始] 我方 异能结算: Siege Veteran
+[T15 战斗开始] 指示物: Myrel, Shield of Argive +1 指示物#1
+[T15 宣告攻击] 我方 异能结算: Myrel, Shield of Argive
+[T15 宣告攻击] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Myrel, Shield of Argive]
+[T15 战斗伤害] 伤害: Myrel, Shield of Argive 对 敌方 misterich 造成 9 点伤害
+[T15 战斗伤害] 生命变化: 敌方 15 -> 6 (-9) [来自 Myrel, Shield of Argive]
+[T15 主2] 我方 施放: Myrel, Shield of Argive
+[T15 主2] 我方 结算进场: Myrel, Shield of Argive
+[T15 主2] 我方 的 Myrel, Shield of Argive 传奇规则进坟场
+[T15 主2] 我方 异能结算: Siege Veteran
+[T15 主2] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T15 主2] 我方 异能结算: Siege Veteran
+[T15 主2] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+
+--- Turn 16 [敌方 misterich] ---
+[T16 主1] 敌方 施放: Garruk, Unleashed
+[T16 主1] 生命变化: 敌方 6 -> 8 (+2) [来自 The Great Henge]
+[T16 主1] 敌方 异能结算: Bard Class
+[T16 主1] 敌方 的 Domri's Ambush 从牌库被放逐 [来自 Bard Class]
+[T16 主1] 敌方 的 Mountain 从牌库被放逐 [来自 Bard Class]
+[T16 主1] 敌方 结算进场: Garruk, Unleashed
+[T16 主1] 指示物: Garruk, Unleashed +4 忠诚
+[T16 主1] 敌方 下地: Mountain
+[T16 主1] 敌方 施放: Domri's Ambush
+[T16 主1] 我方 异能结算: Myrel, Shield of Argive
+[T16 主1] 指示物: Halana and Alena, Partners +1 指示物#1
+[T16 主1] 伤害: Halana and Alena, Partners 对 Myrel, Shield of Argive 造成 4 点伤害
+[T16 主1] 敌方 结算进坟场: Domri's Ambush
+[T16 主1] 我方 的 Myrel, Shield of Argive 致命伤害死亡进坟场
+[T16 主1] 我方 异能结算: Siege Veteran
+[T16 主1] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T16 主1] 我方 异能结算: Siege Veteran
+[T16 主1] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T16 主1] 指示物: Samut, Tyrant Smasher -1 忠诚
+[T16 主1] 敌方 异能结算: Samut, Tyrant Smasher
+[T16 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Samut, Tyrant Smasher]
+[T16 主1] 指示物: Garruk, Unleashed +1 忠诚
+[T16 主1] 敌方 异能结算: Garruk, Unleashed
+[T16 战斗开始] 敌方 异能结算: Halana and Alena, Partners
+[T16 战斗开始] 指示物: Goreclaw, Terror of Qal Sisma +9 指示物#1
+[T16 宣告攻击] 敌方 异能结算: Goreclaw, Terror of Qal Sisma
+[T16 先攻伤害] 伤害: Halana and Alena, Partners 对 我方 cureall 造成 10 点伤害
+[T16 先攻伤害] 生命变化: 我方 21 -> 11 (-10) [来自 Halana and Alena, Partners]
+[T16 战斗伤害] 我方 异能结算: Siege Veteran
+[T16 战斗伤害] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T16 战斗伤害] 我方 异能结算: Siege Veteran
+[T16 战斗伤害] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T16 战斗伤害] 我方 异能结算: Siege Veteran
+[T16 战斗伤害] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+[T16 战斗伤害] 我方 异能结算: Siege Veteran
+[T16 战斗伤害] 我方 派出衍生物: Token [神器/生物, Soldier, 1/1] [来自 Siege Veteran]
+
+--- Turn 17 [我方 cureall] ---
+[T17 维持] 生命变化: 我方 11 -> 1 (-10)
+[T17 抓牌] 我方 抓牌: Seachrome Coast
+[T17 主1] 我方 下地: Seachrome Coast
+[T17 战斗开始] 我方 异能结算: Leonin Vanguard
+[T17 战斗开始] 生命变化: 我方 1 -> 2 (+1) [来自 Leonin Vanguard]
+[T17 战斗开始] 我方 异能结算: Siege Veteran
+[T17 战斗开始] 指示物: Leonin Vanguard +1 指示物#1
+[T17 战斗开始] 我方 异能结算: Siege Veteran
+[T17 战斗开始] 指示物: Siege Veteran +1 指示物#1
+[T17 战斗伤害] 伤害: Token [W, 生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Coppercoat Vanguard 对 敌方 misterich 造成 2 点伤害
+[T17 战斗伤害] 伤害: Leonin Vanguard 对 敌方 misterich 造成 4 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Siege Veteran 对 敌方 misterich 造成 4 点伤害
+[T17 战斗伤害] 伤害: Siege Veteran 对 敌方 misterich 造成 3 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 伤害: Token [神器/生物, Soldier, 1/1] 对 敌方 misterich 造成 1 点伤害
+[T17 战斗伤害] 生命变化: 敌方 8 -> -12 (-20) [来自 Token [W, 生物, Soldier, 1/1]]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 17 ===

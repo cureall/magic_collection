@@ -1,0 +1,121 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : d4fb8f87-9dd2-4502-a7ea-16a1b64f6d99
+开始时间 : 2026-09-07T01:32:52
+结束时间 : 2026-09-07T01:37:44
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 我方 cureall  vs  敌方 Tasteoftoenails
+我的套牌 : temp fight bite fun
+掷骰先后 : 我方=7, 敌方=4 -> 我方先手 | 我方调度次数: 0
+我方起手 : Llanowar Wastes, Malamet Battle Glyph, Jaspera Sentinel, Tyvar's Stand, Cavern of Souls, Bushwhack, Glissa Sunslayer
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Llanowar Wastes
+[T1 主1] 我方 施放: Bushwhack
+[T1 主1] 我方 施放选项: 模式选择 (ability#27767)
+[T1 主1] 我方 洗牌库 [来自 Bushwhack]
+[T1 主1] 我方 结算进坟场: Bushwhack
+
+--- Turn 2 [敌方 Tasteoftoenails] ---
+[T2 维持] 生命变化: 我方 20 -> 19 (-1)
+[T2 主1] 敌方 下地: Blightstep Pathway // Searstep Pathway
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Forest
+[T3 主1] 我方 下地: Forest
+[T3 主1] 我方 施放: Jaspera Sentinel
+[T3 主1] 我方 结算进场: Jaspera Sentinel
+
+--- Turn 4 [敌方 Tasteoftoenails] ---
+[T4 主1] 敌方 下地: Blightstep Pathway // Searstep Pathway (背面)
+[T4 主1] 敌方 施放: Bloodtithe Harvester
+[T4 主1] 敌方 结算进场: Bloodtithe Harvester
+[T4 主1] 敌方 异能结算: Bloodtithe Harvester
+[T4 主1] 敌方 派出衍生物: Token [神器, Blood] [来自 Bloodtithe Harvester]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Tail Swipe
+[T5 主1] 我方 下地: Forest
+[T5 主1] 我方 施放: Malamet Battle Glyph
+[T5 主1] 伤害: Jaspera Sentinel 对 Bloodtithe Harvester 造成 1 点伤害
+[T5 主1] 伤害: Bloodtithe Harvester 对 Jaspera Sentinel 造成 3 点伤害
+[T5 主1] 我方 结算进坟场: Malamet Battle Glyph
+[T5 主1] 我方 的 Jaspera Sentinel 致命伤害死亡进坟场
+
+--- Turn 6 [敌方 Tasteoftoenails] ---
+[T6 主1] 敌方 下地: Swamp
+[T6 主1] 敌方 施放: Judith, the Scourge Diva
+[T6 主1] 敌方 结算进场: Judith, the Scourge Diva
+[T6 战斗伤害] 伤害: Bloodtithe Harvester 对 我方 cureall 造成 4 点伤害
+[T6 战斗伤害] 生命变化: 我方 19 -> 15 (-4) [来自 Bloodtithe Harvester]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Mirrex
+[T7 主1] 我方 下地: Cavern of Souls
+[T7 主1] 我方 施放: Glissa Sunslayer
+[T7 主1] 我方 结算进场: Glissa Sunslayer
+
+--- Turn 8 [敌方 Tasteoftoenails] ---
+[T8 主1] 敌方 施放: Juri, Master of the Revue
+[T8 主1] 敌方 结算进场: Juri, Master of the Revue
+[T8 主1] 敌方 下地: Blightstep Pathway // Searstep Pathway (背面)
+[T8 主1] 敌方 牺牲: Bloodtithe Harvester
+[T8 主1] 我方 施放: Tyvar's Stand
+[T8 主1] 我方 施放选项: ChooseX
+[T8 主1] 我方 结算进坟场: Tyvar's Stand
+[T8 主1] 敌方 异能结算: Juri, Master of the Revue
+[T8 主1] 指示物: Juri, Master of the Revue +1 指示物#1
+[T8 主1] 敌方 异能结算: Judith, the Scourge Diva
+[T8 主1] 伤害: Judith, the Scourge Diva 对 我方 cureall 造成 1 点伤害
+[T8 主1] 生命变化: 我方 15 -> 14 (-1) [来自 Judith, the Scourge Diva]
+[T8 主1] 敌方 弃牌: Mountain [来自 Token [神器, Blood]]
+[T8 主1] 敌方 牺牲: Token [神器, Blood]
+[T8 主1] 敌方 异能结算: Juri, Master of the Revue
+[T8 主1] 指示物: Juri, Master of the Revue +1 指示物#1
+[T8 主1] 敌方 异能结算: Token [神器, Blood]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Bushwhack
+[T9 主1] 我方 下地: Mirrex
+[T9 主1] 我方 施放: Tail Swipe
+[T9 主1] 伤害: Glissa Sunslayer 对 Juri, Master of the Revue 造成 4 点伤害
+[T9 主1] 伤害: Juri, Master of the Revue 对 Glissa Sunslayer 造成 4 点伤害
+[T9 主1] 我方 结算进坟场: Tail Swipe
+[T9 主1] 我方 的 Glissa Sunslayer 致命伤害死亡进坟场
+[T9 主1] 敌方 的 Juri, Master of the Revue 致命伤害死亡进坟场
+[T9 主1] 敌方 异能结算: Judith, the Scourge Diva
+[T9 主1] 伤害: Judith, the Scourge Diva 对 我方 cureall 造成 1 点伤害
+[T9 主1] 生命变化: 我方 14 -> 13 (-1) [来自 Judith, the Scourge Diva]
+[T9 主1] 敌方 异能结算: Juri, Master of the Revue
+[T9 主1] 伤害: Juri, Master of the Revue 对 我方 cureall 造成 4 点伤害
+[T9 主1] 生命变化: 我方 13 -> 9 (-4) [来自 Juri, Master of the Revue]
+[T9 主1] 我方 异能结算: Mirrex
+[T9 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+
+--- Turn 10 [敌方 Tasteoftoenails] ---
+[T10 主1] 敌方 下地: Swamp
+[T10 主1] 敌方 施放: Mayhem Devil
+[T10 主1] 敌方 结算进场: Mayhem Devil
+[T10 主1] 敌方 施放: Bloodtithe Harvester
+[T10 主1] 敌方 结算进场: Bloodtithe Harvester
+[T10 主1] 敌方 异能结算: Bloodtithe Harvester
+[T10 主1] 敌方 派出衍生物: Token [神器, Blood] [来自 Bloodtithe Harvester]
+[T10 战斗伤害] 伤害: Judith, the Scourge Diva 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 生命变化: 我方 9 -> 7 (-2) [来自 Judith, the Scourge Diva]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Tail Swipe
+[T11 主1] 我方 施放: Tail Swipe
+[T11 主1] 伤害: Token [神器/生物, Phyrexian Mite, 2/2] 对 Bloodtithe Harvester 造成 2 点伤害
+[T11 主1] 伤害: Bloodtithe Harvester 对 Token [神器/生物, Phyrexian Mite, 2/2] 造成 4 点伤害
+[T11 主1] 我方 结算进坟场: Tail Swipe
+[T11 主1] 我方 的 Token [神器/生物, Phyrexian Mite, 2/2] 致命伤害死亡进坟场
+[T11 主1] 敌方 的 Bloodtithe Harvester 致命伤害死亡进坟场
+[T11 主1] 敌方 异能结算: Judith, the Scourge Diva
+[T11 主1] 伤害: Judith, the Scourge Diva 对 我方 cureall 造成 1 点伤害
+[T11 主1] 生命变化: 我方 7 -> 6 (-1) [来自 Judith, the Scourge Diva]
+[T11 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Tasteoftoenails 获胜 (Concede) | 总回合(半回合): 11 ===

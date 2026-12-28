@@ -1,0 +1,133 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : d2ae928c-66b1-4cbe-a31d-7c91abf504c0
+开始时间 : 2026-09-07T00:58:32
+结束时间 : 2026-09-07T01:05:51
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 敌方 sam  vs  我方 cureall
+我的套牌 : elf his fun
+掷骰先后 : 敌方=8, 我方=5 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Priest of Titania, Nissa, Ascended Animist, Forest, Gala Greeters, Nissa, Ascended Animist, Forest, Forest
+我方牌表 : (60张) 2x A-Llanowar Loamspeaker, 2x Eladamri, Korvecdal, 2x Elvish Mystic, 2x Fierce Empath, 24x Forest, 2x Gala Greeters, 2x Heritage Reclamation, 1x Last March of the Ents, 4x Llanowar Elves, 1x Lumra, Bellow of the Woods, 2x Nissa, Ascended Animist, 1x Nissa, Resurgent Animist, 2x Ojer Kaslem, Deepest Growth // Temple of Cultivation, 2x Outland Liberator // Frenzied Trapbreaker, 2x Priest of Titania, 2x Primeval Titan, 1x Silverback Elder, 2x Tail Swipe, 1x The Great Henge, 2x Tyvar's Stand, 1x Wirewood Symbiote
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 sam] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Bushwhack
+[T1 主1] 展示卡牌 (敌方): [Forest]
+[T1 主1] 敌方 洗牌库 [来自 Bushwhack]
+[T1 主1] 敌方 结算进坟场: Bushwhack
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Outland Liberator // Frenzied Trapbreaker
+[T2 主1] 我方 下地: Forest
+
+--- Turn 3 [敌方 sam] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Ozolith, the Shattered Spire
+[T3 主1] 敌方 结算进场: Ozolith, the Shattered Spire
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Forest
+[T4 主1] 我方 下地: Forest
+[T4 主1] 我方 施放: Priest of Titania
+[T4 主1] 我方 结算进场: Priest of Titania
+
+--- Turn 5 [敌方 sam] ---
+[T5 主1] 敌方 下地: Forest
+[T5 主1] 敌方 施放: Llanowar Tribe
+[T5 主1] 敌方 结算进场: Llanowar Tribe
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Tail Swipe
+[T6 主1] 我方 下地: Forest
+[T6 主1] 我方 施放: Ojer Kaslem, Deepest Growth // Temple of Cultivation
+[T6 主1] 我方 结算进场: Ojer Kaslem, Deepest Growth // Temple of Cultivation
+
+--- Turn 7 [敌方 sam] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Avabruck Caretaker // Hollowhenge Huntmaster
+[T7 主1] 敌方 结算进场: Avabruck Caretaker // Hollowhenge Huntmaster
+[T7 战斗开始] 敌方 异能结算: Avabruck Caretaker // Hollowhenge Huntmaster
+[T7 战斗开始] 指示物: Llanowar Tribe +3 指示物#1
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Forest
+[T8 主1] 我方 下地: Forest
+[T8 主1] 我方 施放: Heritage Reclamation
+[T8 主1] 我方 施放选项: 模式选择 (ability#22564)
+[T8 主1] 敌方 的 Ozolith, the Shattered Spire 被消灭进坟场 [来自 Heritage Reclamation]
+[T8 主1] 我方 结算进坟场: Heritage Reclamation
+[T8 主1] 我方 施放: A-Llanowar Loamspeaker
+[T8 主1] 我方 结算进场: A-Llanowar Loamspeaker
+[T8 战斗伤害] 伤害: Ojer Kaslem, Deepest Growth // Temple of Cultivation 对 敌方 sam 造成 6 点伤害
+[T8 战斗伤害] 生命变化: 敌方 20 -> 14 (-6) [来自 Ojer Kaslem, Deepest Growth // Temple of Cultivation]
+[T8 战斗伤害] 我方 异能结算: Ojer Kaslem, Deepest Growth // Temple of Cultivation
+[T8 战斗伤害] 我方 Forest: 牌库 -> 战场 (Put) [来自 Ojer Kaslem, Deepest Growth // Temple of Cultivation]
+[T8 战斗伤害] 我方 Primeval Titan: 牌库 -> 战场 (Put) [来自 Ojer Kaslem, Deepest Growth // Temple of Cultivation]
+[T8 战斗伤害] 我方 洗牌库 [来自 Ojer Kaslem, Deepest Growth // Temple of Cultivation]
+[T8 战斗伤害] 我方 异能结算: Primeval Titan
+[T8 战斗伤害] 我方 Forest: 牌库 -> 战场 (Put) [来自 Primeval Titan]
+[T8 战斗伤害] 我方 Forest: 牌库 -> 战场 (Put) [来自 Primeval Titan]
+[T8 战斗伤害] 我方 洗牌库 [来自 Primeval Titan]
+[T8 主2] 我方 施放: Tail Swipe
+[T8 主2] 伤害: Llanowar Tribe 对 Primeval Titan 造成 6 点伤害
+[T8 主2] 伤害: Primeval Titan 对 Llanowar Tribe 造成 7 点伤害
+[T8 主2] 我方 结算进坟场: Tail Swipe
+[T8 主2] 敌方 的 Llanowar Tribe 致命伤害死亡进坟场
+
+--- Turn 9 [敌方 sam] ---
+[T9 主1] 敌方 下地: Forest
+[T9 主1] 敌方 施放: Ouroboroid
+[T9 主1] 敌方 结算进场: Ouroboroid
+[T9 主1] 敌方 施放: Hardened Scales
+[T9 主1] 敌方 结算进场: Hardened Scales
+[T9 战斗开始] 敌方 异能结算: Avabruck Caretaker // Hollowhenge Huntmaster
+[T9 战斗开始] 指示物: Ouroboroid +3 指示物#1
+[T9 战斗开始] 敌方 异能结算: Ouroboroid
+[T9 战斗开始] 指示物: Avabruck Caretaker // Hollowhenge Huntmaster +5 指示物#1
+[T9 战斗开始] 指示物: Ouroboroid +5 指示物#1
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Forest
+[T10 主1] 我方 下地: Forest
+[T10 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 我方 牺牲: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 敌方 的 Hardened Scales 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker]
+[T10 战斗伤害] 伤害: Ojer Kaslem, Deepest Growth // Temple of Cultivation 对 Ouroboroid 造成 6 点伤害
+[T10 战斗伤害] 伤害: Ouroboroid 对 Ojer Kaslem, Deepest Growth // Temple of Cultivation 造成 9 点伤害
+[T10 战斗伤害] 我方 的 Ojer Kaslem, Deepest Growth // Temple of Cultivation 致命伤害死亡进坟场
+[T10 战斗伤害] 我方 异能结算: Ojer Kaslem, Deepest Growth // Temple of Cultivation
+[T10 战斗伤害] 我方 的 Ojer Kaslem, Deepest Growth // Temple of Cultivation (背面) 从坟场回到战场 [来自 Ojer Kaslem, Deepest Growth // Temple of Cultivation]
+
+--- Turn 11 [敌方 sam] ---
+[T11 主1] 敌方 下地: Forest
+[T11 主1] 敌方 施放: Cosmic Hunger
+[T11 主1] 伤害: Ouroboroid 对 Primeval Titan 造成 9 点伤害
+[T11 主1] 敌方 结算进坟场: Cosmic Hunger
+[T11 主1] 我方 的 Primeval Titan 致命伤害死亡进坟场
+[T11 战斗开始] 敌方 异能结算: Avabruck Caretaker // Hollowhenge Huntmaster
+[T11 战斗开始] 指示物: Ouroboroid +2 指示物#1
+[T11 战斗开始] 敌方 异能结算: Ouroboroid
+[T11 战斗开始] 指示物: Avabruck Caretaker // Hollowhenge Huntmaster +11 指示物#1
+[T11 战斗开始] 指示物: Ouroboroid +11 指示物#1
+[T11 战斗伤害] 伤害: Avabruck Caretaker // Hollowhenge Huntmaster 对 Priest of Titania 造成 20 点伤害
+[T11 战斗伤害] 伤害: Ouroboroid 对 A-Llanowar Loamspeaker 造成 22 点伤害
+[T11 战斗伤害] 伤害: A-Llanowar Loamspeaker 对 Ouroboroid 造成 1 点伤害
+[T11 战斗伤害] 伤害: Priest of Titania 对 Avabruck Caretaker // Hollowhenge Huntmaster 造成 1 点伤害
+[T11 战斗伤害] 我方 的 Priest of Titania 致命伤害死亡进坟场
+[T11 战斗伤害] 我方 的 A-Llanowar Loamspeaker 致命伤害死亡进坟场
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Forest
+[T12 主1] 我方 下地: Forest
+[T12 主1] 我方 异能结算: Ojer Kaslem, Deepest Growth // Temple of Cultivation
+
+--- Turn 13 [敌方 sam] ---
+[T13 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 sam 获胜 (Concede) | 总回合(半回合): 13 ===

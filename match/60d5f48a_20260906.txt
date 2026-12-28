@@ -1,0 +1,225 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 60d5f48a-966e-4736-978d-79a01fb222a5
+开始时间 : 2026-09-06T23:11:54
+结束时间 : 2026-09-06T23:19:41
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 jbomb
+我的套牌 : 2-destroy kill his V2
+掷骰先后 : 我方=18, 敌方=9 -> 我方先手 | 我方调度次数: 0
+我方起手 : Sheoldred, the Apocalypse, Llanowar Wastes, Swamp, Cut Down, Llanowar Wastes, Outland Liberator // Frenzied Trapbreaker, Forest
+我方牌表 : (60张) 1x A-The One Ring, 1x Aclazotz, Deepest Betrayal // Temple of the Dead, 1x Black Sun's Twilight, 1x Blooming Marsh, 1x Boseiju, Who Endures, 2x Cavern of Souls, 2x Cut Down, 2x Deathcap Glade, 2x Deep-Cavern Bat, 2x Duress, 3x Fatal Push, 3x Forest, 1x Gix, Yawgmoth Praetor, 4x Glissa Sunslayer, 3x Go for the Throat, 4x Llanowar Wastes, 1x Maelstrom Pulse, 1x March of Wretched Sorrow, 2x Mirrex, 2x Outland Liberator // Frenzied Trapbreaker, 1x Path of Peril, 1x Sheoldred // The True Scriptures, 1x Sheoldred's Edict, 4x Sheoldred, the Apocalypse, 8x Swamp, 1x Takenuma, Abandoned Mire, 3x Tear Asunder, 1x Virtue of Persistence // Locthwain Scorn, 1x Vraska, Betrayal's Sting
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Swamp
+
+--- Turn 2 [敌方 jbomb] ---
+[T2 主1] 敌方 下地: Kabira Crossroads
+[T2 主1] 敌方 异能结算: Kabira Crossroads
+[T2 主1] 生命变化: 敌方 20 -> 22 (+2) [来自 Kabira Crossroads]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Mirrex
+[T3 主1] 我方 下地: Forest
+[T3 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T3 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+
+--- Turn 4 [敌方 jbomb] ---
+[T4 主1] 敌方 下地: Plains
+[T4 主1] 敌方 施放: Leonin Vanguard
+[T4 主1] 敌方 结算进场: Leonin Vanguard
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Sheoldred's Edict
+[T5 主1] 我方 下地: Llanowar Wastes
+[T5 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 敌方 jbomb 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 敌方 22 -> 20 (-2) [来自 Outland Liberator // Frenzied Trapbreaker]
+
+--- Turn 6 [敌方 jbomb] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 敌方 施放: Banishing Light
+[T6 主1] 敌方 结算进场: Banishing Light
+[T6 主1] 敌方 异能结算: Banishing Light
+[T6 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker 从战场被放逐 [来自 Banishing Light]
+[T6 战斗伤害] 伤害: Leonin Vanguard 对 我方 cureall 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Leonin Vanguard]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Forest
+[T7 主1] 我方 下地: Mirrex
+[T7 主1] 我方 施放: Sheoldred, the Apocalypse
+[T7 主1] 我方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 8 [敌方 jbomb] ---
+[T8 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T8 抓牌] 生命变化: 敌方 20 -> 18 (-2) [来自 Sheoldred, the Apocalypse]
+[T8 主1] 敌方 下地: Plains
+[T8 主1] 敌方 施放: Day of Judgment
+[T8 主1] 敌方 的 Leonin Vanguard 被消灭进坟场 [来自 Day of Judgment]
+[T8 主1] 我方 的 Sheoldred, the Apocalypse 被消灭进坟场 [来自 Day of Judgment]
+[T8 主1] 敌方 结算进坟场: Day of Judgment
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Llanowar Wastes
+[T9 主1] 我方 下地: Forest
+[T9 主1] 我方 异能结算: Mirrex
+[T9 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+
+--- Turn 10 [敌方 jbomb] ---
+[T10 主1] 敌方 施放: Authority of the Consuls
+[T10 主1] 敌方 结算进场: Authority of the Consuls
+[T10 主1] 敌方 施放: Arahbo, the First Fang
+[T10 主1] 敌方 结算进场: Arahbo, the First Fang
+[T10 主1] 我方 施放: Cut Down
+[T10 主1] 敌方 的 Arahbo, the First Fang 被消灭进坟场 [来自 Cut Down]
+[T10 主1] 我方 结算进坟场: Cut Down
+[T10 主1] 敌方 异能结算: Arahbo, the First Fang
+[T10 主1] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Arahbo, the First Fang]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+[T11 主1] 我方 下地: Llanowar Wastes
+[T11 主1] 我方 施放: Sheoldred, the Apocalypse
+[T11 主1] 伤害: Llanowar Wastes 对 我方 cureall 造成 1 点伤害
+[T11 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Llanowar Wastes]
+[T11 主1] 我方 结算进场: Sheoldred, the Apocalypse
+[T11 主1] 敌方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Authority of the Consuls]
+[T11 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Token [W, 生物, Cat, 1/1] 造成 1 点伤害
+[T11 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 1 点伤害
+[T11 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T11 战斗伤害] 敌方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+
+--- Turn 12 [敌方 jbomb] ---
+[T12 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T12 抓牌] 生命变化: 敌方 19 -> 17 (-2) [来自 Sheoldred, the Apocalypse]
+[T12 主1] 敌方 施放: A-Ocelot Pride
+[T12 主1] 敌方 结算进场: A-Ocelot Pride
+[T12 主1] 敌方 施放: A-Ocelot Pride
+[T12 主1] 敌方 结算进场: A-Ocelot Pride
+[T12 战斗开始] 我方 施放: Sheoldred's Edict
+[T12 战斗开始] 我方 施放选项: 模式选择 (ability#186261)
+[T12 战斗开始] 伤害: Llanowar Wastes 对 我方 cureall 造成 1 点伤害
+[T12 战斗开始] 生命变化: 我方 18 -> 17 (-1) [来自 Llanowar Wastes]
+[T12 战斗开始] 敌方 牺牲: A-Ocelot Pride [来自 Sheoldred's Edict]
+[T12 战斗开始] 我方 结算进坟场: Sheoldred's Edict
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+[T13 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T13 抓牌] 生命变化: 我方 17 -> 19 (+2) [来自 Sheoldred, the Apocalypse]
+[T13 主1] 我方 下地: Llanowar Wastes
+[T13 主1] 我方 异能结算: Mirrex
+[T13 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T13 主1] 敌方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Authority of the Consuls]
+[T13 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 敌方 jbomb 造成 4 点伤害
+[T13 战斗伤害] 生命变化: 敌方 18 -> 14 (-4) [来自 Sheoldred, the Apocalypse]
+
+--- Turn 14 [敌方 jbomb] ---
+[T14 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T14 抓牌] 生命变化: 敌方 14 -> 12 (-2) [来自 Sheoldred, the Apocalypse]
+[T14 主1] 敌方 下地: Kabira Crossroads
+[T14 主1] 敌方 异能结算: Kabira Crossroads
+[T14 主1] 生命变化: 敌方 12 -> 14 (+2) [来自 Kabira Crossroads]
+[T14 主1] 敌方 施放: King of the Pride
+[T14 主1] 敌方 结算进场: King of the Pride
+[T14 先攻伤害] 伤害: A-Ocelot Pride 对 我方 cureall 造成 3 点伤害
+[T14 先攻伤害] 生命变化: 我方 19 -> 16 (-3) [来自 A-Ocelot Pride]
+[T14 先攻伤害] 生命变化: 敌方 14 -> 17 (+3) [来自 A-Ocelot Pride]
+[T14 结束] 敌方 异能结算: A-Ocelot Pride
+[T14 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 3/2] [来自 A-Ocelot Pride]
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Swamp
+[T15 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T15 抓牌] 生命变化: 我方 16 -> 18 (+2) [来自 Sheoldred, the Apocalypse]
+[T15 主1] 我方 下地: Swamp
+[T15 主1] 我方 异能结算: Mirrex
+[T15 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T15 主1] 敌方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Authority of the Consuls]
+[T15 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [W, 生物, Cat, 3/2] 造成 1 点伤害
+[T15 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [W, 生物, Cat, 3/2] 造成 3 点伤害
+[T15 战斗伤害] 伤害: Token [W, 生物, Cat, 3/2] 对 Sheoldred, the Apocalypse 造成 3 点伤害
+[T15 战斗伤害] 伤害: Token [W, 生物, Cat, 3/2] 对 Sheoldred, the Apocalypse 造成 3 点伤害
+[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 jbomb 造成 1 点伤害
+[T15 战斗伤害] 指示物: 敌方 jbomb +1 指示物#3
+[T15 战斗伤害] 我方 的 Sheoldred, the Apocalypse 致命伤害死亡进坟场
+[T15 战斗伤害] 敌方 的 Token [W, 生物, Cat, 3/2] 致命伤害死亡进坟场
+[T15 战斗伤害] 敌方 的 Token [W, 生物, Cat, 3/2] 死触死亡进坟场
+[T15 战斗伤害] 生命变化: 敌方 18 -> 17 (-1) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+[T15 主2] 我方 施放: Sheoldred, the Apocalypse
+[T15 主2] 我方 结算进场: Sheoldred, the Apocalypse
+[T15 主2] 敌方 异能结算: Authority of the Consuls
+[T15 主2] 生命变化: 敌方 17 -> 18 (+1) [来自 Authority of the Consuls]
+
+--- Turn 16 [敌方 jbomb] ---
+[T16 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T16 抓牌] 生命变化: 敌方 18 -> 16 (-2) [来自 Sheoldred, the Apocalypse]
+[T16 主1] 敌方 下地: Plains
+[T16 先攻伤害] 伤害: A-Ocelot Pride 对 我方 cureall 造成 3 点伤害
+[T16 先攻伤害] 生命变化: 我方 18 -> 15 (-3) [来自 A-Ocelot Pride]
+[T16 先攻伤害] 生命变化: 敌方 16 -> 19 (+3) [来自 A-Ocelot Pride]
+[T16 战斗伤害] 伤害: King of the Pride 对 我方 cureall 造成 2 点伤害
+[T16 战斗伤害] 生命变化: 我方 15 -> 13 (-2) [来自 King of the Pride]
+[T16 结束] 敌方 异能结算: A-Ocelot Pride
+[T16 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 3/2] [来自 A-Ocelot Pride]
+
+--- Turn 17 [我方 cureall] ---
+[T17 抓牌] 我方 抓牌: Outland Liberator // Frenzied Trapbreaker
+[T17 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T17 抓牌] 生命变化: 我方 13 -> 15 (+2) [来自 Sheoldred, the Apocalypse]
+[T17 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T17 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker (背面)
+[T17 主1] 我方 牺牲: Outland Liberator // Frenzied Trapbreaker [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T17 主1] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker (背面)
+[T17 主1] 敌方 的 Banishing Light 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T17 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker (背面) 从放逐区回到战场 [来自 Banishing Light]
+[T17 主1] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker (背面)
+[T17 主1] 敌方 的 Banishing Light 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T17 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker (背面) 从放逐区回到战场 [来自 Banishing Light]
+[T17 主1] 敌方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Authority of the Consuls]
+[T17 主1] 敌方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Authority of the Consuls]
+[T17 主1] 我方 异能结算: Mirrex
+[T17 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T17 主1] 敌方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Authority of the Consuls]
+
+--- Turn 18 [敌方 jbomb] ---
+[T18 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T18 抓牌] 生命变化: 敌方 22 -> 20 (-2) [来自 Sheoldred, the Apocalypse]
+[T18 主1] 敌方 施放: A-Ocelot Pride
+[T18 主1] 敌方 结算进场: A-Ocelot Pride
+[T18 先攻伤害] 伤害: A-Ocelot Pride 对 Sheoldred, the Apocalypse 造成 3 点伤害
+[T18 先攻伤害] 生命变化: 敌方 20 -> 23 (+3) [来自 A-Ocelot Pride]
+[T18 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 A-Ocelot Pride 造成 4 点伤害
+[T18 战斗伤害] 敌方 的 A-Ocelot Pride 致命伤害死亡进坟场
+[T18 结束] 敌方 异能结算: A-Ocelot Pride
+[T18 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 3/2] [来自 A-Ocelot Pride]
+
+--- Turn 19 [我方 cureall] ---
+[T19 抓牌] 我方 抓牌: Sheoldred // The True Scriptures
+[T19 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T19 抓牌] 生命变化: 我方 15 -> 17 (+2) [来自 Sheoldred, the Apocalypse]
+[T19 宣告攻击] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker (背面)
+[T19 宣告攻击] 敌方 的 Authority of the Consuls 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T19 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker (背面) 对 Token [W, 生物, Cat, 3/2] 造成 3 点伤害
+[T19 战斗伤害] 伤害: Token [W, 生物, Cat, 3/2] 对 Outland Liberator // Frenzied Trapbreaker (背面) 造成 3 点伤害
+[T19 战斗伤害] 我方 的 Outland Liberator // Frenzied Trapbreaker 致命伤害死亡进坟场
+[T19 战斗伤害] 敌方 的 Token [W, 生物, Cat, 3/2] 致命伤害死亡进坟场
+[T19 主2] 我方 施放: Sheoldred // The True Scriptures
+[T19 主2] 我方 结算进场: Sheoldred // The True Scriptures
+[T19 主2] 我方 异能结算: Sheoldred // The True Scriptures
+[T19 主2] 敌方 牺牲: King of the Pride [来自 Sheoldred // The True Scriptures]
+
+--- Turn 20 [敌方 jbomb] ---
+[T20 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T20 抓牌] 生命变化: 敌方 23 -> 21 (-2) [来自 Sheoldred, the Apocalypse]
+[T20 主1] 敌方 下地: Plains
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 20 ===

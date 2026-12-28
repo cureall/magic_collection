@@ -1,0 +1,110 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 0b98e954-83a7-47da-8fe4-90fff3e660be
+开始时间 : 2026-09-06T22:27:01
+结束时间 : 2026-09-06T22:32:41
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 敌方 MagnusPrimus  vs  我方 cureall
+我的套牌 : 4-mono blue his V3
+掷骰先后 : 敌方=17, 我方=9 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Island, Tolarian Terror, Island, Flow of Knowledge, Island, Fading Hope, Counterspell
+我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 2x Negate, 2x Picklock Prankster // Free the Fae, 22x Plains, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 MagnusPrimus] ---
+[T1 主1] 敌方 下地: Plains
+[T1 主1] 敌方 施放: Lunarch Veteran // Luminous Phantom
+[T1 主1] 敌方 结算进场: Lunarch Veteran // Luminous Phantom
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Fading Hope
+[T2 主1] 我方 下地: Island
+
+--- Turn 3 [敌方 MagnusPrimus] ---
+[T3 主1] 敌方 下地: Plains
+[T3 结束] 我方 施放: Fading Hope
+[T3 结束] 敌方 的 Lunarch Veteran // Luminous Phantom 从战场回到手牌 [来自 Fading Hope]
+[T3 结束] 展示卡牌 (敌方): [Lunarch Veteran // Luminous Phantom]
+[T3 结束] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Fading Hope]
+[T3 结束] 我方 结算进坟场: Fading Hope
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Fading Hope
+[T4 主1] 我方 下地: Island
+
+--- Turn 5 [敌方 MagnusPrimus] ---
+[T5 主1] 敌方 下地: Plains
+[T5 主1] 敌方 施放: Lunarch Veteran // Luminous Phantom
+[T5 主1] 敌方 结算进场: Lunarch Veteran // Luminous Phantom
+[T5 结束] 我方 施放: Fading Hope
+[T5 结束] 敌方 的 Lunarch Veteran // Luminous Phantom 从战场回到手牌 [来自 Fading Hope]
+[T5 结束] 展示卡牌 (敌方): [Lunarch Veteran // Luminous Phantom]
+[T5 结束] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Fading Hope]
+[T5 结束] 我方 结算进坟场: Fading Hope
+[T5 结束] 我方 施放: Consider
+[T5 结束] 我方 刺探置入坟场: Island [来自 Consider]
+[T5 结束] 我方 抓牌: Flow of Knowledge [来自 Consider]
+[T5 结束] 我方 结算进坟场: Consider
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Consider
+[T6 主1] 我方 下地: Island
+[T6 主1] 我方 施放: Haughty Djinn
+[T6 主1] 我方 结算进场: Haughty Djinn
+
+--- Turn 7 [敌方 MagnusPrimus] ---
+[T7 主1] 敌方 施放: Lunarch Veteran // Luminous Phantom
+[T7 主1] 敌方 结算进场: Lunarch Veteran // Luminous Phantom
+[T7 主1] 敌方 施放: Leader's Talent
+[T7 主1] 敌方 结算进场: Leader's Talent
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Island
+[T8 主1] 我方 下地: Island
+[T8 战斗伤害] 伤害: Haughty Djinn 对 敌方 MagnusPrimus 造成 3 点伤害
+[T8 战斗伤害] 生命变化: 敌方 20 -> 17 (-3) [来自 Haughty Djinn]
+
+--- Turn 9 [敌方 MagnusPrimus] ---
+[T9 主1] 敌方 施放: Cat Collector
+[T9 主1] 我方 施放: Essence Scatter
+[T9 主1] 敌方 的 Cat Collector 被反击进坟场 [来自 Essence Scatter]
+[T9 主1] 我方 结算进坟场: Essence Scatter
+[T9 宣告攻击] 我方 施放: Consider
+[T9 宣告攻击] 我方 抓牌: Counterspell [来自 Consider]
+[T9 宣告攻击] 我方 结算进坟场: Consider
+[T9 宣告攻击] 敌方 异能结算: Leader's Talent
+[T9 宣告攻击] 指示物: Lunarch Veteran // Luminous Phantom +1 指示物#1
+[T9 战斗伤害] 伤害: Lunarch Veteran // Luminous Phantom 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Lunarch Veteran // Luminous Phantom]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Three Steps Ahead
+[T10 战斗伤害] 伤害: Haughty Djinn 对 敌方 MagnusPrimus 造成 5 点伤害
+[T10 战斗伤害] 生命变化: 敌方 17 -> 12 (-5) [来自 Haughty Djinn]
+
+--- Turn 11 [敌方 MagnusPrimus] ---
+[T11 主1] 敌方 施放: Cat Collector
+[T11 主1] 我方 施放: Three Steps Ahead
+[T11 主1] 我方 施放选项: 模式选择 (ability#171802)
+[T11 主1] 敌方 的 Cat Collector 被反击进坟场 [来自 Three Steps Ahead]
+[T11 主1] 我方 结算进坟场: Three Steps Ahead
+[T11 宣告攻击] 敌方 异能结算: Leader's Talent
+[T11 宣告攻击] 指示物: Lunarch Veteran // Luminous Phantom +1 指示物#1
+[T11 战斗伤害] 伤害: Lunarch Veteran // Luminous Phantom 对 我方 cureall 造成 3 点伤害
+[T11 战斗伤害] 生命变化: 我方 18 -> 15 (-3) [来自 Lunarch Veteran // Luminous Phantom]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Haughty Djinn
+[T12 战斗伤害] 伤害: Haughty Djinn 对 敌方 MagnusPrimus 造成 6 点伤害
+[T12 战斗伤害] 生命变化: 敌方 12 -> 6 (-6) [来自 Haughty Djinn]
+
+--- Turn 13 [敌方 MagnusPrimus] ---
+[T13 主1] 敌方 下地: Plains
+[T13 主1] 敌方 施放: Makeshift Binding
+[T13 主1] 我方 施放: Counterspell
+[T13 主1] 敌方 的 Makeshift Binding 被反击进坟场 [来自 Counterspell]
+[T13 主1] 我方 结算进坟场: Counterspell
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 13 ===

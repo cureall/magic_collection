@@ -1,0 +1,116 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 4c9e577b-eef2-4f15-82b2-026787ca473e
+开始时间 : 2026-09-07T02:04:32
+结束时间 : 2026-09-07T02:10:22
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 我方 cureall  vs  敌方 Do4
+我的套牌 : 8 wu soldier his fun
+掷骰先后 : 我方=15, 敌方=4 -> 我方先手 | 我方调度次数: 0
+我方起手 : Adarkar Wastes, Coppercoat Vanguard, Zephyr Sentinel, Seachrome Coast, Siege Veteran, Leonin Vanguard, Yotian Frontliner
+我方牌表 : (60张) 3x Adarkar Wastes, 4x Cavern of Souls, 4x Coppercoat Vanguard, 2x Deserted Beach, 2x Halo Fountain, 1x Harbin, Vanguard Aviator, 2x Leonin Vanguard, 3x Myrel, Shield of Argive, 2x Ossification, 13x Plains, 1x Platoon Dispenser, 4x Protect the Negotiators, 1x Recruitment Officer, 4x Resolute Reinforcements, 1x Seachrome Coast, 2x Siege Veteran, 1x Skystrike Officer, 1x Valiant Veteran, 2x Warden of the Inner Sky, 3x Yotian Frontliner, 4x Zephyr Sentinel
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Seachrome Coast
+[T1 主1] 我方 施放: Leonin Vanguard
+[T1 主1] 我方 结算进场: Leonin Vanguard
+
+--- Turn 2 [敌方 Do4] ---
+[T2 主1] 敌方 下地: Scoured Barrens
+[T2 主1] 敌方 异能结算: Scoured Barrens
+[T2 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Scoured Barrens]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Resolute Reinforcements
+[T3 主1] 我方 下地: Adarkar Wastes
+[T3 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Do4 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 敌方 21 -> 20 (-1) [来自 Leonin Vanguard]
+
+--- Turn 4 [敌方 Do4] ---
+[T4 主1] 敌方 下地: Swamp
+[T4 主1] 敌方 施放: Zul Ashur, Lich Lord
+[T4 主1] 敌方 结算进场: Zul Ashur, Lich Lord
+[T4 结束] 我方 施放: Resolute Reinforcements
+[T4 结束] 我方 结算进场: Resolute Reinforcements
+[T4 结束] 我方 异能结算: Resolute Reinforcements
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Resolute Reinforcements]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Cavern of Souls
+[T5 主1] 我方 下地: Cavern of Souls
+[T5 主1] 我方 施放: Siege Veteran
+[T5 主1] 我方 结算进场: Siege Veteran
+[T5 战斗开始] 我方 异能结算: Leonin Vanguard
+[T5 战斗开始] 生命变化: 我方 20 -> 21 (+1) [来自 Leonin Vanguard]
+[T5 战斗开始] 我方 异能结算: Siege Veteran
+[T5 战斗开始] 指示物: Siege Veteran +1 指示物#1
+[T5 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Do4 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Leonin Vanguard]
+
+--- Turn 6 [敌方 Do4] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 敌方 施放: Hero's Downfall
+[T6 主1] 我方 的 Siege Veteran 被消灭进坟场 [来自 Hero's Downfall]
+[T6 主1] 敌方 结算进坟场: Hero's Downfall
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Zephyr Sentinel
+[T7 主1] 我方 施放: Coppercoat Vanguard
+[T7 主1] 我方 结算进场: Coppercoat Vanguard
+[T7 主1] 我方 施放: Yotian Frontliner
+[T7 主1] 我方 结算进场: Yotian Frontliner
+[T7 战斗开始] 我方 异能结算: Leonin Vanguard
+[T7 战斗开始] 生命变化: 我方 21 -> 22 (+1) [来自 Leonin Vanguard]
+[T7 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Do4 造成 2 点伤害
+[T7 战斗伤害] 伤害: Resolute Reinforcements 对 敌方 Do4 造成 2 点伤害
+[T7 战斗伤害] 生命变化: 敌方 18 -> 14 (-4) [来自 Leonin Vanguard]
+
+--- Turn 8 [敌方 Do4] ---
+[T8 主1] 敌方 下地: Plains
+[T8 主1] 敌方 施放: Roaming Throne
+[T8 主1] 敌方 结算进场: Roaming Throne
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Zephyr Sentinel
+[T9 战斗开始] 我方 异能结算: Leonin Vanguard
+[T9 战斗开始] 生命变化: 我方 22 -> 23 (+1) [来自 Leonin Vanguard]
+
+--- Turn 10 [敌方 Do4] ---
+[T10 宣告阻挡] 敌方 施放: Restoration Magic
+[T10 宣告阻挡] 我方 施放: Zephyr Sentinel
+[T10 宣告阻挡] 我方 结算进场: Zephyr Sentinel
+[T10 宣告阻挡] 我方 异能结算: Zephyr Sentinel
+[T10 宣告阻挡] 我方 的 Coppercoat Vanguard 从战场回到手牌 [来自 Zephyr Sentinel]
+[T10 宣告阻挡] 指示物: Zephyr Sentinel +1 指示物#1
+[T10 宣告阻挡] 敌方 结算进坟场: Restoration Magic
+[T10 宣告阻挡] 生命变化: 敌方 14 -> 17 (+3) [来自 Restoration Magic]
+[T10 战斗伤害] 伤害: Roaming Throne 对 Resolute Reinforcements 造成 4 点伤害
+[T10 战斗伤害] 伤害: Resolute Reinforcements 对 Roaming Throne 造成 1 点伤害
+[T10 战斗伤害] 伤害: Zul Ashur, Lich Lord 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 我方 的 Resolute Reinforcements 致命伤害死亡进坟场
+[T10 战斗伤害] 生命变化: 我方 23 -> 21 (-2) [来自 Zul Ashur, Lich Lord]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Yotian Frontliner
+[T11 主1] 我方 施放: Coppercoat Vanguard
+[T11 主1] 我方 结算进场: Coppercoat Vanguard
+[T11 战斗开始] 我方 异能结算: Leonin Vanguard
+[T11 战斗开始] 生命变化: 我方 21 -> 22 (+1) [来自 Leonin Vanguard]
+[T11 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Do4 造成 2 点伤害
+[T11 战斗伤害] 伤害: Zephyr Sentinel 对 敌方 Do4 造成 4 点伤害
+[T11 战斗伤害] 生命变化: 敌方 17 -> 11 (-6) [来自 Leonin Vanguard]
+
+--- Turn 12 [敌方 Do4] ---
+[T12 主1] 敌方 下地: Swamp
+[T12 主1] 敌方 施放: Split Up
+[T12 主1] 我方 的 Leonin Vanguard 被消灭进坟场 [来自 Split Up]
+[T12 主1] 我方 的 Zephyr Sentinel 被消灭进坟场 [来自 Split Up]
+[T12 主1] 敌方 结算进坟场: Split Up
+[T12 宣告阻挡] 敌方 施放: Restoration Magic
+[T12 宣告阻挡] 敌方 结算进坟场: Restoration Magic
+[T12 宣告阻挡] 生命变化: 敌方 11 -> 14 (+3) [来自 Restoration Magic]
+[T12 战斗伤害] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Do4 获胜 (Concede) | 总回合(半回合): 12 ===

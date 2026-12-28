@@ -1,0 +1,120 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
+开始时间 : 2026-09-06T22:32:42
+结束时间 : 2026-09-06T22:39:21
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 我方 cureall  vs  敌方 lrvro
+我的套牌 : 4-mono blue his V3
+掷骰先后 : 我方=2, 敌方=18 -> 敌方先手 | 我方调度次数: 2
+我方起手 : Island, Consider, Island, Shore Up, Three Steps Ahead, Sleight of Hand, Island
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 lrvro] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Elvish Mystic
+[T1 主1] 敌方 结算进场: Elvish Mystic
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Island
+[T2 主1] 我方 下地: Island
+
+--- Turn 3 [敌方 lrvro] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Elvish Mystic
+[T3 主1] 敌方 结算进场: Elvish Mystic
+[T3 主1] 敌方 施放: Dwynen's Elite
+[T3 主1] 我方 施放: Consider
+[T3 主1] 我方 刺探置入坟场: Island [来自 Consider]
+[T3 主1] 我方 抓牌: Island [来自 Consider]
+[T3 主1] 我方 结算进坟场: Consider
+[T3 主1] 敌方 结算进场: Dwynen's Elite
+[T3 主1] 敌方 异能结算: Dwynen's Elite
+[T3 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 1/1] [来自 Dwynen's Elite]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Surgical Extraction
+[T4 主1] 我方 下地: Island
+
+--- Turn 5 [敌方 lrvro] ---
+[T5 主1] 敌方 下地: Forest
+[T5 主1] 敌方 施放: Bushwhack
+[T5 主1] 展示卡牌 (敌方): [Forest]
+[T5 主1] 敌方 洗牌库 [来自 Bushwhack]
+[T5 主1] 敌方 结算进坟场: Bushwhack
+[T5 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 20 -> 17 (-3) [来自 Dwynen's Elite]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Island
+[T6 主1] 我方 下地: Island
+
+--- Turn 7 [敌方 lrvro] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Elvish Archdruid
+[T7 主1] 我方 施放: Three Steps Ahead
+[T7 主1] 我方 施放选项: 模式选择 (ability#171802)
+[T7 主1] 敌方 的 Elvish Archdruid 被反击进坟场 [来自 Three Steps Ahead]
+[T7 主1] 我方 结算进坟场: Three Steps Ahead
+[T7 主1] 敌方 施放: Fauna Shaman
+[T7 主1] 敌方 结算进场: Fauna Shaman
+[T7 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T7 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
+[T7 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
+[T7 战斗伤害] 生命变化: 我方 17 -> 13 (-4) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Consider
+[T8 主1] 我方 下地: Island
+
+--- Turn 9 [敌方 lrvro] ---
+[T9 主1] 敌方 下地: Forest
+[T9 宣告攻击] 我方 施放: Consider
+[T9 宣告攻击] 我方 刺探置入坟场: Island [来自 Consider]
+[T9 宣告攻击] 我方 抓牌: Island [来自 Consider]
+[T9 宣告攻击] 我方 结算进坟场: Consider
+[T9 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 生命变化: 我方 13 -> 8 (-5) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Sleight of Hand
+[T10 主1] 我方 下地: Island
+[T10 主1] 我方 施放: Sleight of Hand
+[T10 主1] 我方 结算进坟场: Sleight of Hand
+
+--- Turn 11 [敌方 lrvro] ---
+[T11 主1] 敌方 弃牌: Unknown#97672 [G, 生物, Elf Druid] [来自 Fauna Shaman]
+[T11 主1] 敌方 异能结算: Fauna Shaman
+[T11 主1] 展示卡牌 (敌方): [Allosaurus Shepherd]
+[T11 主1] 敌方 洗牌库 [来自 Fauna Shaman]
+[T11 主1] 敌方 施放: Allosaurus Shepherd
+[T11 主1] 我方 施放: Three Steps Ahead
+[T11 主1] 我方 施放选项: 模式选择 (ability#171804)
+[T11 主1] 我方 抓牌: Essence Scatter [来自 Three Steps Ahead]
+[T11 主1] 我方 抓牌: Fading Hope [来自 Three Steps Ahead]
+[T11 主1] 我方 弃牌: Island [来自 Three Steps Ahead]
+[T11 主1] 我方 结算进坟场: Three Steps Ahead
+[T11 主1] 敌方 结算进场: Allosaurus Shepherd
+[T11 主1] 敌方 施放: Ouroboroid
+[T11 主1] 敌方 结算进场: Ouroboroid
+[T11 主1] 我方 施放: Fading Hope
+[T11 主1] 敌方 的 Ouroboroid 从战场回到手牌 [来自 Fading Hope]
+[T11 主1] 我方 结算进坟场: Fading Hope
+[T11 主1] 展示卡牌 (敌方): [Ouroboroid]
+[T11 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T11 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
+[T11 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
+[T11 战斗伤害] 生命变化: 我方 8 -> 4 (-4) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Essence Scatter
+[T12 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 lrvro 获胜 (Concede) | 总回合(半回合): 12 ===

@@ -1,0 +1,111 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 708e5afa-03f6-48c5-9a00-cdafb4202904
+开始时间 : 2026-09-06T23:20:14
+结束时间 : 2026-09-06T23:23:34
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Lostpharoah
+我的套牌 : 2-destroy kill his V2
+掷骰先后 : 我方=15, 敌方=7 -> 我方先手 | 我方调度次数: 1
+我方起手 : Forest, Sheoldred, the Apocalypse, Aclazotz, Deepest Betrayal // Temple of the Dead, Sheoldred's Edict, Swamp, Tear Asunder, Tear Asunder
+我方牌表 : (60张) 1x A-The One Ring, 1x Aclazotz, Deepest Betrayal // Temple of the Dead, 1x Black Sun's Twilight, 1x Blooming Marsh, 1x Boseiju, Who Endures, 2x Cavern of Souls, 2x Cut Down, 2x Deathcap Glade, 2x Deep-Cavern Bat, 2x Duress, 3x Fatal Push, 3x Forest, 1x Gix, Yawgmoth Praetor, 4x Glissa Sunslayer, 3x Go for the Throat, 4x Llanowar Wastes, 1x Maelstrom Pulse, 1x March of Wretched Sorrow, 2x Mirrex, 2x Outland Liberator // Frenzied Trapbreaker, 1x Path of Peril, 1x Sheoldred // The True Scriptures, 1x Sheoldred's Edict, 4x Sheoldred, the Apocalypse, 8x Swamp, 1x Takenuma, Abandoned Mire, 3x Tear Asunder, 1x Virtue of Persistence // Locthwain Scorn, 1x Vraska, Betrayal's Sting
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Cavern of Souls
+
+--- Turn 2 [敌方 Lostpharoah] ---
+[T2 主1] 敌方 下地: Temple of Abandon
+[T2 主1] 敌方 异能结算: Temple of Abandon
+[T2 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Temple of Abandon]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Tear Asunder
+[T3 主1] 我方 下地: Mirrex
+
+--- Turn 4 [敌方 Lostpharoah] ---
+[T4 主1] 敌方 下地: Mountain
+[T4 主1] 敌方 施放: Ral's Reinforcements
+[T4 主1] 敌方 结算进坟场: Ral's Reinforcements
+[T4 主1] 敌方 派出衍生物: Token [UR, 生物, Elemental, 1/1] [来自 Ral's Reinforcements]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+
+--- Turn 6 [敌方 Lostpharoah] ---
+[T6 主1] 敌方 下地: Mountain
+[T6 主1] 敌方 施放: Krenko's Command
+[T6 主1] 敌方 结算进坟场: Krenko's Command
+[T6 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Krenko's Command]
+[T6 战斗伤害] 伤害: Token [UR, 生物, Elemental, 1/1] 对 我方 cureall 造成 1 点伤害
+[T6 战斗伤害] 伤害: Token [UR, 生物, Elemental, 1/1] 对 我方 cureall 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Token [UR, 生物, Elemental, 1/1]]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Forest
+[T7 主1] 我方 下地: Forest
+[T7 主1] 我方 施放: Glissa Sunslayer
+[T7 主1] 我方 结算进场: Glissa Sunslayer
+
+--- Turn 8 [敌方 Lostpharoah] ---
+[T8 主1] 敌方 下地: Temple of Abandon
+[T8 主1] 敌方 异能结算: Temple of Abandon
+[T8 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Temple of Abandon]
+[T8 主1] 敌方 施放: Verdant Command
+[T8 主1] 敌方 结算进坟场: Verdant Command
+[T8 主1] 敌方 派出衍生物: Token [G, 生物, Squirrel, 1/1] [来自 Verdant Command]
+[T8 主1] 生命变化: 敌方 20 -> 23 (+3) [来自 Verdant Command]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Virtue of Persistence // Locthwain Scorn
+[T9 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Lostpharoah 造成 3 点伤害
+[T9 先攻伤害] 生命变化: 敌方 23 -> 20 (-3) [来自 Glissa Sunslayer]
+[T9 先攻伤害] 我方 施放选项: 模式选择 (ability#133425)
+[T9 先攻伤害] 我方 异能结算: Glissa Sunslayer
+[T9 先攻伤害] 我方 抓牌: Deep-Cavern Bat [来自 Glissa Sunslayer]
+[T9 先攻伤害] 生命变化: 我方 18 -> 17 (-1) [来自 Glissa Sunslayer]
+
+--- Turn 10 [敌方 Lostpharoah] ---
+[T10 主1] 敌方 下地: Forest
+[T10 主1] 敌方 施放: Wild Onslaught
+[T10 主1] 指示物: Token [UR, 生物, Elemental, 2/2] +1 指示物#1
+[T10 主1] 指示物: Token [UR, 生物, Elemental, 2/2] +1 指示物#1
+[T10 主1] 指示物: Token [R, 生物, Goblin, 2/2] +1 指示物#1
+[T10 主1] 指示物: Token [R, 生物, Goblin, 2/2] +1 指示物#1
+[T10 主1] 指示物: Token [G, 生物, Squirrel, 2/2] +1 指示物#1
+[T10 主1] 指示物: Token [G, 生物, Squirrel, 2/2] +1 指示物#1
+[T10 主1] 敌方 结算进坟场: Wild Onslaught
+[T10 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 伤害: Token [UR, 生物, Elemental, 2/2] 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 伤害: Token [UR, 生物, Elemental, 2/2] 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 生命变化: 我方 17 -> 9 (-8) [来自 Token [R, 生物, Goblin, 2/2]]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Llanowar Wastes
+[T11 主1] 我方 下地: Llanowar Wastes
+[T11 主1] 我方 施放: Sheoldred, the Apocalypse
+[T11 主1] 伤害: Llanowar Wastes 对 我方 cureall 造成 1 点伤害
+[T11 主1] 生命变化: 我方 9 -> 8 (-1) [来自 Llanowar Wastes]
+[T11 主1] 我方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 12 [敌方 Lostpharoah] ---
+[T12 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T12 抓牌] 生命变化: 敌方 20 -> 18 (-2) [来自 Sheoldred, the Apocalypse]
+[T12 主1] 敌方 下地: Mountain
+[T12 主1] 敌方 施放: Krenko's Command
+[T12 主1] 敌方 结算进坟场: Krenko's Command
+[T12 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Krenko's Command]
+[T12 先攻伤害] 伤害: Glissa Sunslayer 对 Token [R, 生物, Goblin, 2/2] 造成 3 点伤害
+[T12 先攻伤害] 敌方 的 Token [R, 生物, Goblin, 2/2] 致命伤害死亡进坟场
+[T12 战斗伤害] 伤害: Token [G, 生物, Squirrel, 2/2] 对 Sheoldred, the Apocalypse 造成 2 点伤害
+[T12 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [G, 生物, Squirrel, 2/2] 造成 4 点伤害
+[T12 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 战斗伤害] 伤害: Token [UR, 生物, Elemental, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 战斗伤害] 伤害: Token [G, 生物, Squirrel, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 战斗伤害] 伤害: Token [UR, 生物, Elemental, 2/2] 对 我方 cureall 造成 2 点伤害
+[T12 战斗伤害] 敌方 的 Token [G, 生物, Squirrel, 1/1] 致命伤害死亡进坟场
+
+============================================================
+=== 对局结束: 敌方 Lostpharoah 获胜 (Game) | 总回合(半回合): 12 ===
