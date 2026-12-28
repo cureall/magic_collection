@@ -1,0 +1,86 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 0015fd2b-4935-4fe5-91cf-807376406135
+开始时间 : 2026-12-27T21:24:44
+结束时间 : 2026-12-27T21:29:14
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 RoyalGuard  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=11, 我方=9 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Skrelv, Defector Mite, Razorverge Thicket, Erode, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Brushland, Plains, Patriar's Humiliation
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 RoyalGuard] ---
+[T1 主1] 敌方 下地: Stomping Ground
+[T1 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T1 主1] 敌方 施放: Kumano Faces Kakkazan // Etching of Kumano
+[T1 主1] 敌方 结算进场: Kumano Faces Kakkazan // Etching of Kumano
+[T1 主1] 指示物: Kumano Faces Kakkazan // Etching of Kumano +1 指示物#108
+[T1 主1] 敌方 异能结算: Kumano Faces Kakkazan // Etching of Kumano
+[T1 主1] 伤害: Kumano Faces Kakkazan // Etching of Kumano 对 我方 cureall 造成 1 点伤害
+[T1 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Kumano Faces Kakkazan // Etching of Kumano]
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Belladonna Took
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Skrelv, Defector Mite
+[T2 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 3 [敌方 RoyalGuard] ---
+[T3 主1] 指示物: Kumano Faces Kakkazan // Etching of Kumano +1 指示物#108
+[T3 主1] 敌方 异能结算: Kumano Faces Kakkazan // Etching of Kumano
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Burning-Tree Emissary
+[T3 主1] 敌方 异能结算: Kumano Faces Kakkazan // Etching of Kumano
+[T3 主1] 敌方 结算进场: Burning-Tree Emissary
+[T3 主1] 指示物: Burning-Tree Emissary +1 指示物#1
+[T3 主1] 敌方 异能结算: Burning-Tree Emissary
+[T3 主1] 敌方 施放: Zhur-Taa Goblin
+[T3 主1] 敌方 结算进场: Zhur-Taa Goblin
+[T3 主1] 指示物: Zhur-Taa Goblin +1 指示物#1
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Gala Greeters
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Gala Greeters
+[T4 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 5 [敌方 RoyalGuard] ---
+[T5 主1] 指示物: Kumano Faces Kakkazan // Etching of Kumano +1 指示物#108
+[T5 主1] 敌方 异能结算: Kumano Faces Kakkazan // Etching of Kumano
+[T5 主1] 敌方 的 Kumano Faces Kakkazan // Etching of Kumano 从战场被放逐
+[T5 主1] 敌方 的 Kumano Faces Kakkazan // Etching of Kumano (背面) 从放逐区回到战场 [来自 Kumano Faces Kakkazan // Etching of Kumano]
+[T5 主1] 敌方 下地: Karplusan Forest
+[T5 主1] 敌方 施放: Yavimaya Iconoclast
+[T5 主1] 敌方 结算进场: Yavimaya Iconoclast
+[T5 主1] 敌方 异能结算: Yavimaya Iconoclast
+[T5 战斗伤害] 伤害: Burning-Tree Emissary 对 我方 cureall 造成 3 点伤害
+[T5 战斗伤害] 伤害: Zhur-Taa Goblin 对 我方 cureall 造成 3 点伤害
+[T5 战斗伤害] 伤害: Kumano Faces Kakkazan // Etching of Kumano (背面) 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 伤害: Yavimaya Iconoclast 对 我方 cureall 造成 4 点伤害
+[T5 战斗伤害] 生命变化: 我方 19 -> 7 (-12) [来自 Burning-Tree Emissary]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Voice of Resurgence
+[T6 主1] 我方 下地: Brushland
+[T6 主1] 我方 施放: Voice of Resurgence
+[T6 主1] 我方 结算进场: Voice of Resurgence
+[T6 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 生命变化: 我方 7 -> 9 (+2) [来自 Gala Greeters]
+
+--- Turn 7 [敌方 RoyalGuard] ---
+[T7 主1] 敌方 施放: Ahn-Crop Crasher
+[T7 主1] 我方 施放: Patriar's Humiliation
+[T7 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T7 主1] 生命变化: 我方 9 -> 8 (-1) [来自 Brushland]
+[T7 主1] 伤害: Patriar's Humiliation 对 Yavimaya Iconoclast 造成 3 点伤害
+[T7 主1] 我方 结算进坟场: Patriar's Humiliation
+[T7 主1] 敌方 的 Yavimaya Iconoclast 致命伤害死亡进坟场
+[T7 主1] 敌方 结算进场: Ahn-Crop Crasher
+[T7 宣告攻击] 敌方 异能结算: Ahn-Crop Crasher
+[T7 宣告阻挡] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 RoyalGuard 获胜 (Concede) | 总回合(半回合): 7 ===

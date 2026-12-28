@@ -1,0 +1,192 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 79ee4502-d252-4733-9976-12a7e383d46e
+开始时间 : 2026-12-27T20:45:24
+结束时间 : 2026-12-27T20:49:48
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 haeger von hagen
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=11, 敌方=15 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Soul Warden, Belladonna Took, Soul Warden, Plains, Reprieve, Haliya, Guided by Light, Overgrown Farmland
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 haeger von hagen] ---
+[T1 主1] 敌方 下地: Mana Confluence
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Soul Warden
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Soul Warden
+[T2 主1] 我方 结算进场: Soul Warden
+
+--- Turn 3 [敌方 haeger von hagen] ---
+[T3 主1] 敌方 下地: Plains
+[T3 主1] 敌方 施放: Bishop of Wings
+[T3 主1] 生命变化: 敌方 20 -> 19 (-1) [来自 Mana Confluence]
+[T3 主1] 敌方 结算进场: Bishop of Wings
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Sheltered by Ghosts
+[T4 主1] 我方 下地: Overgrown Farmland
+[T4 主1] 我方 施放: Haliya, Guided by Light
+[T4 主1] 我方 结算进场: Haliya, Guided by Light
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 5 [敌方 haeger von hagen] ---
+[T5 主1] 敌方 下地: Nykthos, Shrine to Nyx
+[T5 主1] 敌方 施放: Righteous Valkyrie
+[T5 主1] 生命变化: 敌方 19 -> 18 (-1) [来自 Mana Confluence]
+[T5 主1] 敌方 结算进场: Righteous Valkyrie
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T5 主1] 敌方 异能结算: Bishop of Wings
+[T5 主1] 生命变化: 敌方 18 -> 22 (+4) [来自 Bishop of Wings]
+[T5 战斗伤害] 伤害: Bishop of Wings 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 24 -> 23 (-1) [来自 Bishop of Wings]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 我方 施放: Belladonna Took
+[T6 主1] 我方 结算进场: Belladonna Took
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+
+--- Turn 7 [敌方 haeger von hagen] ---
+[T7 主1] 敌方 施放: Resplendent Angel
+[T7 主1] 生命变化: 敌方 22 -> 21 (-1) [来自 Mana Confluence]
+[T7 主1] 敌方 结算进场: Resplendent Angel
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T7 主1] 敌方 异能结算: Bishop of Wings
+[T7 主1] 生命变化: 敌方 21 -> 25 (+4) [来自 Bishop of Wings]
+[T7 主1] 敌方 异能结算: Righteous Valkyrie
+[T7 主1] 生命变化: 敌方 25 -> 28 (+3) [来自 Righteous Valkyrie]
+[T7 战斗伤害] 伤害: Bishop of Wings 对 我方 cureall 造成 3 点伤害
+[T7 战斗伤害] 伤害: Righteous Valkyrie 对 我方 cureall 造成 4 点伤害
+[T7 战斗伤害] 生命变化: 我方 25 -> 18 (-7) [来自 Bishop of Wings]
+[T7 结束] 敌方 异能结算: Resplendent Angel
+[T7 结束] 敌方 派出衍生物: Token [W, 生物, Angel, 6/6] [来自 Resplendent Angel]
+[T7 结束] 我方 异能结算: Soul Warden
+[T7 结束] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
+[T7 结束] 敌方 异能结算: Bishop of Wings
+[T7 结束] 生命变化: 敌方 28 -> 32 (+4) [来自 Bishop of Wings]
+[T7 结束] 敌方 异能结算: Righteous Valkyrie
+[T7 结束] 生命变化: 敌方 32 -> 38 (+6) [来自 Righteous Valkyrie]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Mirrex
+[T8 主1] 我方 下地: Mirrex
+[T8 主1] 我方 施放: Sheltered by Ghosts
+[T8 主1] 我方 结算进场: Sheltered by Ghosts
+[T8 主1] 贴附: Sheltered by Ghosts -> Belladonna Took
+[T8 主1] 我方 异能结算: Sheltered by Ghosts
+[T8 主1] 敌方 的 Resplendent Angel 从战场被放逐 [来自 Sheltered by Ghosts]
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+
+--- Turn 9 [敌方 haeger von hagen] ---
+[T9 主1] 生命变化: 敌方 38 -> 37 (-1) [来自 Mana Confluence]
+[T9 主1] 敌方 施放: Voice of the Blessed
+[T9 主1] 敌方 结算进场: Voice of the Blessed
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 异能结算: Righteous Valkyrie
+[T9 主1] 生命变化: 敌方 37 -> 41 (+4) [来自 Righteous Valkyrie]
+[T9 主1] 敌方 异能结算: Voice of the Blessed
+[T9 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T9 主1] 敌方 施放: Speaker of the Heavens
+[T9 主1] 敌方 结算进场: Speaker of the Heavens
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 异能结算: Righteous Valkyrie
+[T9 主1] 生命变化: 敌方 41 -> 44 (+3) [来自 Righteous Valkyrie]
+[T9 主1] 敌方 异能结算: Voice of the Blessed
+[T9 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T9 战斗伤害] 伤害: Token [W, 生物, Angel, 6/6] 对 我方 cureall 造成 6 点伤害
+[T9 战斗伤害] 生命变化: 我方 24 -> 18 (-6) [来自 Token [W, 生物, Angel, 6/6]]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Razorverge Thicket
+[T10 主1] 我方 下地: Razorverge Thicket
+[T10 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 施放: Soul Warden
+[T10 主1] 我方 结算进场: Soul Warden
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+
+--- Turn 11 [敌方 haeger von hagen] ---
+[T11 主1] 生命变化: 敌方 44 -> 43 (-1) [来自 Mana Confluence]
+[T11 主1] 敌方 施放: Leonardo, Cutting Edge
+[T11 主1] 敌方 结算进场: Leonardo, Cutting Edge
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T11 主1] 敌方 施放: Authority of the Consuls
+[T11 主1] 敌方 结算进场: Authority of the Consuls
+[T11 主1] 敌方 施放: Righteous Valkyrie
+[T11 主1] 敌方 结算进场: Righteous Valkyrie
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T11 主1] 敌方 异能结算: Bishop of Wings
+[T11 主1] 生命变化: 敌方 43 -> 47 (+4) [来自 Bishop of Wings]
+[T11 主1] 敌方 异能结算: Leonardo, Cutting Edge
+[T11 主1] 指示物: Leonardo, Cutting Edge +1 指示物#1
+[T11 主1] 敌方 异能结算: Voice of the Blessed
+[T11 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T11 主1] 敌方 异能结算: Righteous Valkyrie
+[T11 主1] 生命变化: 敌方 47 -> 55 (+8) [来自 Righteous Valkyrie]
+[T11 主1] 敌方 异能结算: Leonardo, Cutting Edge
+[T11 主1] 指示物: Leonardo, Cutting Edge +1 指示物#1
+[T11 主1] 敌方 异能结算: Voice of the Blessed
+[T11 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T11 主1] 敌方 异能结算: Speaker of the Heavens
+[T11 主1] 敌方 派出衍生物: Token [W, 生物, Angel, 8/8] [来自 Speaker of the Heavens]
+[T11 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 haeger von hagen 获胜 (Concede) | 总回合(半回合): 11 ===

@@ -1,0 +1,180 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 4e3b17a9-c9ce-4f05-a64d-1954e5a9fe39
+开始时间 : 2026-12-27T21:32:55
+结束时间 : 2026-12-27T21:39:30
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 metalslime  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=15, 我方=14 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Plains, Erode, Mirrex, Unknown#106453 [W, 结界], Unknown#106453 [W, 结界], Plains, Patriar's Humiliation
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+[开局] 敌方 异能结算: Devourer of Destiny
+[开局] 展示卡牌 (敌方): [Devourer of Destiny]
+
+--- Turn 1 [敌方 metalslime] ---
+[T1 维持] 敌方 异能结算: Devourer of Destiny
+[T1 维持] 展示卡牌 (敌方): [Devourer of Destiny]
+[T1 维持] 敌方 异能结算: Devourer of Destiny
+[T1 维持] 敌方 的 Malevolent Rumble 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 维持] 敌方 的 Kozilek's Command 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 维持] 敌方 的 Breeding Pool 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 维持] 敌方 异能结算: Devourer of Destiny
+[T1 维持] 敌方 的 Sowing Mycospawn 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 维持] 敌方 的 Ugin, Eye of the Storms 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 维持] 敌方 的 Unknown#84968 [地] 从牌库被放逐 [来自 Devourer of Destiny]
+[T1 主1] 敌方 下地: Forest
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Soul Warden
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 metalslime] ---
+[T3 主1] 敌方 下地: Ugin's Labyrinth
+[T3 主1] 敌方 异能结算: Ugin's Labyrinth
+[T3 主1] 敌方 的 Devourer of Destiny 从手牌被放逐 [来自 Ugin's Labyrinth]
+[T3 主1] 敌方 施放: Kozilek's Command
+[T3 主1] 我方 的 Ocelot Pride 从战场被放逐 [来自 Kozilek's Command]
+[T3 主1] 敌方 结算进坟场: Kozilek's Command
+[T3 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Kozilek's Command]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Brushland
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Gala Greeters
+[T4 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 5 [敌方 metalslime] ---
+[T5 主1] 敌方 下地: Forest
+[T5 主1] 敌方 施放: Malevolent Rumble
+[T5 主1] 敌方 Cavern of Souls: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T5 主1] 敌方 Breeding Pool: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T5 主1] 敌方 Breeding Pool: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T5 主1] 敌方 结算进坟场: Malevolent Rumble
+[T5 主1] 展示卡牌 (敌方): [Sire of Seven Deaths]
+[T5 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Malevolent Rumble]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Soul Warden
+[T6 主1] 我方 结算进场: Soul Warden
+[T6 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T6 主1] 我方 施放: Skrelv, Defector Mite
+[T6 主1] 我方 结算进场: Skrelv, Defector Mite
+[T6 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 指示物: Gala Greeters +1 指示物#1
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T6 战斗伤害] 伤害: Gala Greeters 对 敌方 metalslime 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Gala Greeters]
+
+--- Turn 7 [敌方 metalslime] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Devourer of Destiny
+[T7 主1] 敌方 牺牲: Token [生物, Eldrazi Spawn]
+[T7 主1] 敌方 牺牲: Token [生物, Eldrazi Spawn]
+[T7 主1] 敌方 异能结算: Devourer of Destiny
+[T7 主1] 我方 的 Gala Greeters 从战场被放逐 [来自 Devourer of Destiny]
+[T7 主1] 敌方 结算进场: Devourer of Destiny
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Mirrex
+[T8 主1] 我方 下地: Mirrex
+
+--- Turn 9 [敌方 metalslime] ---
+[T9 主1] 敌方 下地: Cavern of Souls
+[T9 主1] 敌方 施放: Sowing Mycospawn
+[T9 主1] 我方 异能结算: Mirrex
+[T9 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 异能结算: Sowing Mycospawn
+[T9 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Sowing Mycospawn]
+[T9 主1] 敌方 洗牌库 [来自 Sowing Mycospawn]
+[T9 主1] 敌方 异能结算: Sowing Mycospawn
+[T9 主1] 我方 的 Mirrex 从战场被放逐 [来自 Sowing Mycospawn]
+[T9 主1] 敌方 结算进场: Sowing Mycospawn
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T9 战斗伤害] 伤害: Devourer of Destiny 对 我方 cureall 造成 6 点伤害
+[T9 战斗伤害] 生命变化: 我方 24 -> 18 (-6) [来自 Devourer of Destiny]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Thraben Charm
+[T10 主1] 我方 下地: Mirrex
+[T10 主1] 生命变化: 我方 18 -> 16 (-2) [来自 Skrelv, Defector Mite]
+[T10 主1] 我方 异能结算: Skrelv, Defector Mite
+
+--- Turn 11 [敌方 metalslime] ---
+[T11 主1] 敌方 施放: Malevolent Rumble
+[T11 主1] 敌方 Utopia Sprawl: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T11 主1] 敌方 Ugin's Binding: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T11 主1] 敌方 Ugin, Eye of the Storms: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T11 主1] 敌方 结算进坟场: Malevolent Rumble
+[T11 主1] 展示卡牌 (敌方): [Chalice of the Void]
+[T11 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Malevolent Rumble]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 16 -> 17 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 施放: Unknown#71573 [神器]
+[T11 主1] 敌方 结算进场: Unknown#71573 [神器]
+[T11 主1] 敌方 施放: Chalice of the Void
+[T11 主1] 敌方 结算进场: Chalice of the Void
+[T11 主1] 指示物: Chalice of the Void +1 指示物#19
+[T11 战斗伤害] 伤害: Sowing Mycospawn 对 我方 cureall 造成 3 点伤害
+[T11 战斗伤害] 伤害: Devourer of Destiny 对 我方 cureall 造成 6 点伤害
+[T11 战斗伤害] 生命变化: 我方 17 -> 8 (-9) [来自 Sowing Mycospawn]
+[T11 结束] 我方 异能结算: Mirrex
+[T11 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T11 结束] 我方 异能结算: Soul Warden
+[T11 结束] 生命变化: 我方 8 -> 9 (+1) [来自 Soul Warden]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Political Triumph
+[T12 主1] 我方 下地: Brushland
+[T12 主1] 我方 施放: Political Triumph
+[T12 主1] 敌方 异能结算: Chalice of the Void
+[T12 主1] 我方 的 Political Triumph 被反击进坟场 [来自 Chalice of the Void]
+[T12 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 metalslime 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 metalslime 造成 1 点伤害
+[T12 战斗伤害] 伤害: Soul Warden 对 敌方 metalslime 造成 1 点伤害
+[T12 战斗伤害] 指示物: 敌方 metalslime +2 指示物#3
+[T12 战斗伤害] 生命变化: 敌方 18 -> 15 (-3) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+
+--- Turn 13 [敌方 metalslime] ---
+[T13 宣告阻挡] 我方 施放: Thraben Charm
+[T13 宣告阻挡] 我方 施放选项: 模式选择 (ability#172208)
+[T13 宣告阻挡] 伤害: Thraben Charm 对 Devourer of Destiny 造成 8 点伤害
+[T13 宣告阻挡] 我方 结算进坟场: Thraben Charm
+[T13 宣告阻挡] 敌方 的 Devourer of Destiny 致命伤害死亡进坟场
+[T13 战斗伤害] 伤害: Sowing Mycospawn 对 我方 cureall 造成 3 点伤害
+[T13 战斗伤害] 生命变化: 我方 9 -> 6 (-3) [来自 Sowing Mycospawn]
+[T13 主2] 敌方 施放: Utopia Sprawl
+[T13 主2] 敌方 异能结算: Chalice of the Void
+[T13 主2] 敌方 的 Utopia Sprawl 被反击进坟场 [来自 Chalice of the Void]
+[T13 主2] 敌方 施放: Sire of Seven Deaths
+[T13 主2] 敌方 异能结算: Ugin's Binding
+[T13 主2] 敌方 的 Ugin's Binding 从坟场被放逐
+[T13 主2] 敌方 异能结算: Ugin's Binding
+[T13 主2] 我方 的 Soul Warden 从战场回到手牌 [来自 Ugin's Binding]
+[T13 主2] 我方 的 Token [神器, Treasure] 从战场回到手牌 [来自 Ugin's Binding]
+[T13 主2] 我方 的 Skrelv, Defector Mite 从战场回到手牌 [来自 Ugin's Binding]
+[T13 主2] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 从战场回到手牌 [来自 Ugin's Binding]
+[T13 主2] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 从战场回到手牌 [来自 Ugin's Binding]
+[T13 主2] 敌方 结算进场: Sire of Seven Deaths
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Razorverge Thicket
+[T14 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 metalslime 获胜 (Concede) | 总回合(半回合): 14 ===

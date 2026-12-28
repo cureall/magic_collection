@@ -1,0 +1,117 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 50409c73-8986-4d57-8f46-08a7712b35b6
+开始时间 : 2026-12-27T22:05:35
+结束时间 : 2026-12-27T22:13:45
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Coyote
+我的套牌 : 2-destroy kill his VD
+掷骰先后 : 我方=10, 敌方=13 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Thoughtseize, Forest, Swamp, Sheoldred, the Apocalypse, Aclazotz, Deepest Betrayal // Temple of the Dead, Llanowar Wastes, Deep-Cavern Bat
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Coyote] ---
+[T1 主1] 敌方 下地: Sacred Foundry
+[T1 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T1 主1] 敌方 施放: Esper Sentinel
+[T1 主1] 敌方 结算进场: Esper Sentinel
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Swamp
+[T2 主1] 我方 下地: Swamp
+
+--- Turn 3 [敌方 Coyote] ---
+[T3 主1] 敌方 下地: Sacred Foundry
+[T3 主1] 生命变化: 敌方 18 -> 16 (-2)
+[T3 主1] 敌方 施放: Sram, Senior Edificer
+[T3 主1] 敌方 结算进场: Sram, Senior Edificer
+[T3 战斗伤害] 伤害: Esper Sentinel 对 我方 cureall 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Esper Sentinel]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Sheoldred, the Apocalypse
+[T4 主1] 我方 下地: Forest
+[T4 主1] 我方 施放: Outland Liberator // Frenzied Trapbreaker
+[T4 主1] 我方 结算进场: Outland Liberator // Frenzied Trapbreaker
+
+--- Turn 5 [敌方 Coyote] ---
+[T5 主1] 敌方 施放: Hushbringer
+[T5 主1] 敌方 结算进场: Hushbringer
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Swamp
+[T6 主1] 我方 下地: Swamp
+
+--- Turn 7 [敌方 Coyote] ---
+[T7 主1] 敌方 下地: Inspiring Vantage
+[T7 主1] 敌方 施放: Light-Paws, Emperor's Voice
+[T7 主1] 敌方 结算进场: Light-Paws, Emperor's Voice
+[T7 主1] 敌方 施放: Ethereal Armor
+[T7 主1] 敌方 异能结算: Sram, Senior Edificer
+[T7 主1] 敌方 结算进场: Ethereal Armor
+[T7 主1] 贴附: Ethereal Armor -> Hushbringer
+[T7 主1] 敌方 异能结算: Light-Paws, Emperor's Voice
+[T7 主1] 敌方 Radiant Grace // Radiant Restraints: 牌库 -> 战场 (Put) [来自 Light-Paws, Emperor's Voice]
+[T7 主1] 贴附: Radiant Grace // Radiant Restraints -> Light-Paws, Emperor's Voice
+[T7 主1] 敌方 洗牌库 [来自 Light-Paws, Emperor's Voice]
+[T7 先攻伤害] 伤害: Hushbringer 对 我方 cureall 造成 3 点伤害
+[T7 先攻伤害] 生命变化: 我方 19 -> 16 (-3) [来自 Hushbringer]
+[T7 先攻伤害] 生命变化: 敌方 16 -> 19 (+3) [来自 Hushbringer]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Fatal Push
+[T8 主1] 我方 下地: Swamp
+[T8 主1] 我方 施放: Fatal Push
+[T8 主1] 敌方 异能结算: Esper Sentinel
+[T8 主1] 敌方 的 Light-Paws, Emperor's Voice 被消灭进坟场 [来自 Fatal Push]
+[T8 主1] 我方 结算进坟场: Fatal Push
+[T8 主1] 敌方 的灵气 Radiant Grace // Radiant Restraints 脱落进坟场
+[T8 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker 对 敌方 Coyote 造成 2 点伤害
+[T8 战斗伤害] 生命变化: 敌方 19 -> 17 (-2) [来自 Outland Liberator // Frenzied Trapbreaker]
+
+--- Turn 9 [敌方 Coyote] ---
+[T9 主1] 敌方 施放: Giver of Runes
+[T9 主1] 敌方 结算进场: Giver of Runes
+[T9 主1] 敌方 施放: Ethereal Armor
+[T9 主1] 敌方 异能结算: Sram, Senior Edificer
+[T9 主1] 敌方 结算进场: Ethereal Armor
+[T9 主1] 贴附: Ethereal Armor -> Hushbringer
+[T9 主1] 敌方 下地: Plains
+[T9 先攻伤害] 伤害: Hushbringer 对 我方 cureall 造成 5 点伤害
+[T9 先攻伤害] 生命变化: 我方 16 -> 11 (-5) [来自 Hushbringer]
+[T9 先攻伤害] 生命变化: 敌方 17 -> 22 (+5) [来自 Hushbringer]
+[T9 战斗伤害] 伤害: Esper Sentinel 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 伤害: Sram, Senior Edificer 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 生命变化: 我方 11 -> 8 (-3) [来自 Esper Sentinel]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: The Meathook Massacre
+[T10 主1] 我方 下地: Swamp
+[T10 主1] 我方 牺牲: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 我方 异能结算: Outland Liberator // Frenzied Trapbreaker
+[T10 主1] 敌方 的 Ethereal Armor 被消灭进坟场 [来自 Outland Liberator // Frenzied Trapbreaker]
+[T10 主1] 我方 施放: Sheoldred, the Apocalypse
+[T10 主1] 我方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 11 [敌方 Coyote] ---
+[T11 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
+[T11 抓牌] 生命变化: 敌方 22 -> 20 (-2) [来自 Sheoldred, the Apocalypse]
+[T11 主1] 敌方 施放: Light-Paws, Emperor's Voice
+[T11 主1] 敌方 结算进场: Light-Paws, Emperor's Voice
+[T11 主1] 敌方 施放: Ossification
+[T11 主1] 敌方 异能结算: Sram, Senior Edificer
+[T11 主1] 我方 异能结算: Sheoldred, the Apocalypse
+[T11 主1] 生命变化: 敌方 20 -> 18 (-2) [来自 Sheoldred, the Apocalypse]
+[T11 主1] 敌方 结算进场: Ossification
+[T11 主1] 贴附: Ossification -> Plains
+[T11 主1] 敌方 异能结算: Light-Paws, Emperor's Voice
+[T11 主1] 敌方 All That Glitters: 牌库 -> 战场 (Put) [来自 Light-Paws, Emperor's Voice]
+[T11 主1] 贴附: All That Glitters -> Light-Paws, Emperor's Voice
+[T11 主1] 敌方 洗牌库 [来自 Light-Paws, Emperor's Voice]
+[T11 主1] 敌方 异能结算: Ossification
+[T11 主1] 我方 的 Sheoldred, the Apocalypse 从战场被放逐 [来自 Ossification]
+[T11 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Coyote 获胜 (Concede) | 总回合(半回合): 11 ===

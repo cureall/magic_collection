@@ -1,0 +1,257 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
+开始时间 : 2026-12-27T21:07:38
+结束时间 : 2026-12-27T21:18:36
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 klon113
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=16, 敌方=19 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Haliya, Guided by Light, Duty Beyond Death, Plains, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Brushland, Mirrex, Plains
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 klon113] ---
+[T1 主1] 敌方 下地: Overgrown Tomb
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 klon113] ---
+[T3 主1] 敌方 下地: Breeding Pool
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Mirrex
+[T4 主1] 我方 下地: Boseiju, Who Endures
+[T4 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T4 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T4 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T4 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T4 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T4 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T4 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+
+--- Turn 5 [敌方 klon113] ---
+[T5 主1] 敌方 下地: Wastewood Verge
+[T5 主1] 敌方 施放: Awaken the Honored Dead
+[T5 主1] 敌方 结算进场: Awaken the Honored Dead
+[T5 主1] 指示物: Awaken the Honored Dead +1 指示物#108
+[T5 主1] 敌方 异能结算: Awaken the Honored Dead
+[T5 主1] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 被消灭进坟场 [来自 Awaken the Honored Dead]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 我方 下地: Mirrex
+[T6 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 7 [敌方 klon113] ---
+[T7 主1] 指示物: Awaken the Honored Dead +1 指示物#108
+[T7 主1] 敌方 异能结算: Awaken the Honored Dead
+[T7 主1] 敌方 磨牌: Swamp [来自 Awaken the Honored Dead]
+[T7 主1] 敌方 磨牌: Willowrush Verge [来自 Awaken the Honored Dead]
+[T7 主1] 敌方 磨牌: Awaken the Honored Dead
+[T7 主1] 敌方 下地: Overgrown Tomb
+[T7 主1] 敌方 下地: Overgrown Tomb
+[T7 主1] 敌方 施放: Kiora, the Rising Tide
+[T7 主1] 敌方 结算进场: Kiora, the Rising Tide
+[T7 主1] 敌方 异能结算: Kiora, the Rising Tide
+[T7 主1] 敌方 弃牌: Deceit [来自 Kiora, the Rising Tide]
+[T7 主1] 敌方 弃牌: Forest [来自 Kiora, the Rising Tide]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Ocelot Pride
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -4 忠诚
+[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]
+[T8 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 9 [敌方 klon113] ---
+[T9 主1] 指示物: Awaken the Honored Dead +1 指示物#108
+[T9 主1] 敌方 异能结算: Awaken the Honored Dead
+[T9 主1] 敌方 弃牌: Kiora, the Rising Tide [来自 Awaken the Honored Dead]
+[T9 主1] 敌方 牺牲: Awaken the Honored Dead
+[T9 主1] 敌方 异能结算: Awaken the Honored Dead
+[T9 主1] 敌方 的 Deceit 从坟场回到手牌 [来自 Awaken the Honored Dead]
+[T9 主1] 展示卡牌 (敌方): [Deceit]
+[T9 主1] 敌方 下地: Swamp
+[T9 主1] 敌方 施放: Deceit
+[T9 主1] 敌方 结算进场: Deceit
+[T9 主1] 敌方 异能结算: Deceit
+[T9 主1] 我方 弃牌: Ocelot Pride [来自 Deceit]
+[T9 主1] 敌方 异能结算: Deceit
+[T9 主1] 敌方 牺牲: Deceit
+[T9 主1] 敌方 施放: Formidable Speaker
+[T9 主1] 敌方 结算进场: Formidable Speaker
+[T9 主1] 敌方 异能结算: Formidable Speaker
+[T9 主1] 敌方 弃牌: Overlord of the Balemurk [来自 Formidable Speaker]
+[T9 主1] 展示卡牌 (敌方): [Overlord of the Balemurk]
+[T9 主1] 敌方 洗牌库 [来自 Formidable Speaker]
+[T9 宣告攻击] 敌方 异能结算: Kiora, the Rising Tide
+[T9 宣告攻击] 敌方 派出衍生物: Token [U, 生物, Octopus, 8/8] [来自 Kiora, the Rising Tide]
+[T9 战斗伤害] 伤害: Kiora, the Rising Tide 对 Token [W, 生物, Cat Soldier, 3/3] 造成 3 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 3/3] 对 Kiora, the Rising Tide 造成 3 点伤害
+[T9 战斗伤害] 敌方 的 Kiora, the Rising Tide 致命伤害死亡进坟场
+[T9 战斗伤害] 我方 的 Token [W, 生物, Cat Soldier, 3/3] 致命伤害死亡进坟场
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Enduring Innocence
+[T10 主1] 我方 施放: Haliya, Guided by Light
+[T10 主1] 我方 结算进场: Haliya, Guided by Light
+[T10 主1] 我方 异能结算: Haliya, Guided by Light
+[T10 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Haliya, Guided by Light]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T10 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 11 [敌方 klon113] ---
+[T11 主1] 敌方 下地: Breeding Pool
+[T11 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T11 主1] 敌方 施放: Overlord of the Balemurk
+[T11 主1] 敌方 结算进场: Overlord of the Balemurk
+[T11 主1] 敌方 异能结算: Overlord of the Balemurk
+[T11 主1] 敌方 磨牌: Forest [来自 Overlord of the Balemurk]
+[T11 主1] 敌方 磨牌: Ardyn, the Usurper [来自 Overlord of the Balemurk]
+[T11 主1] 敌方 磨牌: Bringer of the Last Gift [来自 Overlord of the Balemurk]
+[T11 主1] 敌方 磨牌: Watery Grave [来自 Overlord of the Balemurk]
+[T11 主1] 敌方 的 Kiora, the Rising Tide 从坟场回到手牌 [来自 Overlord of the Balemurk]
+[T11 主1] 展示卡牌 (敌方): [Kiora, the Rising Tide]
+[T11 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 8 点伤害
+[T11 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -4 忠诚
+[T11 战斗伤害] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Brushland
+[T12 主1] 我方 下地: Brushland
+[T12 主1] 我方 施放: Enduring Innocence
+[T12 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T12 主1] 生命变化: 我方 27 -> 26 (-1) [来自 Brushland]
+[T12 主1] 我方 结算进场: Enduring Innocence
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 13 [敌方 klon113] ---
+[T13 主1] 敌方 下地: Breeding Pool
+[T13 主1] 敌方 施放: Kiora, the Rising Tide
+[T13 主1] 敌方 结算进场: Kiora, the Rising Tide
+[T13 主1] 敌方 异能结算: Kiora, the Rising Tide
+[T13 主1] 敌方 弃牌: Superior Spider-Man [来自 Kiora, the Rising Tide]
+[T13 主1] 敌方 弃牌: Ulamog, the Defiler [来自 Kiora, the Rising Tide]
+[T13 宣告攻击] 敌方 异能结算: Overlord of the Balemurk
+[T13 宣告攻击] 敌方 磨牌: Gloomlake Verge [来自 Overlord of the Balemurk]
+[T13 宣告攻击] 敌方 磨牌: Island [来自 Overlord of the Balemurk]
+[T13 宣告攻击] 敌方 磨牌: Deceit [来自 Overlord of the Balemurk]
+[T13 宣告攻击] 敌方 磨牌: Superior Spider-Man [来自 Overlord of the Balemurk]
+[T13 宣告攻击] 敌方 的 Superior Spider-Man 从坟场回到手牌 [来自 Overlord of the Balemurk]
+[T13 宣告攻击] 展示卡牌 (敌方): [Superior Spider-Man]
+[T13 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 我方 cureall 造成 8 点伤害
+[T13 战斗伤害] 伤害: Overlord of the Balemurk 对 我方 cureall 造成 5 点伤害
+[T13 战斗伤害] 生命变化: 我方 27 -> 14 (-13) [来自 Token [U, 生物, Octopus, 8/8]]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Patriar's Humiliation
+[T14 主1] 我方 施放: Patriar's Humiliation
+[T14 主1] 伤害: Patriar's Humiliation 对 Kiora, the Rising Tide 造成 2 点伤害
+[T14 主1] 我方 结算进坟场: Patriar's Humiliation
+[T14 主1] 敌方 的 Kiora, the Rising Tide 致命伤害死亡进坟场
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 15 [敌方 klon113] ---
+[T15 主1] 敌方 下地: Willowrush Verge
+[T15 宣告攻击] 敌方 异能结算: Overlord of the Balemurk
+[T15 宣告攻击] 敌方 磨牌: Formidable Speaker [来自 Overlord of the Balemurk]
+[T15 宣告攻击] 敌方 磨牌: Terror of the Peaks [来自 Overlord of the Balemurk]
+[T15 宣告攻击] 敌方 磨牌: Awaken the Honored Dead [来自 Overlord of the Balemurk]
+[T15 宣告攻击] 敌方 磨牌: Town Greeter [来自 Overlord of the Balemurk]
+[T15 宣告攻击] 敌方 的 Town Greeter 从坟场回到手牌 [来自 Overlord of the Balemurk]
+[T15 宣告攻击] 展示卡牌 (敌方): [Town Greeter]
+[T15 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 Enduring Innocence 造成 8 点伤害
+[T15 战斗伤害] 伤害: Enduring Innocence 对 Token [U, 生物, Octopus, 8/8] 造成 2 点伤害
+[T15 战斗伤害] 伤害: Overlord of the Balemurk 对 我方 cureall 造成 5 点伤害
+[T15 战斗伤害] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T15 战斗伤害] 生命变化: 我方 14 -> 11 (-3) [来自 Enduring Innocence]
+[T15 战斗伤害] 我方 异能结算: Enduring Innocence
+[T15 战斗伤害] 我方 的 Enduring Innocence 从坟场回到战场
+[T15 主2] 敌方 施放: Town Greeter
+[T15 主2] 敌方 结算进场: Town Greeter
+[T15 主2] 敌方 异能结算: Town Greeter
+[T15 主2] 敌方 磨牌: Watery Grave [来自 Town Greeter]
+[T15 主2] 敌方 磨牌: Terror of the Peaks [来自 Town Greeter]
+[T15 主2] 敌方 磨牌: Terror of the Peaks [来自 Town Greeter]
+[T15 主2] 敌方 磨牌: Ulamog, the Defiler [来自 Town Greeter]
+[T15 主2] 展示卡牌 (敌方): [Watery Grave]
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Mirrex
+[T16 主1] 我方 下地: Mirrex
+[T16 主1] 我方 施放: Belladonna Took
+[T16 主1] 我方 结算进场: Belladonna Took
+[T16 主1] 我方 异能结算: Haliya, Guided by Light
+[T16 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Haliya, Guided by Light]
+[T16 主1] 我方 异能结算: Enduring Innocence
+[T16 主1] 我方 抓牌: Thraben Charm [来自 Enduring Innocence]
+[T16 主1] 我方 施放: Thraben Charm
+[T16 主1] 我方 施放选项: 模式选择 (ability#172209)
+[T16 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 17 [敌方 klon113] ---
+[T17 主1] 敌方 下地: Watery Grave
+[T17 主1] 生命变化: 敌方 18 -> 16 (-2)
+[T17 主1] 敌方 施放: Awaken the Honored Dead
+[T17 主1] 敌方 结算进场: Awaken the Honored Dead
+[T17 主1] 指示物: Awaken the Honored Dead +1 指示物#108
+[T17 主1] 敌方 异能结算: Awaken the Honored Dead
+[T17 主1] 我方 的 Haliya, Guided by Light 被消灭进坟场 [来自 Awaken the Honored Dead]
+[T17 宣告攻击] 敌方 异能结算: Overlord of the Balemurk
+[T17 宣告攻击] 敌方 磨牌: Bringer of the Last Gift [来自 Overlord of the Balemurk]
+[T17 宣告攻击] 敌方 磨牌: Bringer of the Last Gift [来自 Overlord of the Balemurk]
+[T17 宣告攻击] 敌方 磨牌: Ardyn, the Usurper [来自 Overlord of the Balemurk]
+[T17 宣告攻击] 敌方 磨牌: Overgrown Tomb [来自 Overlord of the Balemurk]
+[T17 宣告攻击] 敌方 的 Ardyn, the Usurper 从坟场回到手牌 [来自 Overlord of the Balemurk]
+[T17 宣告攻击] 展示卡牌 (敌方): [Ardyn, the Usurper]
+[T17 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 Belladonna Took 造成 8 点伤害
+[T17 战斗伤害] 伤害: Belladonna Took 对 Token [U, 生物, Octopus, 8/8] 造成 2 点伤害
+[T17 战斗伤害] 伤害: Town Greeter 对 我方 cureall 造成 1 点伤害
+[T17 战斗伤害] 伤害: Formidable Speaker 对 我方 cureall 造成 2 点伤害
+[T17 战斗伤害] 伤害: Overlord of the Balemurk 对 我方 cureall 造成 5 点伤害
+[T17 战斗伤害] 我方 的 Belladonna Took 致命伤害死亡进坟场
+[T17 战斗伤害] 生命变化: 我方 12 -> 4 (-8) [来自 Town Greeter]
+
+--- Turn 18 [我方 cureall] ---
+[T18 抓牌] 我方 抓牌: Essence Channeler
+[T18 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 klon113 获胜 (Concede) | 总回合(半回合): 18 ===
