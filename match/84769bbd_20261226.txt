@@ -1,0 +1,91 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 84769bbd-a7ec-4cbc-8114-c8bc2096dde3
+开始时间 : 2026-12-26T08:59:22
+结束时间 : 2026-12-26T09:02:01
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Skylinerw  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=17, 我方=4 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Reprieve, Plains, Hushwood Verge, Brushland, Duty Beyond Death, Gala Greeters, Unknown#106453 [W, 结界]
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Skylinerw] ---
+[T1 主1] 敌方 下地: Shivan Reef
+[T1 主1] 敌方 施放: Faithless Looting
+[T1 主1] 伤害: Shivan Reef 对 敌方 Skylinerw 造成 1 点伤害
+[T1 主1] 生命变化: 敌方 20 -> 19 (-1) [来自 Shivan Reef]
+[T1 主1] 敌方 弃牌: Valgavoth, Terror Eater [来自 Faithless Looting]
+[T1 主1] 敌方 弃牌: Ulamog, the Defiler [来自 Faithless Looting]
+[T1 主1] 敌方 结算进坟场: Faithless Looting
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Mirrex
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Soul Warden
+[T2 主1] 我方 结算进场: Soul Warden
+
+--- Turn 3 [敌方 Skylinerw] ---
+[T3 主1] 敌方 下地: Darkslick Shores
+[T3 主1] 敌方 施放: Lightning Axe
+[T3 主1] 伤害: Shivan Reef 对 敌方 Skylinerw 造成 1 点伤害
+[T3 主1] 生命变化: 敌方 19 -> 18 (-1) [来自 Shivan Reef]
+[T3 主1] 敌方 弃牌: Ardyn, the Usurper [来自 Lightning Axe]
+[T3 主1] 伤害: Lightning Axe 对 Soul Warden 造成 5 点伤害
+[T3 主1] 敌方 结算进坟场: Lightning Axe
+[T3 主1] 我方 的 Soul Warden 致命伤害死亡进坟场
+[T3 主1] 敌方 施放: Thoughtseize
+[T3 主1] 我方 弃牌: Soul Warden [来自 Thoughtseize]
+[T3 主1] 敌方 结算进坟场: Thoughtseize
+[T3 主1] 生命变化: 敌方 18 -> 16 (-2) [来自 Thoughtseize]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Razorverge Thicket
+[T4 主1] 我方 下地: Razorverge Thicket
+
+--- Turn 5 [敌方 Skylinerw] ---
+[T5 主1] 敌方 下地: Spirebluff Canal
+[T5 主1] 敌方 施放: Unknown#7649 [B, 结界]
+[T5 主1] 敌方 结算进场: Unknown#7649 [B, 结界]
+[T5 主1] 敌方 异能结算: Unknown#7649 [B, 结界, Aura]
+[T5 主1] 敌方 的 Ardyn, the Usurper 从坟场回到战场 [来自 Unknown#7649 [B, 结界, Aura]]
+[T5 主1] 贴附: Unknown#7649 [B, 结界, Aura] -> Ardyn, the Usurper
+[T5 战斗开始] 敌方 异能结算: Ardyn, the Usurper
+[T5 战斗开始] 我方 的 Soul Warden 从坟场被放逐 [来自 Ardyn, the Usurper]
+[T5 战斗开始] 敌方 派出衍生物: Soul Warden [来自 Ardyn, the Usurper]
+[T5 战斗伤害] 伤害: Soul Warden 对 我方 cureall 造成 5 点伤害
+[T5 战斗伤害] 生命变化: 敌方 16 -> 21 (+5) [来自 Soul Warden]
+[T5 战斗伤害] 生命变化: 我方 20 -> 15 (-5) [来自 Soul Warden]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Belladonna Took
+[T6 主1] 我方 下地: Mirrex
+[T6 主1] 我方 施放: Belladonna Took
+[T6 主1] 我方 结算进场: Belladonna Took
+[T6 主1] 敌方 异能结算: Soul Warden
+[T6 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 7 [敌方 Skylinerw] ---
+[T7 主1] 敌方 施放: Faithless Looting
+[T7 主1] 敌方 弃牌: Atraxa, Grand Unifier [来自 Faithless Looting]
+[T7 主1] 敌方 弃牌: Ardyn, the Usurper [来自 Faithless Looting]
+[T7 主1] 敌方 结算进入放逐区: Faithless Looting
+[T7 主1] 敌方 下地: Mana Confluence
+[T7 战斗开始] 敌方 异能结算: Ardyn, the Usurper
+[T7 战斗开始] 敌方 的 Ulamog, the Defiler 从坟场被放逐 [来自 Ardyn, the Usurper]
+[T7 战斗开始] 指示物: Ulamog, the Defiler +10 指示物#1
+[T7 战斗开始] 敌方 派出衍生物: Ulamog, the Defiler [来自 Ardyn, the Usurper]
+[T7 战斗开始] 敌方 异能结算: Soul Warden
+[T7 战斗开始] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+[T7 宣告攻击] 敌方 异能结算: Ulamog, the Defiler
+[T7 宣告攻击] 我方 牺牲: Belladonna Took [来自 Ulamog, the Defiler]
+[T7 宣告攻击] 我方 牺牲: Razorverge Thicket [来自 Ulamog, the Defiler]
+[T7 宣告攻击] 我方 牺牲: Mirrex [来自 Ulamog, the Defiler]
+[T7 宣告攻击] 我方 牺牲: Plains [来自 Ulamog, the Defiler]
+[T7 战斗伤害] 伤害: Ulamog, the Defiler 对 我方 cureall 造成 15 点伤害
+[T7 战斗伤害] 生命变化: 敌方 23 -> 38 (+15) [来自 Ulamog, the Defiler]
+
+============================================================
+=== 对局结束: 敌方 Skylinerw 获胜 (Game) | 总回合(半回合): 7 ===

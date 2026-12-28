@@ -1,0 +1,73 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 02a853b5-c181-418e-9bd5-8e74bdf44e9e
+开始时间 : 2026-12-26T08:17:22
+结束时间 : 2026-12-26T08:20:16
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 MindFreeze
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=17, 敌方=11 -> 我方先手 | 我方调度次数: 1
+我方起手 : Boseiju, Who Endures, Erode, Mirrex, Patriar's Humiliation, Brushland, Haliya, Guided by Light, Haliya, Guided by Light
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Skrelv, Defector Mite
+[T1 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 2 [敌方 MindFreeze] ---
+[T2 主1] 敌方 下地: Wastewood Verge
+[T2 主1] 敌方 施放: Llanowar Elves
+[T2 主1] 敌方 结算进场: Llanowar Elves
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Duty Beyond Death
+[T3 主1] 我方 下地: Brushland
+[T3 主1] 我方 施放: Gala Greeters
+[T3 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T3 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T3 主1] 我方 结算进场: Gala Greeters
+[T3 战斗伤害] 伤害: Skrelv, Defector Mite 对 敌方 MindFreeze 造成 1 点伤害
+[T3 战斗伤害] 指示物: 敌方 MindFreeze +1 指示物#3
+[T3 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Skrelv, Defector Mite]
+
+--- Turn 4 [敌方 MindFreeze] ---
+[T4 主1] 敌方 下地: Underground Mortuary
+[T4 主1] 敌方 异能结算: Underground Mortuary
+[T4 主1] 敌方 刺探置入坟场: Forest [来自 Underground Mortuary]
+[T4 主1] 敌方 施放: Fanatic of Rhonas
+[T4 主1] 敌方 结算进场: Fanatic of Rhonas
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T5 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+
+--- Turn 6 [敌方 MindFreeze] ---
+[T6 主1] 敌方 下地: Ugin's Labyrinth
+[T6 主1] 敌方 异能结算: Ugin's Labyrinth
+[T6 主1] 敌方 的 Ulamog, the Ceaseless Hunger 从手牌被放逐 [来自 Ugin's Labyrinth]
+[T6 主1] 敌方 施放: Shakedown Heavy
+[T6 主1] 敌方 结算进场: Shakedown Heavy
+[T6 主1] 敌方 施放: Fight Rigging
+[T6 主1] 敌方 结算进场: Fight Rigging
+[T6 主1] 敌方 异能结算: Fight Rigging
+[T6 主1] 敌方 的 Unknown#3 从牌库被放逐 [来自 Fight Rigging]
+[T6 主1] 敌方 洗牌库 [来自 Fight Rigging]
+[T6 主1] 敌方 施放: Fanatic of Rhonas
+[T6 主1] 敌方 结算进场: Fanatic of Rhonas
+[T6 战斗开始] 敌方 异能结算: Fight Rigging
+[T6 战斗开始] 指示物: Shakedown Heavy +1 指示物#1
+[T6 战斗开始] 敌方 施放: Ulamog, the Defiler
+[T6 战斗开始] 敌方 结算进场: Ulamog, the Defiler
+[T6 战斗开始] 指示物: Ulamog, the Defiler +10 指示物#1
+[T6 战斗开始] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 MindFreeze 获胜 (Concede) | 总回合(半回合): 6 ===

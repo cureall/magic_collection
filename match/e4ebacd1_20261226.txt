@@ -1,0 +1,114 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e4ebacd1-6c22-46fc-b441-0c2e7a33fafd
+开始时间 : 2026-12-26T08:32:42
+结束时间 : 2026-12-26T08:37:02
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 arcayaletal 
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=11, 敌方=5 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Skrelv, Defector Mite, Plains, Sheltered by Ghosts, Plains, Mirrex, Soul Warden
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 arcayaletal ] ---
+[T2 主1] 敌方 下地: Mana Confluence
+[T2 主1] 敌方 施放: Unknown#99534 [G, 结界]
+[T2 主1] 生命变化: 敌方 20 -> 19 (-1) [来自 Mana Confluence]
+[T2 主1] 敌方 结算进场: Unknown#99534 [G, 结界]
+[T2 主1] 敌方 下地: Hallowed Fountain
+[T2 主1] 生命变化: 敌方 19 -> 17 (-2)
+
+--- Turn 3 [我方 cureall] ---
+[T3 维持] 敌方 施放: Silence
+[T3 维持] 敌方 结算进坟场: Silence
+[T3 抓牌] 我方 抓牌: Voice of Resurgence
+[T3 主1] 我方 下地: Plains
+[T3 先攻伤害] 伤害: Ocelot Pride 对 敌方 arcayaletal  造成 1 点伤害
+[T3 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 敌方 17 -> 16 (-1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 4 [敌方 arcayaletal ] ---
+[T4 主1] 敌方 施放: Unknown#90289 [U, 瞬间, Chorus]
+[T4 主1] 生命变化: 敌方 16 -> 15 (-1) [来自 Mana Confluence]
+[T4 主1] 敌方 结算进坟场: Unknown#90289 [U, 瞬间, Chorus]
+[T4 主1] 敌方 下地: Temple Garden
+[T4 主1] 生命变化: 敌方 15 -> 13 (-2)
+
+--- Turn 5 [我方 cureall] ---
+[T5 维持] 敌方 施放: Silence
+[T5 维持] 敌方 结算进坟场: Silence
+[T5 抓牌] 我方 抓牌: Overgrown Farmland
+[T5 主1] 我方 下地: Overgrown Farmland
+[T5 先攻伤害] 伤害: Ocelot Pride 对 敌方 arcayaletal  造成 1 点伤害
+[T5 先攻伤害] 生命变化: 我方 21 -> 22 (+1) [来自 Ocelot Pride]
+[T5 先攻伤害] 生命变化: 敌方 13 -> 12 (-1) [来自 Ocelot Pride]
+[T5 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 arcayaletal  造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 12 -> 11 (-1) [来自 Token [W, 生物, Cat, 1/1]]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 6 [敌方 arcayaletal ] ---
+[T6 主1] 敌方 施放: Unknown#96863 [G, 结界]
+[T6 主1] 敌方 结算进场: Unknown#96863 [G, 结界]
+[T6 主1] 敌方 施放: Quantum Riddler
+[T6 主1] 生命变化: 敌方 11 -> 10 (-1) [来自 Mana Confluence]
+[T6 主1] 敌方 结算进场: Quantum Riddler
+[T6 主1] 敌方 异能结算: Quantum Riddler
+[T6 结束] 敌方 异能结算: Quantum Riddler
+[T6 结束] 敌方 跃迁放逐(Warp): Quantum Riddler
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Political Triumph
+[T7 主1] 我方 下地: Mirrex
+[T7 主1] 敌方 异能结算: Unknown#96863 [G, 结界]
+[T7 主1] 我方 施放: Political Triumph
+[T7 主1] 我方 结算进场: Political Triumph
+[T7 主1] 我方 施放: Skrelv, Defector Mite
+[T7 主1] 我方 结算进场: Skrelv, Defector Mite
+[T7 主1] 我方 异能结算: Political Triumph
+[T7 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T7 主1] 指示物: Political Triumph +1 指示物#211
+[T7 主1] 我方 施放: Voice of Resurgence
+[T7 主1] 我方 结算进场: Voice of Resurgence
+[T7 主1] 我方 异能结算: Political Triumph
+[T7 主1] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Political Triumph]
+[T7 主1] 指示物: Political Triumph +1 指示物#211
+[T7 先攻伤害] 伤害: Ocelot Pride 对 敌方 arcayaletal  造成 1 点伤害
+[T7 先攻伤害] 生命变化: 我方 22 -> 23 (+1) [来自 Ocelot Pride]
+[T7 先攻伤害] 生命变化: 敌方 10 -> 9 (-1) [来自 Ocelot Pride]
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 arcayaletal  造成 1 点伤害
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 arcayaletal  造成 1 点伤害
+[T7 战斗伤害] 生命变化: 敌方 9 -> 7 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+[T7 结束] 我方 异能结算: Ocelot Pride
+[T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T7 结束] 我方 异能结算: Political Triumph
+[T7 结束] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T7 结束] 指示物: Political Triumph +1 指示物#211
+[T7 结束] 我方 异能结算: Political Triumph
+[T7 结束] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Political Triumph]
+[T7 结束] 指示物: Political Triumph +1 指示物#211
+[T7 结束] 我方 异能结算: Political Triumph
+[T7 结束] 我方 牺牲: Political Triumph
+[T7 结束] 我方 抓牌: Patriar's Humiliation [来自 Political Triumph]
+[T7 结束] 指示物: Ocelot Pride +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Skrelv, Defector Mite +1 指示物#1
+[T7 结束] 指示物: Voice of Resurgence +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T7 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+
+--- Turn 8 [敌方 arcayaletal ] ---
+[T8 主1] 敌方 施放: Stock Up
+[T8 主1] 生命变化: 敌方 7 -> 6 (-1) [来自 Mana Confluence]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 8 ===

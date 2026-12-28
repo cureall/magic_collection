@@ -1,0 +1,158 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : ce22d2e9-2a40-4b1d-844a-04d29ef77597
+开始时间 : 2026-12-26T08:04:03
+结束时间 : 2026-12-26T08:13:32
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Rampage  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=17, 我方=3 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Brushland, Soul Warden, Plains, Gala Greeters, Voice of Resurgence, Soul Warden, Belladonna Took
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Rampage] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Haywire Mite
+[T1 主1] 敌方 结算进场: Haywire Mite
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Soul Warden
+[T2 主1] 我方 结算进场: Soul Warden
+
+--- Turn 3 [敌方 Rampage] ---
+[T3 主1] 敌方 下地: Bojuka Bog
+[T3 主1] 敌方 异能结算: Bojuka Bog
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Brushland
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T4 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T4 主1] 我方 结算进场: Voice of Resurgence
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+
+--- Turn 5 [敌方 Rampage] ---
+[T5 主1] 敌方 下地: Prismatic Vista
+[T5 主1] 敌方 牺牲: Prismatic Vista
+[T5 主1] 生命变化: 敌方 20 -> 19 (-1) [来自 Prismatic Vista]
+[T5 主1] 敌方 异能结算: Prismatic Vista
+[T5 主1] 敌方 Mountain: 牌库 -> 战场 (Put) [来自 Prismatic Vista]
+[T5 主1] 敌方 洗牌库 [来自 Prismatic Vista]
+[T5 主1] 敌方 施放: Vampires' Vengeance
+[T5 主1] 伤害: Vampires' Vengeance 对 Haywire Mite 造成 2 点伤害
+[T5 主1] 伤害: Vampires' Vengeance 对 Soul Warden 造成 2 点伤害
+[T5 主1] 伤害: Vampires' Vengeance 对 Voice of Resurgence 造成 2 点伤害
+[T5 主1] 敌方 结算进坟场: Vampires' Vengeance
+[T5 主1] 敌方 的 Haywire Mite 致命伤害死亡进坟场
+[T5 主1] 我方 的 Soul Warden 致命伤害死亡进坟场
+[T5 主1] 我方 的 Voice of Resurgence 致命伤害死亡进坟场
+[T5 主1] 敌方 派出衍生物: Token [神器, Blood] [来自 Vampires' Vengeance]
+[T5 主1] 我方 异能结算: Voice of Resurgence
+[T5 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 1/1] [来自 Voice of Resurgence]
+[T5 主1] 敌方 异能结算: Haywire Mite
+[T5 主1] 生命变化: 敌方 19 -> 21 (+2) [来自 Haywire Mite]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Gala Greeters
+[T6 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T6 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T6 主1] 我方 结算进场: Gala Greeters
+[T6 主1] 我方 施放: Soul Warden
+[T6 主1] 我方 结算进场: Soul Warden
+[T6 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T6 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 敌方 Rampage 造成 3 点伤害
+[T6 战斗伤害] 生命变化: 敌方 21 -> 18 (-3) [来自 Token [WG, 生物, Elemental, 3/3]]
+
+--- Turn 7 [敌方 Rampage] ---
+[T7 主1] 敌方 施放: Sylvan Scrying
+[T7 主1] 展示卡牌 (敌方): [Shifting Woodland]
+[T7 主1] 敌方 洗牌库 [来自 Sylvan Scrying]
+[T7 主1] 敌方 结算进坟场: Sylvan Scrying
+[T7 主1] 敌方 下地: Shifting Woodland
+[T7 主1] 敌方 施放: Malevolent Rumble
+[T7 主1] 敌方 Prismatic Vista: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T7 主1] 敌方 Malevolent Rumble: 牌库 -> 坟场 (Put)
+[T7 主1] 敌方 Omniscience: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T7 主1] 敌方 结算进坟场: Malevolent Rumble
+[T7 主1] 展示卡牌 (敌方): [Stomping Ground]
+[T7 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Malevolent Rumble]
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Razorverge Thicket
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T8 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T8 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T8 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T8 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T8 主1] 我方 抓牌: Patriar's Humiliation [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T8 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 敌方 Rampage 造成 3 点伤害
+[T8 战斗伤害] 伤害: Gala Greeters 对 敌方 Rampage 造成 1 点伤害
+[T8 战斗伤害] 伤害: Soul Warden 对 敌方 Rampage 造成 1 点伤害
+[T8 战斗伤害] 生命变化: 敌方 18 -> 13 (-5) [来自 Token [WG, 生物, Elemental, 3/3]]
+
+--- Turn 9 [敌方 Rampage] ---
+[T9 主1] 敌方 下地: Stomping Ground
+[T9 主1] 生命变化: 敌方 13 -> 11 (-2)
+[T9 主1] 敌方 异能结算: Shifting Woodland
+[T9 主1] 敌方 施放: Faithless Looting
+[T9 主1] 敌方 弃牌: Mana Confluence [来自 Faithless Looting]
+[T9 主1] 敌方 弃牌: Boseiju, Who Endures [来自 Faithless Looting]
+[T9 主1] 敌方 结算进坟场: Faithless Looting
+[T9 主1] 敌方 施放: God-Pharaoh's Gift
+[T9 主1] 敌方 结算进场: God-Pharaoh's Gift
+[T9 主1] 敌方 施放: Traverse the Ulvenwald
+[T9 主1] 展示卡牌 (敌方): [Atraxa, Grand Unifier]
+[T9 主1] 敌方 洗牌库 [来自 Traverse the Ulvenwald]
+[T9 主1] 敌方 结算进坟场: Traverse the Ulvenwald
+[T9 主1] 敌方 施放: Atraxa, Grand Unifier
+[T9 主1] 敌方 结算进场: Atraxa, Grand Unifier
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T9 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T9 主1] 敌方 异能结算: Atraxa, Grand Unifier
+[T9 主1] 敌方 洗牌库 [来自 Atraxa, Grand Unifier]
+[T9 主1] 展示卡牌 (敌方): [Traverse the Ulvenwald, Boseiju, Who Endures, Haywire Mite, Ulamog, the Defiler]
+[T9 主1] 敌方 施放: Ulamog, the Defiler
+[T9 主1] 我方 施放: Patriar's Humiliation
+[T9 主1] 生命变化: 我方 21 -> 22 (+1)
+[T9 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T9 主1] 敌方 施放: Traverse the Ulvenwald
+[T9 主1] 展示卡牌 (敌方): [Ulamog, the Defiler]
+[T9 主1] 敌方 洗牌库 [来自 Traverse the Ulvenwald]
+[T9 主1] 敌方 结算进坟场: Traverse the Ulvenwald
+[T9 主1] 敌方 施放: Ulamog, the Defiler
+[T9 主1] 敌方 异能结算: Ulamog, the Defiler
+[T9 主1] 我方 的 Haliya, Guided by Light 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Sheltered by Ghosts 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Mirrex 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Plains 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Plains 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Ocelot Pride 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Voice of Resurgence 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Duty Beyond Death 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Enduring Innocence 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Delney, Streetwise Lookout 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 我方 的 Political Triumph 从牌库被放逐 [来自 Ulamog, the Defiler]
+[T9 主1] 敌方 结算进场: Ulamog, the Defiler
+[T9 主1] 指示物: Ulamog, the Defiler +3 指示物#1
+[T9 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Rampage 获胜 (Concede) | 总回合(半回合): 9 ===

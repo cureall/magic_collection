@@ -1,0 +1,200 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : ce694fc8-d4c6-4890-8cad-f56c8368d7eb
+开始时间 : 2026-12-26T08:20:42
+结束时间 : 2026-12-26T08:32:42
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Exthelyon
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=2, 敌方=12 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Plains, Sheltered by Ghosts, Plains, Skrelv, Defector Mite, Ocelot Pride, Voice of Resurgence
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Exthelyon] ---
+[T1 主1] 敌方 下地: Plains
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Essence Channeler
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 Exthelyon] ---
+[T3 主1] 敌方 下地: Island
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Ocelot Pride
+[T4 主1] 我方 结算进场: Ocelot Pride
+[T4 主1] 我方 施放: Skrelv, Defector Mite
+[T4 主1] 我方 结算进场: Skrelv, Defector Mite
+[T4 先攻伤害] 伤害: Ocelot Pride 对 敌方 Exthelyon 造成 1 点伤害
+[T4 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T4 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Ocelot Pride
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Ocelot Pride
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 5 [敌方 Exthelyon] ---
+[T5 主1] 敌方 下地: Glacial Fortress
+[T5 主1] 敌方 施放: Detention Sphere
+[T5 主1] 敌方 结算进场: Detention Sphere
+[T5 主1] 敌方 异能结算: Detention Sphere
+[T5 主1] 我方 的 Ocelot Pride 从战场被放逐 [来自 Detention Sphere]
+[T5 主1] 我方 的 Ocelot Pride 从战场被放逐 [来自 Detention Sphere]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Sheltered by Ghosts
+[T6 主1] 我方 结算进场: Sheltered by Ghosts
+[T6 主1] 贴附: Sheltered by Ghosts -> Token [W, 生物, Cat, 2/1]
+[T6 主1] 我方 异能结算: Sheltered by Ghosts
+[T6 主1] 敌方 的 Detention Sphere 从战场被放逐 [来自 Sheltered by Ghosts]
+[T6 主1] 敌方 异能结算: Detention Sphere
+[T6 主1] 我方 的 Ocelot Pride 从放逐区回到战场 [来自 Detention Sphere]
+[T6 主1] 我方 的 Ocelot Pride 从放逐区回到战场 [来自 Detention Sphere]
+[T6 战斗伤害] 伤害: Token [W, 生物, Cat, 2/1] 对 敌方 Exthelyon 造成 2 点伤害
+[T6 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Exthelyon 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 21 -> 23 (+2) [来自 Token [W, 生物, Cat, 2/1]]
+[T6 战斗伤害] 生命变化: 敌方 19 -> 16 (-3) [来自 Token [W, 生物, Cat, 2/1]]
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 7 [敌方 Exthelyon] ---
+[T7 主1] 敌方 下地: Castle Vantress
+[T7 主1] 敌方 施放: Supreme Verdict
+[T7 主1] 我方 的 Skrelv, Defector Mite 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 2/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Supreme Verdict]
+[T7 主1] 敌方 结算进坟场: Supreme Verdict
+[T7 主1] 我方 的灵气 Sheltered by Ghosts 脱落进坟场
+[T7 主1] 敌方 的 Detention Sphere 从放逐区回到战场 [来自 Sheltered by Ghosts]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Ocelot Pride
+[T8 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T8 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T8 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T8 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T8 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T8 主1] 我方 抓牌: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Ocelot Pride
+[T8 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 9 [敌方 Exthelyon] ---
+[T9 主1] 敌方 施放: Divine Purge
+[T9 主1] 我方 的 Ocelot Pride 从战场被放逐 [来自 Divine Purge]
+[T9 主1] 敌方 结算进坟场: Divine Purge
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T10 主1] 我方 施放: Essence Channeler
+[T10 主1] 我方 结算进场: Essence Channeler
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 异能结算: Essence Channeler
+[T10 主1] 指示物: Essence Channeler +1 指示物#1
+[T10 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -1 忠诚
+[T10 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+
+--- Turn 11 [敌方 Exthelyon] ---
+[T11 主1] 敌方 下地: Hengegate Pathway // Mistgate Pathway (背面)
+[T11 主1] 敌方 施放: Supreme Verdict
+[T11 主1] 我方 的 Essence Channeler 被消灭进坟场 [来自 Supreme Verdict]
+[T11 主1] 敌方 结算进坟场: Supreme Verdict
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Soul Warden
+[T12 主1] 我方 施放: Soul Warden
+[T12 主1] 我方 结算进场: Soul Warden
+[T12 主1] 我方 施放: Ocelot Pride
+[T12 主1] 我方 结算进场: Ocelot Pride
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] -4 忠诚
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T12 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T12 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T12 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T12 主1] 我方 抓牌: Political Triumph [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T12 结束] 我方 异能结算: Ocelot Pride
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T12 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
+[T12 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T12 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+
+--- Turn 13 [敌方 Exthelyon] ---
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 13 ===

@@ -1,0 +1,371 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 4cde4c5a-b5b2-43e3-be36-91a61df44e70
+开始时间 : 2026-12-26T08:37:02
+结束时间 : 2026-12-26T08:51:32
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Rubén  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=8, 我方=16 -> 我方先手 | 我方调度次数: 0
+我方起手 : Soul Warden, Plains, Plains, Haliya, Guided by Light, Brushland, Essence Channeler, Plains
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Soul Warden
+[T1 主1] 我方 结算进场: Soul Warden
+
+--- Turn 2 [敌方 Rubén] ---
+[T2 主1] 敌方 下地: Hive of the Eye Tyrant
+[T2 主1] 敌方 施放: Thoughtseize
+[T2 主1] 我方 弃牌: Essence Channeler [来自 Thoughtseize]
+[T2 主1] 敌方 结算进坟场: Thoughtseize
+[T2 主1] 生命变化: 敌方 20 -> 18 (-2) [来自 Thoughtseize]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 我方 下地: Plains
+[T3 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T3 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T3 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T3 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T3 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 敌方 18 -> 17 (-1) [来自 Soul Warden]
+
+--- Turn 4 [敌方 Rubén] ---
+[T4 主1] 敌方 下地: Field of Ruin
+[T4 主1] 敌方 施放: Sheoldred's Edict
+[T4 主1] 我方 牺牲: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Sheoldred's Edict]
+[T4 主1] 敌方 结算进坟场: Sheoldred's Edict
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Thraben Charm
+[T5 主1] 我方 下地: Plains
+[T5 主1] 我方 施放: Haliya, Guided by Light
+[T5 主1] 我方 结算进场: Haliya, Guided by Light
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T5 主1] 我方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T5 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 17 -> 16 (-1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 6 [敌方 Rubén] ---
+[T6 主1] 敌方 下地: Geier Reach Sanitarium
+[T6 主1] 敌方 施放: Go Blank
+[T6 主1] 我方 弃牌: Brushland [来自 Go Blank]
+[T6 主1] 我方 弃牌: Thraben Charm [来自 Go Blank]
+[T6 主1] 我方 的 Essence Channeler 从坟场被放逐 [来自 Go Blank]
+[T6 主1] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 从坟场被放逐 [来自 Go Blank]
+[T6 主1] 我方 的 Brushland 从坟场被放逐 [来自 Go Blank]
+[T6 主1] 我方 的 Thraben Charm 从坟场被放逐 [来自 Go Blank]
+[T6 主1] 敌方 结算进坟场: Go Blank
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T7 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T7 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T7 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T7 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T7 主1] 我方 抓牌: Ocelot Pride [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T7 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T7 战斗伤害] 伤害: Haliya, Guided by Light 对 敌方 Rubén 造成 3 点伤害
+[T7 战斗伤害] 生命变化: 敌方 16 -> 12 (-4) [来自 Soul Warden]
+[T7 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 8 [敌方 Rubén] ---
+[T8 主1] 敌方 施放: Long Goodbye
+[T8 主1] 我方 的 Haliya, Guided by Light 被消灭进坟场 [来自 Long Goodbye]
+[T8 主1] 敌方 结算进坟场: Long Goodbye
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Plains
+[T9 主1] 我方 下地: Plains
+[T9 主1] 我方 施放: Ocelot Pride
+[T9 主1] 我方 结算进场: Ocelot Pride
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T9 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T9 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T9 战斗伤害] 生命变化: 敌方 12 -> 11 (-1) [来自 Soul Warden]
+[T9 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -1 忠诚
+[T9 主2] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T9 结束] 我方 异能结算: Ocelot Pride
+[T9 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T9 结束] 我方 异能结算: Soul Warden
+[T9 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T9 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+
+--- Turn 10 [敌方 Rubén] ---
+[T10 主1] 敌方 施放: Flunk
+[T10 主1] 敌方 结算进坟场: Flunk
+[T10 主1] 我方 的 Ocelot Pride 防御力归零进坟场
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Gala Greeters
+[T11 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -1 忠诚
+[T11 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T11 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Rubén 造成 1 点伤害
+[T11 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T11 战斗伤害] 生命变化: 敌方 11 -> 9 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+
+--- Turn 12 [敌方 Rubén] ---
+[T12 主1] 敌方 施放: Bandit's Talent
+[T12 主1] 敌方 结算进场: Bandit's Talent
+[T12 主1] 敌方 异能结算: Bandit's Talent
+[T12 主1] 我方 弃牌: Gala Greeters [来自 Bandit's Talent]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Delney, Streetwise Lookout
+[T13 主1] 我方 施放: Delney, Streetwise Lookout
+[T13 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T13 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T13 主1] 我方 抓牌: Brushland [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T13 主1] 我方 下地: Brushland
+[T13 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Rubén 造成 1 点伤害
+[T13 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T13 战斗伤害] 生命变化: 敌方 9 -> 7 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+
+--- Turn 14 [敌方 Rubén] ---
+[T14 主1] 敌方 施放: Long Goodbye
+[T14 主1] 我方 的 Delney, Streetwise Lookout 被消灭进坟场 [来自 Long Goodbye]
+[T14 主1] 敌方 结算进坟场: Long Goodbye
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Razorverge Thicket
+[T15 主1] 我方 下地: Razorverge Thicket
+[T15 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Rubén 造成 1 点伤害
+[T15 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T15 战斗伤害] 生命变化: 敌方 7 -> 5 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+
+--- Turn 16 [敌方 Rubén] ---
+[T16 主1] 敌方 异能结算: Geier Reach Sanitarium
+[T16 主1] 我方 抓牌: Duty Beyond Death [来自 Geier Reach Sanitarium]
+[T16 主1] 敌方 弃牌: Duress [来自 Geier Reach Sanitarium]
+[T16 主1] 我方 弃牌: Duty Beyond Death [来自 Geier Reach Sanitarium]
+[T16 主1] 敌方 下地: Swamp
+[T16 主1] 敌方 异能结算: Bandit's Talent
+
+--- Turn 17 [我方 cureall] ---
+[T17 维持] 敌方 异能结算: Bandit's Talent
+[T17 维持] 生命变化: 我方 27 -> 25 (-2) [来自 Bandit's Talent]
+[T17 抓牌] 我方 抓牌: Hushwood Verge
+[T17 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Rubén 造成 1 点伤害
+[T17 战斗伤害] 伤害: Soul Warden 对 敌方 Rubén 造成 1 点伤害
+[T17 战斗伤害] 生命变化: 敌方 5 -> 3 (-2) [来自 Token [W, 生物, Cat, 1/1]]
+
+--- Turn 18 [敌方 Rubén] ---
+[T18 主1] 敌方 施放: Damnation
+[T18 主1] 我方 的 Soul Warden 被消灭进坟场 [来自 Damnation]
+[T18 主1] 我方 的 Token [W, 生物, Cat, 1/1] 被消灭进坟场 [来自 Damnation]
+[T18 主1] 敌方 结算进坟场: Damnation
+
+--- Turn 19 [我方 cureall] ---
+[T19 维持] 敌方 异能结算: Bandit's Talent
+[T19 维持] 生命变化: 我方 25 -> 23 (-2) [来自 Bandit's Talent]
+[T19 抓牌] 我方 抓牌: Overgrown Farmland
+[T19 主1] 我方 下地: Overgrown Farmland
+
+--- Turn 20 [敌方 Rubén] ---
+[T20 主1] 敌方 施放: Bandit's Talent
+[T20 主1] 敌方 结算进场: Bandit's Talent
+[T20 主1] 敌方 异能结算: Bandit's Talent
+[T20 主1] 我方 弃牌: Hushwood Verge [来自 Bandit's Talent]
+[T20 主1] 敌方 异能结算: Bandit's Talent
+
+--- Turn 21 [我方 cureall] ---
+[T21 维持] 敌方 异能结算: Bandit's Talent
+[T21 维持] 生命变化: 我方 23 -> 21 (-2) [来自 Bandit's Talent]
+[T21 维持] 敌方 异能结算: Bandit's Talent
+[T21 维持] 生命变化: 我方 21 -> 19 (-2) [来自 Bandit's Talent]
+[T21 抓牌] 我方 抓牌: Enduring Innocence
+[T21 主1] 我方 施放: Enduring Innocence
+[T21 主1] 我方 结算进场: Enduring Innocence
+
+--- Turn 22 [敌方 Rubén] ---
+[T22 主1] 敌方 施放: Liliana of the Veil
+[T22 主1] 敌方 结算进场: Liliana of the Veil
+[T22 主1] 指示物: Liliana of the Veil +3 忠诚
+[T22 主1] 指示物: Liliana of the Veil -2 忠诚
+[T22 主1] 敌方 异能结算: Liliana of the Veil
+[T22 主1] 我方 牺牲: Enduring Innocence [来自 Liliana of the Veil]
+[T22 主1] 我方 异能结算: Enduring Innocence
+[T22 主1] 我方 的 Enduring Innocence 从坟场回到战场
+
+--- Turn 23 [我方 cureall] ---
+[T23 维持] 敌方 异能结算: Bandit's Talent
+[T23 维持] 生命变化: 我方 19 -> 17 (-2) [来自 Bandit's Talent]
+[T23 维持] 敌方 异能结算: Bandit's Talent
+[T23 维持] 生命变化: 我方 17 -> 15 (-2) [来自 Bandit's Talent]
+[T23 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T23 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T23 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T23 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T23 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T23 主1] 生命变化: 我方 15 -> 16 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T23 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T23 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T23 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T23 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T23 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T23 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -1 忠诚
+[T23 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+
+--- Turn 24 [敌方 Rubén] ---
+[T24 主1] 敌方 异能结算: Bandit's Talent
+[T24 主1] 指示物: Liliana of the Veil +1 忠诚
+[T24 主1] 敌方 异能结算: Liliana of the Veil
+[T24 主1] 敌方 弃牌: Thoughtseize [来自 Liliana of the Veil]
+
+--- Turn 25 [我方 cureall] ---
+[T25 维持] 敌方 异能结算: Bandit's Talent
+[T25 维持] 生命变化: 我方 16 -> 14 (-2) [来自 Bandit's Talent]
+[T25 维持] 敌方 异能结算: Bandit's Talent
+[T25 维持] 生命变化: 我方 14 -> 12 (-2) [来自 Bandit's Talent]
+[T25 抓牌] 我方 抓牌: Belladonna Took
+[T25 主1] 我方 施放: Belladonna Took
+[T25 主1] 我方 结算进场: Belladonna Took
+[T25 主1] 我方 异能结算: Enduring Innocence
+[T25 主1] 我方 抓牌: Reprieve [来自 Enduring Innocence]
+[T25 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T25 主1] 生命变化: 我方 12 -> 13 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]]
+[T25 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T25 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T25 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T25 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T25 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T25 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -1 忠诚
+[T25 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T25 主1] 我方 刺探置入坟场: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+
+--- Turn 26 [敌方 Rubén] ---
+[T26 抓牌] 敌方 异能结算: Bandit's Talent
+[T26 主1] 敌方 下地: Castle Locthwain
+[T26 主1] 敌方 施放: Inquisition of Kozilek
+[T26 主1] 我方 施放: Reprieve
+[T26 主1] 敌方 的 Inquisition of Kozilek 从堆叠回到手牌 [来自 Reprieve]
+[T26 主1] 我方 抓牌: Erode [来自 Reprieve]
+[T26 主1] 我方 结算进坟场: Reprieve
+[T26 主1] 展示卡牌 (敌方): [Inquisition of Kozilek]
+[T26 主1] 敌方 施放: Inquisition of Kozilek
+[T26 主1] 我方 施放: Erode
+[T26 主1] 敌方 的 Liliana of the Veil 被消灭进坟场 [来自 Erode]
+[T26 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Erode]
+[T26 主1] 敌方 洗牌库 [来自 Erode]
+[T26 主1] 我方 结算进坟场: Erode
+[T26 主1] 敌方 结算进坟场: Inquisition of Kozilek
+
+--- Turn 27 [我方 cureall] ---
+[T27 维持] 敌方 异能结算: Bandit's Talent
+[T27 维持] 生命变化: 我方 13 -> 11 (-2) [来自 Bandit's Talent]
+[T27 维持] 敌方 异能结算: Bandit's Talent
+[T27 维持] 生命变化: 我方 11 -> 9 (-2) [来自 Bandit's Talent]
+[T27 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T27 主1] 我方 施放: Haliya, Guided by Light
+[T27 主1] 我方 结算进场: Haliya, Guided by Light
+[T27 主1] 我方 异能结算: Haliya, Guided by Light
+[T27 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Haliya, Guided by Light]
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] -4 忠诚
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T27 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]]
+[T27 主1] 我方 异能结算: Haliya, Guided by Light
+[T27 主1] 生命变化: 我方 10 -> 11 (+1) [来自 Haliya, Guided by Light]
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T27 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T27 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T27 主1] 我方 异能结算: Enduring Innocence
+[T27 主1] 我方 抓牌: Skrelv, Defector Mite [来自 Enduring Innocence]
+[T27 主1] 我方 异能结算: Belladonna Took
+[T27 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Belladonna Took]
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T27 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T27 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T27 主1] 我方 施放: Skrelv, Defector Mite
+[T27 主1] 我方 结算进场: Skrelv, Defector Mite
+[T27 主1] 我方 异能结算: Haliya, Guided by Light
+[T27 主1] 生命变化: 我方 12 -> 13 (+1) [来自 Haliya, Guided by Light]
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T27 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T27 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T27 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T27 主1] 我方 抓牌: Soul Warden [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T27 主1] 我方 施放: Soul Warden
+[T27 主1] 我方 结算进场: Soul Warden
+[T27 主1] 我方 异能结算: Haliya, Guided by Light
+[T27 主1] 生命变化: 我方 13 -> 14 (+1) [来自 Haliya, Guided by Light]
+[T27 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T27 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
+[T27 主1] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T27 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚12] +1 忠诚
+[T27 宣告攻击] 敌方 异能结算: Geier Reach Sanitarium
+[T27 宣告攻击] 我方 抓牌: Political Triumph [来自 Geier Reach Sanitarium]
+[T27 宣告攻击] 我方 弃牌: Political Triumph [来自 Geier Reach Sanitarium]
+[T27 宣告攻击] 敌方 弃牌: Duress [来自 Geier Reach Sanitarium]
+[T27 战斗伤害] 伤害: Belladonna Took 对 敌方 Rubén 造成 2 点伤害
+[T27 战斗伤害] 生命变化: 敌方 3 -> 1 (-2) [来自 Belladonna Took]
+[T27 结束] 我方 异能结算: Haliya, Guided by Light
+[T27 结束] 我方 抓牌: Reprieve [来自 Haliya, Guided by Light]
+[T27 结束] 我方 异能结算: Haliya, Guided by Light
+[T27 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 28 [敌方 Rubén] ---
+[T28 抓牌] 敌方 异能结算: Bandit's Talent
+[T28 主1] 敌方 下地: Swamp
+[T28 主1] 敌方 施放: Waste Not
+[T28 主1] 敌方 结算进场: Waste Not
+[T28 主1] 敌方 施放: Go Blank
+[T28 主1] 我方 施放: Reprieve
+[T28 主1] 敌方 的 Go Blank 从堆叠回到手牌 [来自 Reprieve]
+[T28 主1] 我方 抓牌: Plains [来自 Reprieve]
+[T28 主1] 我方 结算进坟场: Reprieve
+[T28 主1] 展示卡牌 (敌方): [Go Blank]
+
+--- Turn 29 [我方 cureall] ---
+[T29 维持] 敌方 异能结算: Bandit's Talent
+[T29 维持] 生命变化: 我方 14 -> 12 (-2) [来自 Bandit's Talent]
+[T29 维持] 敌方 异能结算: Bandit's Talent
+[T29 维持] 生命变化: 我方 12 -> 10 (-2) [来自 Bandit's Talent]
+[T29 抓牌] 我方 抓牌: Boseiju, Who Endures
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 29 ===
