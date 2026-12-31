@@ -1,0 +1,123 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 31618d9d-7bca-4a61-993a-49451970427d
+开始时间 : 2026-12-31T07:26:19
+结束时间 : 2026-12-31T07:30:22
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Dichotomatic
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=9, 敌方=17 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Unknown#106453 [W, 结界], Belladonna Took, Haliya, Guided by Light, Plains, Reprieve, Reprieve
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Dichotomatic] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Unknown#99534 [G, 结界]
+[T1 主1] 敌方 结算进场: Unknown#99534 [G, 结界]
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Sazh's Chocobo
+[T1 主1] 敌方 结算进场: Sazh's Chocobo
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Haliya, Guided by Light
+[T2 主1] 我方 结算进场: Haliya, Guided by Light
+[T2 主1] 我方 异能结算: Haliya, Guided by Light
+[T2 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T2 结束] 我方 异能结算: Haliya, Guided by Light
+[T2 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 3 [敌方 Dichotomatic] ---
+[T3 主1] 敌方 下地: Ba Sing Se
+[T3 主1] 敌方 异能结算: Sazh's Chocobo
+[T3 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T3 主1] 敌方 施放: Mossborn Hydra
+[T3 主1] 敌方 结算进场: Mossborn Hydra
+[T3 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T3 主1] 敌方 下地: Fabled Passage
+[T3 主1] 敌方 异能结算: Sazh's Chocobo
+[T3 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T3 主1] 敌方 异能结算: Mossborn Hydra
+[T3 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T3 战斗伤害] 伤害: Sazh's Chocobo 对 我方 cureall 造成 2 点伤害
+[T3 战斗伤害] 生命变化: 我方 21 -> 19 (-2) [来自 Sazh's Chocobo]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Patriar's Humiliation
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Haliya, Guided by Light
+[T4 主1] 我方 结算进场: Haliya, Guided by Light
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T4 主1] 我方 施放: Patriar's Humiliation
+[T4 主1] 敌方 牺牲: Fabled Passage
+[T4 主1] 敌方 异能结算: Fabled Passage
+[T4 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T4 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T4 主1] 敌方 异能结算: Sazh's Chocobo
+[T4 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T4 主1] 敌方 异能结算: Mossborn Hydra
+[T4 主1] 指示物: Mossborn Hydra +2 指示物#1
+[T4 主1] 伤害: Patriar's Humiliation 对 Mossborn Hydra 造成 1 点伤害
+[T4 主1] 我方 结算进坟场: Patriar's Humiliation
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 5 [敌方 Dichotomatic] ---
+[T5 主1] 敌方 下地: Fabled Passage
+[T5 主1] 敌方 异能结算: Sazh's Chocobo
+[T5 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T5 主1] 敌方 异能结算: Ba Sing Se
+[T5 主1] 指示物: Fabled Passage +2 指示物#1
+[T5 主1] 敌方 牺牲: Fabled Passage
+[T5 主1] 敌方 异能结算: 触发源(Unknown#385)
+[T5 主1] 敌方 的 Fabled Passage 从坟场回到战场 [来自 触发源(Unknown#385)]
+[T5 主1] 敌方 异能结算: Sazh's Chocobo
+[T5 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T5 主1] 敌方 异能结算: Fabled Passage
+[T5 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T5 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T5 主1] 敌方 异能结算: Sazh's Chocobo
+[T5 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T5 战斗伤害] 伤害: Mossborn Hydra 对 我方 cureall 造成 4 点伤害
+[T5 战斗伤害] 伤害: Sazh's Chocobo 对 我方 cureall 造成 6 点伤害
+[T5 战斗伤害] 生命变化: 我方 20 -> 10 (-10) [来自 Mossborn Hydra]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Razorverge Thicket
+[T6 主1] 我方 下地: Razorverge Thicket
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 10 -> 11 (+1) [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 7 [敌方 Dichotomatic] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 异能结算: Sazh's Chocobo
+[T7 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T7 主1] 敌方 异能结算: Ba Sing Se
+[T7 主1] 指示物: Fabled Passage +2 指示物#1
+[T7 战斗伤害] 伤害: Sazh's Chocobo 对 Haliya, Guided by Light 造成 7 点伤害
+[T7 战斗伤害] 伤害: Haliya, Guided by Light 对 Sazh's Chocobo 造成 3 点伤害
+[T7 战斗伤害] 伤害: Mossborn Hydra 对 我方 cureall 造成 4 点伤害
+[T7 战斗伤害] 我方 的 Haliya, Guided by Light 致命伤害死亡进坟场
+[T7 战斗伤害] 生命变化: 我方 11 -> 7 (-4) [来自 Mossborn Hydra]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Ocelot Pride
+[T8 主1] 我方 施放: Belladonna Took
+[T8 主1] 我方 结算进场: Belladonna Took
+
+--- Turn 9 [敌方 Dichotomatic] ---
+[T9 主1] 敌方 下地: Forest
+[T9 主1] 敌方 异能结算: Sazh's Chocobo
+[T9 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T9 主1] 敌方 异能结算: Ba Sing Se
+[T9 主1] 指示物: Forest +2 指示物#1
+[T9 宣告阻挡] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Dichotomatic 获胜 (Concede) | 总回合(半回合): 9 ===

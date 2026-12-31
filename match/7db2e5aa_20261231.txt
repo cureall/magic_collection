@@ -1,0 +1,114 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 7db2e5aa-d58a-4da2-a2ed-afc7cf02f066
+开始时间 : 2026-12-31T05:31:10
+结束时间 : 2026-12-31T05:35:29
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 alien98  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=13, 我方=8 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Brushland, Plains, Hushwood Verge, Haliya, Guided by Light, Sheltered by Ghosts, Plains, Unknown#106453 [W, 结界]
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 alien98] ---
+[T1 主1] 敌方 下地: Stormcarved Coast
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 alien98] ---
+[T3 主1] 敌方 下地: Mountain
+[T3 主1] 敌方 施放: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T3 主1] 敌方 结算进场: Ral, Monsoon Mage // Ral, Leyline Prodigy
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Razorverge Thicket
+[T4 主1] 我方 下地: Razorverge Thicket
+[T4 主1] 我方 施放: Haliya, Guided by Light
+[T4 主1] 我方 结算进场: Haliya, Guided by Light
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T4 主1] 我方 施放: Haliya, Guided by Light
+[T4 主1] 我方 结算进场: Haliya, Guided by Light
+[T4 主1] 我方 的 Haliya, Guided by Light 传奇规则进坟场
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 抓牌: Brushland [来自 Haliya, Guided by Light]
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 5 [敌方 alien98] ---
+[T5 主1] 敌方 施放: Pyretic Ritual
+[T5 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T5 主1] 伤害: Ral, Monsoon Mage // Ral, Leyline Prodigy 对 敌方 alien98 造成 1 点伤害
+[T5 主1] 生命变化: 敌方 20 -> 19 (-1) [来自 Ral, Monsoon Mage // Ral, Leyline Prodigy]
+[T5 主1] 敌方 结算进坟场: Pyretic Ritual
+[T5 主1] 敌方 施放: Ruby Medallion
+[T5 主1] 敌方 结算进场: Ruby Medallion
+[T5 主1] 敌方 施放: Hex Magic
+[T5 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T5 主1] 伤害: Ral, Monsoon Mage // Ral, Leyline Prodigy 对 敌方 alien98 造成 1 点伤害
+[T5 主1] 生命变化: 敌方 19 -> 18 (-1) [来自 Ral, Monsoon Mage // Ral, Leyline Prodigy]
+[T5 主1] 敌方 的 Slickshot Show-Off 从手牌被放逐 [来自 Hex Magic]
+[T5 主1] 敌方 的 Slickshot Show-Off 从手牌被放逐 [来自 Hex Magic]
+[T5 主1] 敌方 的 Wrenn's Resolve 从手牌被放逐 [来自 Hex Magic]
+[T5 主1] 敌方 结算进坟场: Hex Magic
+[T5 主1] 敌方 施放: Manamorphose
+[T5 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T5 主1] 敌方 的 Ral, Monsoon Mage // Ral, Leyline Prodigy 从战场被放逐
+[T5 主1] 敌方 的 Ral, Monsoon Mage // Ral, Leyline Prodigy (背面) 从放逐区回到战场 [来自 Ral, Monsoon Mage // Ral, Leyline Prodigy]
+[T5 主1] 指示物: Ral, Monsoon Mage // Ral, Leyline Prodigy (背面) +5 忠诚
+[T5 主1] 敌方 结算进坟场: Manamorphose
+[T5 主1] 敌方 施放: Slickshot Show-Off
+[T5 主1] 敌方 结算进场: Slickshot Show-Off
+[T5 主1] 敌方 施放: Wrenn's Resolve
+[T5 主1] 敌方 异能结算: Slickshot Show-Off
+[T5 主1] 敌方 的 Jeska's Will 从牌库被放逐 [来自 Wrenn's Resolve]
+[T5 主1] 敌方 的 Ponder 从牌库被放逐 [来自 Wrenn's Resolve]
+[T5 主1] 敌方 结算进坟场: Wrenn's Resolve
+[T5 主1] 指示物: Ral, Monsoon Mage // Ral, Leyline Prodigy (背面) +1 忠诚
+[T5 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy (背面)
+[T5 战斗伤害] 伤害: Slickshot Show-Off 对 我方 cureall 造成 3 点伤害
+[T5 战斗伤害] 生命变化: 我方 23 -> 20 (-3) [来自 Slickshot Show-Off]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Delney, Streetwise Lookout
+[T6 主1] 我方 下地: Hushwood Verge
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 7 [敌方 alien98] ---
+[T7 主1] 指示物: Ral, Monsoon Mage // Ral, Leyline Prodigy (背面) +1 忠诚
+[T7 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy (背面)
+[T7 主1] 敌方 施放: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T7 主1] 敌方 结算进场: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T7 主1] 敌方 施放: Jeska's Will
+[T7 主1] 敌方 异能结算: Slickshot Show-Off
+[T7 主1] 敌方 异能结算: Ral, Monsoon Mage // Ral, Leyline Prodigy
+[T7 主1] 敌方 结算进坟场: Jeska's Will
+[T7 主1] 敌方 施放: Slickshot Show-Off
+[T7 主1] 敌方 结算进场: Slickshot Show-Off
+[T7 主1] 敌方 施放: Artist's Talent
+[T7 主1] 敌方 异能结算: Slickshot Show-Off
+[T7 主1] 敌方 结算进场: Artist's Talent
+[T7 主1] 敌方 施放: Ruby Medallion
+[T7 主1] 敌方 异能结算: Slickshot Show-Off
+[T7 主1] 敌方 异能结算: Artist's Talent
+[T7 主1] 敌方 结算进场: Ruby Medallion
+[T7 主1] 敌方 施放: Grapeshot
+[T7 主1] 敌方 异能结算: Slickshot Show-Off
+[T7 主1] 敌方 Grapeshot: 堆叠 -> 堆叠 (Copy)
+[T7 主1] 敌方 异能结算: Grapeshot
+[T7 主1] 敌方 Grapeshot: 堆叠 -> 堆叠 (Copy)
+[T7 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 alien98 获胜 (Concede) | 总回合(半回合): 7 ===

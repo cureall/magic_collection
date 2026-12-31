@@ -1,0 +1,140 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 09238fd0-32c1-4f6f-b494-e34db7cc1d7e
+开始时间 : 2026-12-31T05:35:29
+结束时间 : 2026-12-31T05:38:39
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Mare Dorcol
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=18, 敌方=9 -> 我方先手 | 我方调度次数: 0
+我方起手 : Plains, Boseiju, Who Endures, Patriar's Humiliation, Enduring Innocence, Overgrown Farmland, Ocelot Pride, Gala Greeters
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 Mare Dorcol] ---
+[T2 主1] 敌方 下地: Plains
+[T2 主1] 敌方 施放: Soul Warden
+[T2 主1] 敌方 结算进场: Soul Warden
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Soul Warden
+[T3 主1] 我方 下地: Boseiju, Who Endures
+[T3 主1] 我方 施放: Gala Greeters
+[T3 主1] 我方 结算进场: Gala Greeters
+[T3 主1] 敌方 异能结算: Soul Warden
+[T3 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Soul Warden]
+[T3 先攻伤害] 伤害: Ocelot Pride 对 敌方 Mare Dorcol 造成 1 点伤害
+[T3 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 敌方 21 -> 20 (-1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 施放选项: 模式选择 (ability#149495)
+[T3 结束] 敌方 异能结算: Soul Warden
+[T3 结束] 生命变化: 敌方 20 -> 21 (+1) [来自 Soul Warden]
+[T3 结束] 我方 异能结算: Gala Greeters
+[T3 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+
+--- Turn 4 [敌方 Mare Dorcol] ---
+[T4 主1] 敌方 施放: Soul Warden
+[T4 主1] 敌方 结算进场: Soul Warden
+[T4 主1] 敌方 异能结算: Soul Warden
+[T4 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Ocelot Pride
+[T5 主1] 我方 下地: Overgrown Farmland
+[T5 主1] 我方 施放: Soul Warden
+[T5 主1] 我方 结算进场: Soul Warden
+[T5 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Soul Warden]
+[T5 主1] 我方 异能结算: Gala Greeters
+[T5 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T5 主1] 我方 施放: Ocelot Pride
+[T5 主1] 我方 结算进场: Ocelot Pride
+[T5 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Soul Warden]
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 25 -> 26 (+1) [来自 Soul Warden]
+[T5 主1] 我方 异能结算: Gala Greeters
+[T5 主1] 指示物: Gala Greeters +1 指示物#1
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T5 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Mare Dorcol 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 26 -> 25 (-1) [来自 Token [W, 生物, Cat, 1/1]]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 25 -> 26 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 26 -> 27 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 27 -> 28 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 28 -> 29 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Gala Greeters
+[T5 结束] 生命变化: 我方 22 -> 24 (+2) [来自 Gala Greeters]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 29 -> 30 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 30 -> 31 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 31 -> 32 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 32 -> 33 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 33 -> 34 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 34 -> 35 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 35 -> 36 (+1) [来自 Soul Warden]
+[T5 结束] 敌方 异能结算: Soul Warden
+[T5 结束] 生命变化: 敌方 36 -> 37 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+
+--- Turn 6 [敌方 Mare Dorcol] ---
+[T6 主1] 敌方 下地: Abandoned Air Temple
+[T6 主1] 敌方 施放: Voice of the Blessed
+[T6 主1] 敌方 结算进场: Voice of the Blessed
+[T6 主1] 我方 施放: Patriar's Humiliation
+[T6 主1] 我方 牺牲: Token [神器, Treasure]
+[T6 主1] 伤害: Patriar's Humiliation 对 Voice of the Blessed 造成 11 点伤害
+[T6 主1] 我方 结算进坟场: Patriar's Humiliation
+[T6 主1] 敌方 的 Voice of the Blessed 致命伤害死亡进坟场
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 异能结算: Soul Warden
+[T6 主1] 生命变化: 敌方 37 -> 38 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 异能结算: Soul Warden
+[T6 主1] 生命变化: 敌方 38 -> 39 (+1) [来自 Soul Warden]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 6 ===

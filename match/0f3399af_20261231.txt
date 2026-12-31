@@ -1,0 +1,134 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 0f3399af-0fd6-4f20-96ec-2b172131bb66
+开始时间 : 2026-12-31T08:14:50
+结束时间 : 2026-12-31T08:22:01
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 KrisIta  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=15, 我方=11 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Gala Greeters, Boseiju, Who Endures, Erode, Plains, Reprieve, Thraben Charm, Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 KrisIta] ---
+[T1 主1] 敌方 下地: Mountain
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Razorverge Thicket
+[T2 主1] 我方 下地: Razorverge Thicket
+
+--- Turn 3 [敌方 KrisIta] ---
+[T3 主1] 敌方 下地: Sulfur Falls
+[T3 主1] 敌方 施放: Cori-Steel Cutter
+[T3 主1] 敌方 结算进场: Cori-Steel Cutter
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Duty Beyond Death
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 我方 结算进场: Voice of Resurgence
+
+--- Turn 5 [敌方 KrisIta] ---
+[T5 主1] 敌方 下地: Spirebluff Canal
+[T5 主1] 敌方 施放: Stormchaser's Talent
+[T5 主1] 敌方 结算进场: Stormchaser's Talent
+[T5 主1] 敌方 异能结算: Stormchaser's Talent
+[T5 主1] 敌方 派出衍生物: Token [UR, 生物, Otter, 1/1] [来自 Stormchaser's Talent]
+[T5 主1] 敌方 施放: Stormchaser's Talent
+[T5 主1] 敌方 异能结算: Cori-Steel Cutter
+[T5 主1] 敌方 派出衍生物: Token [W, 生物, Monk, 1/1] [来自 Cori-Steel Cutter]
+[T5 主1] 贴附: Cori-Steel Cutter -> Token [W, 生物, Monk, 2/2]
+[T5 主1] 敌方 结算进场: Stormchaser's Talent
+[T5 主1] 敌方 异能结算: Stormchaser's Talent
+[T5 主1] 敌方 派出衍生物: Token [UR, 生物, Otter, 1/1] [来自 Stormchaser's Talent]
+[T5 战斗伤害] 伤害: Token [W, 生物, Monk, 2/2] 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Token [W, 生物, Monk, 2/2]]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Razorverge Thicket
+[T6 主1] 我方 下地: Razorverge Thicket
+[T6 主1] 我方 施放: Gala Greeters
+[T6 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 7 [敌方 KrisIta] ---
+[T7 主1] 敌方 下地: Island
+[T7 主1] 敌方 施放: Sleight of Hand
+[T7 主1] 敌方 结算进坟场: Sleight of Hand
+[T7 主1] 敌方 施放: Sleight of Hand
+[T7 主1] 敌方 异能结算: Cori-Steel Cutter
+[T7 主1] 敌方 派出衍生物: Token [W, 生物, Monk, 1/1] [来自 Cori-Steel Cutter]
+[T7 主1] 贴附: Cori-Steel Cutter -> Token [W, 生物, Monk, 2/2]
+[T7 主1] 敌方 结算进坟场: Sleight of Hand
+[T7 主1] 敌方 施放: Play with Fire
+[T7 主1] 伤害: Play with Fire 对 Voice of Resurgence 造成 2 点伤害
+[T7 主1] 敌方 结算进坟场: Play with Fire
+[T7 主1] 我方 的 Voice of Resurgence 致命伤害死亡进坟场
+[T7 主1] 我方 异能结算: Voice of Resurgence
+[T7 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 2/2] [来自 Voice of Resurgence]
+[T7 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T7 主1] 敌方 施放: Into the Flood Maw
+[T7 主1] 我方 的 Gala Greeters 从战场回到手牌 [来自 Into the Flood Maw]
+[T7 主1] 敌方 结算进坟场: Into the Flood Maw
+[T7 主1] 我方 异能结算: Gala Greeters
+[T7 主1] 生命变化: 我方 18 -> 20 (+2) [来自 Gala Greeters]
+[T7 宣告攻击] 我方 施放: Erode
+[T7 宣告攻击] 敌方 的 Token [W, 生物, Monk, 1/1] 被消灭进坟场 [来自 Erode]
+[T7 宣告攻击] 敌方 Mountain: 牌库 -> 战场 (Put) [来自 Erode]
+[T7 宣告攻击] 敌方 洗牌库 [来自 Erode]
+[T7 宣告攻击] 我方 结算进坟场: Erode
+[T7 战斗伤害] 伤害: Token [W, 生物, Monk, 5/5] 对 Token [WG, 生物, Elemental, 1/1] 造成 5 点伤害
+[T7 战斗伤害] 伤害: Token [WG, 生物, Elemental, 1/1] 对 Token [W, 生物, Monk, 5/5] 造成 1 点伤害
+[T7 战斗伤害] 伤害: Token [UR, 生物, Otter, 5/5] 对 我方 cureall 造成 5 点伤害
+[T7 战斗伤害] 伤害: Token [UR, 生物, Otter, 5/5] 对 我方 cureall 造成 5 点伤害
+[T7 战斗伤害] 我方 的 Token [WG, 生物, Elemental, 1/1] 致命伤害死亡进坟场
+[T7 战斗伤害] 生命变化: 我方 20 -> 10 (-10) [来自 Token [UR, 生物, Otter, 5/5]]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Gala Greeters
+[T8 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 9 [敌方 KrisIta] ---
+[T9 主1] 敌方 下地: Riverglide Pathway // Lavaglide Pathway
+[T9 主1] 我方 施放: Thraben Charm
+[T9 主1] 敌方 异能结算: Cori-Steel Cutter
+[T9 主1] 贴附: Cori-Steel Cutter -> Token [W, 生物, Monk, 2/2]
+[T9 宣告阻挡] 敌方 施放: Monstrous Rage
+[T9 宣告阻挡] 我方 施放: Thraben Charm
+[T9 宣告阻挡] 我方 施放选项: 模式选择 (ability#172208)
+[T9 宣告阻挡] 伤害: Thraben Charm 对 Token [W, 生物, Monk, 2/2] 造成 2 点伤害
+[T9 宣告阻挡] 我方 结算进坟场: Thraben Charm
+[T9 宣告阻挡] 敌方 的 Token [W, 生物, Monk, 2/2] 致命伤害死亡进坟场
+[T9 宣告阻挡] 贴附: Token [结界, Aura Role] -> Token [UR, 生物, Otter, 5/3]
+[T9 宣告阻挡] 敌方 结算进坟场: Monstrous Rage
+[T9 宣告阻挡] 敌方 派出衍生物: Token [结界, Aura Role] [来自 Monstrous Rage]
+[T9 战斗伤害] 伤害: Token [UR, 生物, Otter, 2/2] 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 伤害: Token [UR, 生物, Otter, 5/3] 对 我方 cureall 造成 5 点伤害
+[T9 战斗伤害] 生命变化: 我方 10 -> 3 (-7) [来自 Token [UR, 生物, Otter, 2/2]]
+[T9 主2] 敌方 异能结算: Cori-Steel Cutter
+[T9 主2] 贴附: Cori-Steel Cutter -> Token [UR, 生物, Otter, 3/3]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T10 主1] 我方 弃牌: Boseiju, Who Endures
+[T10 主1] 我方 异能结算: Boseiju, Who Endures
+[T10 主1] 敌方 的 Cori-Steel Cutter 被消灭进坟场 [来自 Boseiju, Who Endures]
+[T10 主1] 敌方 Steam Vents: 牌库 -> 战场 (Put) [来自 Boseiju, Who Endures]
+[T10 主1] 敌方 洗牌库 [来自 Boseiju, Who Endures]
+
+--- Turn 11 [敌方 KrisIta] ---
+[T11 主1] 敌方 异能结算: Stormchaser's Talent
+[T11 主1] 敌方 的 Play with Fire 从坟场回到手牌 [来自 Stormchaser's Talent]
+[T11 主1] 展示卡牌 (敌方): [Play with Fire]
+[T11 主1] 敌方 施放: Play with Fire
+[T11 主1] 我方 施放: Reprieve
+[T11 主1] 敌方 的 Play with Fire 从堆叠回到手牌 [来自 Reprieve]
+[T11 主1] 我方 抓牌: Enduring Innocence [来自 Reprieve]
+[T11 主1] 我方 结算进坟场: Reprieve
+[T11 主1] 展示卡牌 (敌方): [Play with Fire]
+[T11 主1] 我方 主动投降
+[T11 主1] 敌方 施放: Play with Fire
+
+============================================================
+=== 对局结束: 敌方 KrisIta 获胜 (Concede) | 总回合(半回合): 11 ===

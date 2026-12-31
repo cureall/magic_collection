@@ -1,0 +1,200 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 11ff76e5-9a8e-45e1-9a61-2de731b01ec6
+开始时间 : 2026-12-31T06:21:29
+结束时间 : 2026-12-31T06:27:29
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Avacyn  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=14, 我方=5 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Soul Warden, Soul Warden, Plains, Erode, Ocelot Pride, Voice of Resurgence, Mirrex
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Avacyn] ---
+[T1 主1] 敌方 下地: Swamp
+[T1 主1] 敌方 施放: Thoughtseize
+[T1 主1] 我方 弃牌: Ocelot Pride [来自 Thoughtseize]
+[T1 主1] 敌方 结算进坟场: Thoughtseize
+[T1 主1] 生命变化: 敌方 20 -> 18 (-2) [来自 Thoughtseize]
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Altar of the Brood
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Altar of the Brood
+[T2 主1] 我方 结算进场: Altar of the Brood
+
+--- Turn 3 [敌方 Avacyn] ---
+[T3 主1] 敌方 下地: Island
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Razorverge Thicket
+[T4 主1] 我方 下地: Razorverge Thicket
+[T4 主1] 我方 异能结算: Altar of the Brood
+[T4 主1] 敌方 磨牌: Thoughtseize [来自 Altar of the Brood]
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 我方 结算进场: Voice of Resurgence
+[T4 主1] 我方 异能结算: Altar of the Brood
+[T4 主1] 敌方 磨牌: Professor Onyx [来自 Altar of the Brood]
+
+--- Turn 5 [敌方 Avacyn] ---
+[T5 主1] 敌方 下地: Drowned Catacomb
+[T5 主1] 敌方 施放: Bloodchief's Thirst
+[T5 主1] 我方 的 Voice of Resurgence 被消灭进坟场 [来自 Bloodchief's Thirst]
+[T5 主1] 敌方 结算进坟场: Bloodchief's Thirst
+[T5 主1] 我方 异能结算: Voice of Resurgence
+[T5 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 1/1] [来自 Voice of Resurgence]
+[T5 主1] 我方 异能结算: Altar of the Brood
+[T5 主1] 敌方 磨牌: Experimental Augury [来自 Altar of the Brood]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Brushland
+[T6 主1] 我方 下地: Brushland
+[T6 主1] 我方 异能结算: Altar of the Brood
+[T6 主1] 敌方 磨牌: Experimental Augury [来自 Altar of the Brood]
+[T6 主1] 我方 施放: Soul Warden
+[T6 主1] 我方 结算进场: Soul Warden
+[T6 主1] 我方 异能结算: Altar of the Brood
+[T6 主1] 敌方 磨牌: Professor Onyx [来自 Altar of the Brood]
+[T6 战斗伤害] 伤害: Token [WG, 生物, Elemental, 2/2] 对 敌方 Avacyn 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Token [WG, 生物, Elemental, 2/2]]
+
+--- Turn 7 [敌方 Avacyn] ---
+[T7 主1] 敌方 下地: Swamp
+[T7 主1] 敌方 施放: Ritual of Soot
+[T7 主1] 我方 的 Token [WG, 生物, Elemental, 2/2] 被消灭进坟场 [来自 Ritual of Soot]
+[T7 主1] 我方 的 Soul Warden 被消灭进坟场 [来自 Ritual of Soot]
+[T7 主1] 敌方 结算进坟场: Ritual of Soot
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Takenuma, Abandoned Mire [来自 Altar of the Brood]
+
+--- Turn 9 [敌方 Avacyn] ---
+[T9 主1] 敌方 施放: Liliana of the Veil
+[T9 主1] 敌方 结算进场: Liliana of the Veil
+[T9 主1] 指示物: Liliana of the Veil +3 忠诚
+[T9 主1] 指示物: Liliana of the Veil -2 忠诚
+[T9 主1] 我方 施放: Erode
+[T9 主1] 敌方 的 Liliana of the Veil 被消灭进坟场 [来自 Erode]
+[T9 主1] 敌方 Island: 牌库 -> 战场 (Put) [来自 Erode]
+[T9 主1] 敌方 洗牌库 [来自 Erode]
+[T9 主1] 我方 结算进坟场: Erode
+[T9 主1] 敌方 异能结算: Liliana of the Veil
+[T9 主1] 我方 牺牲: Soul Warden [来自 Liliana of the Veil]
+[T9 主1] 敌方 下地: Undercity Sewers
+[T9 主1] 敌方 异能结算: Undercity Sewers
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Plains
+[T10 主1] 我方 下地: Mirrex
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Drowned Catacomb [来自 Altar of the Brood]
+[T10 主1] 我方 异能结算: Mirrex
+[T10 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Liliana's Triumph [来自 Altar of the Brood]
+
+--- Turn 11 [敌方 Avacyn] ---
+[T11 主1] 敌方 施放: Sheoldred, the Apocalypse
+[T11 主1] 敌方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Enduring Innocence
+[T12 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T12 抓牌] 生命变化: 我方 20 -> 18 (-2) [来自 Sheoldred, the Apocalypse]
+[T12 主1] 我方 施放: Enduring Innocence
+[T12 主1] 我方 结算进场: Enduring Innocence
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Gloomlake Verge [来自 Altar of the Brood]
+
+--- Turn 13 [敌方 Avacyn] ---
+[T13 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T13 抓牌] 生命变化: 敌方 16 -> 18 (+2) [来自 Sheoldred, the Apocalypse]
+[T13 主1] 敌方 施放: Tasha, Unholy Archmage
+[T13 主1] 敌方 结算进场: Tasha, Unholy Archmage
+[T13 主1] 指示物: Tasha, Unholy Archmage +4 忠诚
+[T13 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T13 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T13 主1] 敌方 下地: Island
+[T13 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
+[T13 战斗伤害] 生命变化: 我方 18 -> 14 (-4) [来自 Sheoldred, the Apocalypse]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Boseiju, Who Endures
+[T14 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T14 抓牌] 生命变化: 我方 14 -> 12 (-2) [来自 Sheoldred, the Apocalypse]
+[T14 主1] 我方 下地: Plains
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Ritual of Soot [来自 Altar of the Brood]
+[T14 主1] 我方 异能结算: Mirrex
+[T14 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Castle Locthwain [来自 Altar of the Brood]
+[T14 主1] 我方 异能结算: Enduring Innocence
+[T14 主1] 我方 抓牌: Ocelot Pride [来自 Enduring Innocence]
+[T14 主1] 敌方 异能结算: Sheoldred, the Apocalypse
+[T14 主1] 生命变化: 我方 12 -> 10 (-2) [来自 Sheoldred, the Apocalypse]
+[T14 主1] 我方 施放: Ocelot Pride
+[T14 主1] 我方 结算进场: Ocelot Pride
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Tasha, Unholy Archmage [来自 Altar of the Brood]
+[T14 宣告攻击] 敌方 异能结算: Tasha, Unholy Archmage
+[T14 宣告攻击] 指示物: Enduring Innocence +1 指示物#2
+[T14 宣告攻击] 我方 的 Enduring Innocence 防御力归零进坟场
+[T14 宣告攻击] 我方 异能结算: Enduring Innocence
+[T14 宣告攻击] 我方 的 Enduring Innocence 从坟场回到战场
+[T14 宣告攻击] 我方 异能结算: Altar of the Brood
+[T14 宣告攻击] 敌方 磨牌: Unknown#106270 [U, 鹏洛客, Jace, 忠诚3] [来自 Altar of the Brood]
+
+--- Turn 15 [敌方 Avacyn] ---
+[T15 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T15 抓牌] 生命变化: 敌方 18 -> 20 (+2) [来自 Sheoldred, the Apocalypse]
+[T15 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
+[T15 主1] 敌方 异能结算: Tasha, Unholy Archmage
+[T15 主1] 敌方 施放: Ritual of Soot
+[T15 主1] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 被消灭进坟场 [来自 Ritual of Soot]
+[T15 主1] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 被消灭进坟场 [来自 Ritual of Soot]
+[T15 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Ritual of Soot]
+[T15 主1] 敌方 结算进坟场: Ritual of Soot
+[T15 主1] 敌方 施放: Jet Medallion
+[T15 主1] 敌方 结算进场: Jet Medallion
+[T15 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
+[T15 战斗伤害] 生命变化: 我方 10 -> 6 (-4) [来自 Sheoldred, the Apocalypse]
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Razorverge Thicket
+[T16 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T16 抓牌] 生命变化: 我方 6 -> 4 (-2) [来自 Sheoldred, the Apocalypse]
+[T16 主1] 我方 弃牌: Boseiju, Who Endures
+[T16 主1] 我方 异能结算: Boseiju, Who Endures
+[T16 主1] 敌方 的 Jet Medallion 被消灭进坟场 [来自 Boseiju, Who Endures]
+[T16 主1] 敌方 Undercity Sewers: 牌库 -> 战场 (Put) [来自 Boseiju, Who Endures]
+[T16 主1] 敌方 洗牌库 [来自 Boseiju, Who Endures]
+[T16 主1] 我方 异能结算: Mirrex
+[T16 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T16 主1] 我方 异能结算: Altar of the Brood
+[T16 主1] 敌方 磨牌: Fatal Push [来自 Altar of the Brood]
+[T16 主1] 我方 异能结算: Enduring Innocence
+[T16 主1] 我方 抓牌: Mirrex [来自 Enduring Innocence]
+[T16 主1] 敌方 异能结算: Sheoldred, the Apocalypse
+[T16 主1] 生命变化: 我方 4 -> 2 (-2) [来自 Sheoldred, the Apocalypse]
+[T16 主1] 敌方 异能结算: Undercity Sewers
+[T16 主1] 敌方 刺探置入坟场: Watery Grave [来自 Undercity Sewers]
+[T16 主1] 我方 下地: Mirrex
+[T16 主1] 我方 异能结算: Altar of the Brood
+[T16 主1] 敌方 磨牌: Tasha, Unholy Archmage [来自 Altar of the Brood]
+
+--- Turn 17 [敌方 Avacyn] ---
+[T17 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T17 抓牌] 生命变化: 敌方 20 -> 22 (+2) [来自 Sheoldred, the Apocalypse]
+[T17 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Avacyn 获胜 (Concede) | 总回合(半回合): 17 ===

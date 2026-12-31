@@ -1,0 +1,370 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 5b51191e-b286-4ac9-9eaa-873265a62bca
+开始时间 : 2026-12-31T07:55:39
+结束时间 : 2026-12-31T08:14:49
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Dan  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=4, 我方=2 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Skrelv, Defector Mite, Enduring Innocence, Patriar's Humiliation, Hushwood Verge, Soul Warden, Voice of Resurgence
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Dan] ---
+[T1 主1] 敌方 下地: Wastewood Verge
+[T1 主1] 敌方 施放: Deathrite Shaman
+[T1 主1] 敌方 结算进场: Deathrite Shaman
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Skrelv, Defector Mite
+[T2 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 3 [敌方 Dan] ---
+[T3 主1] 敌方 施放: Rubblebelt Maverick
+[T3 主1] 敌方 结算进场: Rubblebelt Maverick
+[T3 主1] 敌方 异能结算: Rubblebelt Maverick
+[T3 主1] 敌方 下地: Overgrown Tomb
+[T3 战斗伤害] 伤害: Deathrite Shaman 对 我方 cureall 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Deathrite Shaman]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Ocelot Pride
+[T4 主1] 我方 下地: Hushwood Verge
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 我方 结算进场: Voice of Resurgence
+
+--- Turn 5 [敌方 Dan] ---
+[T5 主1] 敌方 下地: Wastewood Verge
+[T5 主1] 敌方 施放: Insidious Roots
+[T5 主1] 敌方 结算进场: Insidious Roots
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Brushland
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Enduring Innocence
+[T6 主1] 我方 结算进场: Enduring Innocence
+
+--- Turn 7 [敌方 Dan] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Ouroboroid
+[T7 主1] 敌方 结算进场: Ouroboroid
+[T7 战斗开始] 敌方 异能结算: Ouroboroid
+[T7 战斗开始] 指示物: Deathrite Shaman +1 指示物#1
+[T7 战斗开始] 指示物: Rubblebelt Maverick +1 指示物#1
+[T7 战斗开始] 指示物: Ouroboroid +1 指示物#1
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T8 主1] 我方 下地: Brushland
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 施放: Patriar's Humiliation
+[T8 主1] 伤害: Patriar's Humiliation 对 Ouroboroid 造成 4 点伤害
+[T8 主1] 我方 结算进坟场: Patriar's Humiliation
+[T8 主1] 敌方 的 Ouroboroid 致命伤害死亡进坟场
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 异能结算: Enduring Innocence
+[T8 主1] 我方 抓牌: Razorverge Thicket [来自 Enduring Innocence]
+[T8 主1] 我方 施放: Ocelot Pride
+[T8 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T8 主1] 生命变化: 我方 21 -> 20 (-1) [来自 Brushland]
+[T8 主1] 我方 结算进场: Ocelot Pride
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T8 战斗伤害] 伤害: Enduring Innocence 对 Deathrite Shaman 造成 2 点伤害
+[T8 战斗伤害] 伤害: Deathrite Shaman 对 Enduring Innocence 造成 2 点伤害
+[T8 战斗伤害] 伤害: Voice of Resurgence 对 敌方 Dan 造成 2 点伤害
+[T8 战斗伤害] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T8 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Voice of Resurgence]
+[T8 战斗伤害] 生命变化: 我方 22 -> 24 (+2) [来自 Enduring Innocence]
+[T8 战斗伤害] 我方 异能结算: Enduring Innocence
+[T8 战斗伤害] 我方 的 Enduring Innocence 从坟场回到战场
+[T8 结束] 我方 异能结算: Ocelot Pride
+[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Enduring Innocence
+[T8 结束] 我方 抓牌: Gala Greeters [来自 Enduring Innocence]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 抓牌: Essence Channeler [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 9 [敌方 Dan] ---
+[T9 主1] 敌方 下地: Great Arashin City
+[T9 主1] 敌方 施放: Tyvar, Jubilant Brawler
+[T9 主1] 敌方 结算进场: Tyvar, Jubilant Brawler
+[T9 主1] 指示物: Tyvar, Jubilant Brawler +3 忠诚
+[T9 主1] 敌方 异能结算: Deathrite Shaman
+[T9 主1] 敌方 的 Ouroboroid 从坟场被放逐 [来自 Deathrite Shaman]
+[T9 主1] 生命变化: 敌方 18 -> 20 (+2) [来自 Deathrite Shaman]
+[T9 主1] 敌方 异能结算: Insidious Roots
+[T9 主1] 指示物: Token [G, 生物, Plant, 1/2] +1 指示物#1
+[T9 主1] 敌方 派出衍生物: Token [G, 生物, Plant, 1/2] [来自 Insidious Roots]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T9 主1] 指示物: Tyvar, Jubilant Brawler +1 忠诚
+[T9 主1] 敌方 异能结算: Tyvar, Jubilant Brawler
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Razorverge Thicket
+[T10 主1] 我方 下地: Razorverge Thicket
+[T10 主1] 我方 施放: Gala Greeters
+[T10 主1] 我方 结算进场: Gala Greeters
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Enduring Innocence
+[T10 主1] 我方 抓牌: Duty Beyond Death [来自 Enduring Innocence]
+[T10 战斗伤害] 伤害: Voice of Resurgence 对 Rubblebelt Maverick 造成 2 点伤害
+[T10 战斗伤害] 伤害: Rubblebelt Maverick 对 Voice of Resurgence 造成 2 点伤害
+[T10 战斗伤害] 敌方 的 Rubblebelt Maverick 致命伤害死亡进坟场
+[T10 战斗伤害] 我方 的 Voice of Resurgence 致命伤害死亡进坟场
+[T10 战斗伤害] 我方 异能结算: Voice of Resurgence
+[T10 战斗伤害] 我方 派出衍生物: Token [WG, 生物, Elemental, 7/7] [来自 Voice of Resurgence]
+[T10 战斗伤害] 我方 施放选项: 模式选择 (ability#149495)
+[T10 战斗伤害] 我方 异能结算: Gala Greeters
+[T10 战斗伤害] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T10 战斗伤害] 我方 异能结算: Soul Warden
+[T10 战斗伤害] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T10 主2] 敌方 异能结算: Deathrite Shaman
+[T10 主2] 我方 的 Patriar's Humiliation 从坟场被放逐 [来自 Deathrite Shaman]
+[T10 主2] 生命变化: 我方 31 -> 29 (-2) [来自 Deathrite Shaman]
+[T10 结束] 我方 异能结算: Ocelot Pride
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Token [WG, 生物, Elemental, 10/10] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T10 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T10 结束] 我方 异能结算: Gala Greeters
+[T10 结束] 生命变化: 我方 29 -> 31 (+2) [来自 Gala Greeters]
+[T10 结束] 我方 异能结算: Gala Greeters
+[T10 结束] 指示物: Gala Greeters +1 指示物#1
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 33 -> 34 (+1) [来自 Soul Warden]
+
+--- Turn 11 [敌方 Dan] ---
+[T11 主1] 敌方 施放: Ouroboroid
+[T11 主1] 敌方 结算进场: Ouroboroid
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 34 -> 35 (+1) [来自 Soul Warden]
+[T11 主1] 指示物: Tyvar, Jubilant Brawler -2 忠诚
+[T11 主1] 敌方 异能结算: Tyvar, Jubilant Brawler
+[T11 主1] 敌方 磨牌: Scorn-Blade Berserker [来自 Tyvar, Jubilant Brawler]
+[T11 主1] 敌方 磨牌: Teacher's Pest [来自 Tyvar, Jubilant Brawler]
+[T11 主1] 敌方 磨牌: Karn's Bastion [来自 Tyvar, Jubilant Brawler]
+[T11 主1] 敌方 的 Scorn-Blade Berserker 从坟场回到战场 [来自 Tyvar, Jubilant Brawler]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 35 -> 36 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Scorn-Blade Berserker
+[T11 主1] 指示物: Ouroboroid +1 指示物#1
+[T11 主1] 敌方 异能结算: Insidious Roots
+[T11 主1] 指示物: Token [G, 生物, Plant, 2/3] +1 指示物#1
+[T11 主1] 指示物: Ouroboroid +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 1/2] +1 指示物#1
+[T11 主1] 敌方 派出衍生物: Token [G, 生物, Plant, 1/2] [来自 Insidious Roots]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 的 Rubblebelt Maverick 从坟场被放逐
+[T11 主1] 敌方 异能结算: Insidious Roots
+[T11 主1] 指示物: Token [G, 生物, Plant, 3/4] +1 指示物#1
+[T11 主1] 指示物: Ouroboroid +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 2/3] +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 1/2] +1 指示物#1
+[T11 主1] 敌方 派出衍生物: Token [G, 生物, Plant, 1/2] [来自 Insidious Roots]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Rubblebelt Maverick
+[T11 主1] 指示物: Ouroboroid +1 指示物#1
+[T11 主1] 敌方 异能结算: Teacher's Pest
+[T11 主1] 敌方 的 Teacher's Pest 从坟场回到战场
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 38 -> 39 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Insidious Roots
+[T11 主1] 指示物: Token [G, 生物, Plant, 4/5] +1 指示物#1
+[T11 主1] 指示物: Ouroboroid +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 3/4] +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 2/3] +1 指示物#1
+[T11 主1] 指示物: Token [G, 生物, Plant, 1/2] +1 指示物#1
+[T11 主1] 敌方 派出衍生物: Token [G, 生物, Plant, 1/2] [来自 Insidious Roots]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 39 -> 40 (+1) [来自 Soul Warden]
+[T11 战斗开始] 敌方 异能结算: Ouroboroid
+[T11 战斗开始] 指示物: Deathrite Shaman +6 指示物#1
+[T11 战斗开始] 指示物: Token [G, 生物, Plant, 10/11] +6 指示物#1
+[T11 战斗开始] 指示物: Ouroboroid +6 指示物#1
+[T11 战斗开始] 指示物: Scorn-Blade Berserker +6 指示物#1
+[T11 战斗开始] 指示物: Token [G, 生物, Plant, 9/10] +6 指示物#1
+[T11 战斗开始] 指示物: Token [G, 生物, Plant, 8/9] +6 指示物#1
+[T11 战斗开始] 指示物: Teacher's Pest +6 指示物#1
+[T11 战斗开始] 指示物: Token [G, 生物, Plant, 7/8] +6 指示物#1
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Brushland
+[T12 主1] 我方 下地: Brushland
+[T12 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T12 主1] 生命变化: 我方 40 -> 39 (-1) [来自 Brushland]
+[T12 主1] 我方 施放: Essence Channeler
+[T12 主1] 我方 结算进场: Essence Channeler
+[T12 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T12 主1] 我方 异能结算: Gala Greeters
+[T12 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 39 -> 40 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Essence Channeler
+[T12 主1] 指示物: Essence Channeler +1 指示物#1
+[T12 主1] 我方 异能结算: Enduring Innocence
+[T12 主1] 我方 抓牌: Plains [来自 Enduring Innocence]
+[T12 主1] 我方 施放: Haliya, Guided by Light
+[T12 主1] 我方 结算进场: Haliya, Guided by Light
+[T12 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T12 主1] 我方 异能结算: Gala Greeters
+[T12 主1] 指示物: Gala Greeters +1 指示物#1
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 40 -> 41 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Essence Channeler
+[T12 主1] 指示物: Essence Channeler +1 指示物#1
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 41 -> 42 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Essence Channeler
+[T12 主1] 指示物: Essence Channeler +1 指示物#1
+[T12 主1] 生命变化: 我方 42 -> 40 (-2) [来自 Skrelv, Defector Mite]
+[T12 主1] 我方 异能结算: Skrelv, Defector Mite
+[T12 宣告阻挡] 敌方 牺牲: Scorn-Blade Berserker
+[T12 宣告阻挡] 敌方 异能结算: Scorn-Blade Berserker
+[T12 结束] 敌方 异能结算: Deathrite Shaman
+[T12 结束] 敌方 的 Scorn-Blade Berserker 从坟场被放逐 [来自 Deathrite Shaman]
+[T12 结束] 生命变化: 敌方 20 -> 22 (+2) [来自 Deathrite Shaman]
+[T12 结束] 敌方 异能结算: Insidious Roots
+[T12 结束] 指示物: Token [G, 生物, Plant, 11/12] +1 指示物#1
+[T12 结束] 指示物: Ouroboroid +1 指示物#1
+[T12 结束] 指示物: Token [G, 生物, Plant, 10/11] +1 指示物#1
+[T12 结束] 指示物: Token [G, 生物, Plant, 9/10] +1 指示物#1
+[T12 结束] 指示物: Token [G, 生物, Plant, 8/9] +1 指示物#1
+[T12 结束] 指示物: Token [G, 生物, Plant, 1/2] +1 指示物#1
+[T12 结束] 敌方 派出衍生物: Token [G, 生物, Plant, 1/2] [来自 Insidious Roots]
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 40 -> 41 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Ocelot Pride
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T12 结束] 我方 异能结算: Gala Greeters
+[T12 结束] 生命变化: 我方 41 -> 43 (+2) [来自 Gala Greeters]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 43 -> 44 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 44 -> 45 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 45 -> 46 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 46 -> 47 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 47 -> 48 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Essence Channeler
+[T12 结束] 指示物: Essence Channeler +1 指示物#1
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 我方 抓牌: Razorverge Thicket [来自 Haliya, Guided by Light]
+
+--- Turn 13 [敌方 Dan] ---
+[T13 主1] 敌方 施放: Insidious Roots
+[T13 主1] 敌方 结算进场: Insidious Roots
+[T13 主1] 敌方 施放: Esper Origins // Summon: Esper Maduin
+[T13 主1] 敌方 刺探置入坟场: Overgrown Tomb [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 敌方 刺探置入坟场: Underground Mortuary [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 敌方 结算进坟场: Esper Origins // Summon: Esper Maduin
+[T13 主1] 生命变化: 敌方 22 -> 24 (+2) [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 敌方 异能结算: Deathrite Shaman
+[T13 主1] 敌方 的 Underground Mortuary 从坟场被放逐 [来自 Deathrite Shaman]
+[T13 主1] 敌方 施放: Esper Origins // Summon: Esper Maduin
+[T13 主1] 敌方 刺探置入坟场: Forest [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 敌方 的 Esper Origins // Summon: Esper Maduin 从堆叠被放逐
+[T13 主1] 敌方 Esper Origins // Summon: Esper Maduin (背面): 放逐区 -> 战场 (Put) [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 指示物: Esper Origins // Summon: Esper Maduin (背面) +1 指示物#185
+[T13 主1] 指示物: Esper Origins // Summon: Esper Maduin (背面) +1 指示物#108
+[T13 主1] 生命变化: 敌方 24 -> 26 (+2) [来自 Esper Origins // Summon: Esper Maduin]
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 48 -> 49 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 敌方 异能结算: Esper Origins // Summon: Esper Maduin (背面)
+[T13 主1] 展示卡牌 (敌方): [Takenuma, Abandoned Mire]
+[T13 主1] 指示物: Tyvar, Jubilant Brawler +1 忠诚
+[T13 主1] 敌方 异能结算: Tyvar, Jubilant Brawler
+[T13 战斗开始] 敌方 异能结算: Ouroboroid
+[T13 战斗开始] 指示物: Deathrite Shaman +13 指示物#1
+[T13 战斗开始] 指示物: Token [G, 生物, Plant, 24/25] +13 指示物#1
+[T13 战斗开始] 指示物: Ouroboroid +13 指示物#1
+[T13 战斗开始] 指示物: Token [G, 生物, Plant, 23/24] +13 指示物#1
+[T13 战斗开始] 指示物: Token [G, 生物, Plant, 22/23] +13 指示物#1
+[T13 战斗开始] 指示物: Teacher's Pest +13 指示物#1
+[T13 战斗开始] 指示物: Token [G, 生物, Plant, 21/22] +13 指示物#1
+[T13 战斗开始] 指示物: Token [G, 生物, Plant, 14/15] +13 指示物#1
+[T13 战斗开始] 指示物: Esper Origins // Summon: Esper Maduin (背面) +13 指示物#1
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Mirrex
+[T14 主1] 我方 下地: Mirrex
+[T14 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T14 主1] 生命变化: 我方 49 -> 48 (-1) [来自 Brushland]
+[T14 主1] 我方 异能结算: Mirrex
+[T14 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T14 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T14 主1] 我方 异能结算: Gala Greeters
+[T14 主1] 生命变化: 我方 48 -> 50 (+2) [来自 Gala Greeters]
+[T14 主1] 我方 异能结算: Essence Channeler
+[T14 主1] 指示物: Essence Channeler +1 指示物#1
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Essence Channeler
+[T14 主1] 指示物: Essence Channeler +1 指示物#1
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 51 -> 52 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Essence Channeler
+[T14 主1] 指示物: Essence Channeler +1 指示物#1
+[T14 主1] 我方 异能结算: Enduring Innocence
+[T14 主1] 我方 抓牌: Soul Warden [来自 Enduring Innocence]
+[T14 主1] 我方 异能结算: Skrelv, Defector Mite
+[T14 宣告阻挡] 敌方 异能结算: Deathrite Shaman
+[T14 宣告阻挡] 我方 的 Voice of Resurgence 从坟场被放逐 [来自 Deathrite Shaman]
+[T14 宣告阻挡] 生命变化: 敌方 26 -> 28 (+2) [来自 Deathrite Shaman]
+[T14 战斗伤害] 伤害: Token [WG, 生物, Elemental, 15/15] 对 敌方 Dan 造成 15 点伤害
+[T14 战斗伤害] 伤害: Essence Channeler 对 敌方 Dan 造成 16 点伤害
+[T14 战斗伤害] 指示物: 敌方 Dan +1 指示物#3
+[T14 战斗伤害] 生命变化: 敌方 28 -> -3 (-31) [来自 Token [WG, 生物, Elemental, 15/15]]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 14 ===

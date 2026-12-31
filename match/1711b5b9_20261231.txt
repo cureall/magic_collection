@@ -1,0 +1,84 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 1711b5b9-5b01-4f88-881d-8d3b07af71b9
+开始时间 : 2026-12-31T07:19:50
+结束时间 : 2026-12-31T07:24:30
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 FábioFerreira  vs  我方 cureall | 敌方行侣: Jegantha, the Wellspring
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=8, 我方=15 -> 我方先手 | 我方调度次数: 0
+我方起手 : Thraben Charm, Soul Warden, Voice of Resurgence, Forest, Brushland, Patriar's Humiliation, Patriar's Humiliation
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Brushland
+[T1 主1] 我方 施放: Soul Warden
+[T1 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T1 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T1 主1] 我方 结算进场: Soul Warden
+
+--- Turn 2 [敌方 FábioFerreira] ---
+[T2 主1] 敌方 下地: Blooming Marsh
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Razorverge Thicket
+[T3 主1] 我方 下地: Razorverge Thicket
+[T3 主1] 我方 施放: Thraben Charm
+[T3 主1] 我方 下地: Razorverge Thicket
+[T3 主1] 我方 施放: Voice of Resurgence
+[T3 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T3 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
+[T3 主1] 我方 结算进场: Voice of Resurgence
+[T3 主1] 敌方 施放: Fatal Push
+[T3 主1] 我方 异能结算: Voice of Resurgence
+[T3 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 3/3] [来自 Voice of Resurgence]
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
+[T3 主1] 我方 的 Voice of Resurgence 被消灭进坟场 [来自 Fatal Push]
+[T3 主1] 敌方 结算进坟场: Fatal Push
+[T3 主1] 我方 异能结算: Voice of Resurgence
+[T3 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 3/3] [来自 Voice of Resurgence]
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T3 战斗伤害] 伤害: Soul Warden 对 敌方 FábioFerreira 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Soul Warden]
+
+--- Turn 4 [敌方 FábioFerreira] ---
+[T4 主1] 敌方 下地: Starting Town
+[T4 主1] 敌方 施放: Malevolent Rumble
+[T4 主1] 敌方 Fatal Push: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T4 主1] 敌方 Fatal Push: 牌库 -> 坟场 (Put) [来自 Malevolent Rumble]
+[T4 主1] 敌方 Malevolent Rumble: 牌库 -> 坟场 (Put)
+[T4 主1] 敌方 结算进坟场: Malevolent Rumble
+[T4 主1] 展示卡牌 (敌方): [Nurturing Peatland]
+[T4 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Malevolent Rumble]
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Sheltered by Ghosts
+[T5 主1] 我方 下地: Forest
+[T5 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 敌方 FábioFerreira 造成 3 点伤害
+[T5 战斗伤害] 伤害: Soul Warden 对 敌方 FábioFerreira 造成 1 点伤害
+[T5 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 敌方 FábioFerreira 造成 3 点伤害
+[T5 战斗伤害] 生命变化: 敌方 19 -> 12 (-7) [来自 Token [WG, 生物, Elemental, 3/3]]
+
+--- Turn 6 [敌方 FábioFerreira] ---
+[T6 主1] 敌方 施放: Unknown#84187 [RG, 生物, Human Wizard, 3/3]
+[T6 主1] 敌方 牺牲: Token [生物, Eldrazi Spawn]
+[T6 主1] 生命变化: 敌方 12 -> 11 (-1) [来自 Starting Town]
+[T6 主1] 敌方 结算进场: Unknown#84187 [RG, 生物, Human Wizard, 3/3]
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 下地: Prismatic Vista
+[T6 主1] 敌方 牺牲: Prismatic Vista
+[T6 主1] 生命变化: 敌方 11 -> 10 (-1) [来自 Prismatic Vista]
+[T6 主1] 我方 施放: Patriar's Humiliation
+[T6 主1] 伤害: Patriar's Humiliation 对 Unknown#84187 [RG, 生物, Human Wizard, 3/3] 造成 3 点伤害
+[T6 主1] 我方 结算进坟场: Patriar's Humiliation
+[T6 主1] 敌方 的 Unknown#84187 [RG, 生物, Human Wizard, 3/3] 致命伤害死亡进坟场
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 6 ===

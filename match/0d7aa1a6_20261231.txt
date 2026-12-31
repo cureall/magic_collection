@@ -1,0 +1,152 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 0d7aa1a6-42a1-4797-bfcf-c6a6a9570c51
+开始时间 : 2026-12-31T06:17:49
+结束时间 : 2026-12-31T06:21:29
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 東北の風  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=7, 我方=6 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Reprieve, Ocelot Pride, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Soul Warden, Brushland, Erode
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 東北の風] ---
+[T1 主1] 敌方 下地: Plains
+[T1 主1] 敌方 施放: Soul Warden
+[T1 主1] 敌方 结算进场: Soul Warden
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+[T2 主1] 敌方 异能结算: Soul Warden
+[T2 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Soul Warden]
+
+--- Turn 3 [敌方 東北の風] ---
+[T3 主1] 敌方 下地: Plains
+[T3 主1] 敌方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 敌方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T3 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T3 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T3 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Altar of the Brood
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Altar of the Brood
+[T4 主1] 我方 结算进场: Altar of the Brood
+[T4 主1] 我方 施放: Erode
+[T4 主1] 敌方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 被消灭进坟场 [来自 Erode]
+[T4 主1] 敌方 Plains: 牌库 -> 战场 (Put) [来自 Erode]
+[T4 主1] 敌方 洗牌库 [来自 Erode]
+[T4 主1] 我方 结算进坟场: Erode
+[T4 先攻伤害] 伤害: Ocelot Pride 对 敌方 東北の風 造成 1 点伤害
+[T4 先攻伤害] 生命变化: 敌方 22 -> 21 (-1) [来自 Ocelot Pride]
+[T4 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Ocelot Pride
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T4 结束] 敌方 异能结算: Soul Warden
+[T4 结束] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+[T4 结束] 我方 异能结算: Altar of the Brood
+[T4 结束] 敌方 磨牌: Plains [来自 Altar of the Brood]
+
+--- Turn 5 [敌方 東北の風] ---
+[T5 主1] 敌方 下地: Plains
+[T5 主1] 敌方 施放: Voice of the Blessed
+[T5 主1] 敌方 结算进场: Voice of the Blessed
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+[T5 主1] 敌方 异能结算: Voice of the Blessed
+[T5 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T5 主1] 敌方 施放: Haliya, Guided by Light
+[T5 主1] 敌方 结算进场: Haliya, Guided by Light
+[T5 主1] 敌方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
+[T5 主1] 敌方 异能结算: Voice of the Blessed
+[T5 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Soul Warden]
+[T5 主1] 敌方 异能结算: Voice of the Blessed
+[T5 主1] 指示物: Voice of the Blessed +1 指示物#1
+[T5 结束] 敌方 异能结算: Haliya, Guided by Light
+[T5 结束] 敌方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Patriar's Humiliation
+[T6 主1] 我方 下地: Brushland
+[T6 主1] 我方 异能结算: Altar of the Brood
+[T6 主1] 敌方 磨牌: Authority of the Consuls [来自 Altar of the Brood]
+[T6 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T6 主1] 我方 异能结算: Altar of the Brood
+[T6 主1] 敌方 磨牌: Soul Warden [来自 Altar of the Brood]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T6 主1] 我方 施放: Patriar's Humiliation
+[T6 主1] 伤害: Patriar's Humiliation 对 Voice of the Blessed 造成 2 点伤害
+[T6 主1] 我方 结算进坟场: Patriar's Humiliation
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 敌方 异能结算: Soul Warden
+[T6 结束] 生命变化: 敌方 25 -> 26 (+1) [来自 Soul Warden]
+[T6 结束] 我方 异能结算: Altar of the Brood
+[T6 结束] 敌方 磨牌: Sheltered by Ghosts [来自 Altar of the Brood]
+
+--- Turn 7 [敌方 東北の風] ---
+[T7 主1] 敌方 下地: Plains
+[T7 主1] 敌方 施放: Haliya, Guided by Light
+[T7 主1] 敌方 结算进场: Haliya, Guided by Light
+[T7 主1] 敌方 异能结算: Haliya, Guided by Light
+[T7 主1] 生命变化: 敌方 26 -> 27 (+1) [来自 Haliya, Guided by Light]
+[T7 主1] 敌方 异能结算: Soul Warden
+[T7 主1] 生命变化: 敌方 27 -> 28 (+1) [来自 Soul Warden]
+[T7 战斗伤害] 伤害: Voice of the Blessed 对 Token [W, 生物, Cat, 1/1] 造成 5 点伤害
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Voice of the Blessed 造成 1 点伤害
+[T7 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T7 结束] 敌方 异能结算: Haliya, Guided by Light
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Razorverge Thicket
+[T8 主1] 我方 下地: Razorverge Thicket
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 敌方 异能结算: Soul Warden
+[T8 主1] 生命变化: 敌方 28 -> 29 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Delney, Streetwise Lookout [来自 Altar of the Brood]
+[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T8 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T8 结束] 我方 异能结算: Ocelot Pride
+[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 敌方 异能结算: Soul Warden
+[T8 结束] 生命变化: 敌方 29 -> 30 (+1) [来自 Soul Warden]
+[T8 结束] 敌方 异能结算: Soul Warden
+[T8 结束] 生命变化: 敌方 30 -> 31 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Altar of the Brood
+[T8 结束] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T8 结束] 我方 异能结算: Altar of the Brood
+[T8 结束] 敌方 磨牌: Unknown#106453 [W, 结界] [来自 Altar of the Brood]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T8 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
+[T8 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+
+--- Turn 9 [敌方 東北の風] ---
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 9 ===

@@ -1,0 +1,261 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
+开始时间 : 2026-12-31T07:42:19
+结束时间 : 2026-12-31T07:48:59
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Raynsworld
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=3, 敌方=13 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Sheltered by Ghosts, Haliya, Guided by Light, Razorverge Thicket, Brushland, Delney, Streetwise Lookout, Ocelot Pride, Duty Beyond Death
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Raynsworld] ---
+[T1 主1] 敌方 下地: Forest
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Prismatic Vista
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 Raynsworld] ---
+[T3 主1] 敌方 下地: Island
+[T3 主2] 敌方 施放: Geometer's Arthropod
+[T3 主2] 敌方 结算进场: Geometer's Arthropod
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Sheltered by Ghosts
+[T4 主1] 我方 结算进场: Sheltered by Ghosts
+[T4 主1] 贴附: Sheltered by Ghosts -> Ocelot Pride
+[T4 主1] 我方 异能结算: Sheltered by Ghosts
+[T4 主1] 敌方 的 Geometer's Arthropod 从战场被放逐 [来自 Sheltered by Ghosts]
+[T4 先攻伤害] 伤害: Ocelot Pride 对 敌方 Raynsworld 造成 2 点伤害
+[T4 先攻伤害] 生命变化: 我方 20 -> 22 (+2) [来自 Ocelot Pride]
+[T4 先攻伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Ocelot Pride
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 5 [敌方 Raynsworld] ---
+[T5 主1] 敌方 下地: Island
+[T5 主1] 敌方 施放: Goldvein Hydra
+[T5 主1] 敌方 结算进场: Goldvein Hydra
+[T5 主1] 指示物: Goldvein Hydra +2 指示物#1
+[T5 战斗伤害] 伤害: Goldvein Hydra 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 我方 22 -> 20 (-2) [来自 Goldvein Hydra]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Razorverge Thicket
+[T6 主1] 我方 下地: Razorverge Thicket
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T6 先攻伤害] 伤害: Ocelot Pride 对 Goldvein Hydra 造成 2 点伤害
+[T6 先攻伤害] 敌方 的 Goldvein Hydra 致命伤害死亡进坟场
+[T6 先攻伤害] 生命变化: 我方 21 -> 23 (+2) [来自 Ocelot Pride]
+[T6 先攻伤害] 敌方 异能结算: Goldvein Hydra
+[T6 先攻伤害] 敌方 派出衍生物: Token [神器, Treasure] [来自 Goldvein Hydra]
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 抓牌: Branchloft Pathway // Boulderloft Pathway [来自 Haliya, Guided by Light]
+
+--- Turn 7 [敌方 Raynsworld] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Slumbering Trudge
+[T7 主1] 敌方 结算进场: Slumbering Trudge
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Soul Warden
+[T8 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 施放: Delney, Streetwise Lookout
+[T8 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Ocelot Pride
+[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 30 -> 31 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 33 -> 34 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Ocelot Pride
+[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 34 -> 35 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 35 -> 36 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 36 -> 37 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 37 -> 38 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 38 -> 39 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 39 -> 40 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 40 -> 41 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 41 -> 42 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 42 -> 43 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 43 -> 44 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 44 -> 45 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 生命变化: 我方 45 -> 46 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+
+--- Turn 9 [敌方 Raynsworld] ---
+[T9 主1] 敌方 下地: Dreamroot Cascade
+[T9 主1] 敌方 施放: Slumbering Trudge
+[T9 主1] 敌方 结算进场: Slumbering Trudge
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 46 -> 47 (+1) [来自 Soul Warden]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 47 -> 48 (+1) [来自 Soul Warden]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Brushland
+[T10 主1] 我方 下地: Plains
+[T10 先攻伤害] 伤害: Ocelot Pride 对 敌方 Raynsworld 造成 2 点伤害
+[T10 先攻伤害] 生命变化: 我方 48 -> 50 (+2) [来自 Ocelot Pride]
+[T10 先攻伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Ocelot Pride]
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Soul Warden 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Delney, Streetwise Lookout 对 敌方 Raynsworld 造成 2 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 生命变化: 敌方 16 -> 5 (-11) [来自 Token [W, 生物, Cat, 1/1]]
+[T10 结束] 我方 异能结算: Ocelot Pride
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 51 -> 52 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 52 -> 53 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 53 -> 54 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 54 -> 55 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 55 -> 56 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Ocelot Pride
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 56 -> 57 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 57 -> 58 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 58 -> 59 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 59 -> 60 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 60 -> 61 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 61 -> 62 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 62 -> 63 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 63 -> 64 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 64 -> 65 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 65 -> 66 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 66 -> 67 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 67 -> 68 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 我方 抓牌: Essence Channeler [来自 Haliya, Guided by Light]
+
+--- Turn 11 [敌方 Raynsworld] ---
+[T11 主1] 敌方 施放: Unknown#96390 [UG, 法术]
+[T11 主1] 敌方 牺牲: Token [神器, Treasure]
+[T11 主1] 敌方 牺牲: Token [神器, Treasure]
+[T11 主1] 敌方 Haazda Marshal: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
+[T11 主1] 敌方 Sabotender: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
+[T11 主1] 敌方 Elderfang Ritualist: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
+[T11 主1] 敌方 Oculus Whelp: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
+[T11 主1] 敌方 Spider-Man, Brooklyn Visionary: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
+[T11 主1] 敌方 结算进坟场: Unknown#96390 [UG, 法术]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 68 -> 69 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 69 -> 70 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 70 -> 71 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 71 -> 72 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 72 -> 73 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 73 -> 74 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 74 -> 75 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 75 -> 76 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 76 -> 77 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 77 -> 78 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Spider-Man, Brooklyn Visionary
+[T11 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Spider-Man, Brooklyn Visionary]
+[T11 主1] 敌方 洗牌库 [来自 Spider-Man, Brooklyn Visionary]
+[T11 主1] 敌方 异能结算: Sabotender
+[T11 主1] 伤害: Sabotender 对 我方 cureall 造成 1 点伤害
+[T11 主1] 生命变化: 我方 78 -> 77 (-1) [来自 Sabotender]
+[T11 战斗伤害] 伤害: Slumbering Trudge 对 我方 cureall 造成 6 点伤害
+[T11 战斗伤害] 伤害: Slumbering Trudge 对 我方 cureall 造成 6 点伤害
+[T11 战斗伤害] 生命变化: 我方 77 -> 65 (-12) [来自 Slumbering Trudge]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Ocelot Pride
+[T12 主1] 我方 下地: Brushland
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 生命变化: 敌方 5 -> -9 (-14) [来自 Token [W, 生物, Cat, 1/1]]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 12 ===

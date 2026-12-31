@@ -1,0 +1,492 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 1a9191b7-16bc-44cb-bf10-5eb3023598f5
+开始时间 : 2026-12-31T06:04:00
+结束时间 : 2026-12-31T06:17:49
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 WooDRuFF
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=19, 敌方=2 -> 我方先手 | 我方调度次数: 1
+我方起手 : Enduring Innocence, Unknown#106453 [W, 结界], Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Thraben Charm, Plains, Brushland, Political Triumph
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+
+--- Turn 2 [敌方 WooDRuFF] ---
+[T2 主1] 敌方 下地: Plains
+[T2 主1] 敌方 施放: Altar of the Brood
+[T2 主1] 敌方 结算进场: Altar of the Brood
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Plains
+[T3 主1] 我方 下地: Plains
+[T3 主1] 我方 施放: Essence Channeler
+[T3 主1] 我方 结算进场: Essence Channeler
+
+--- Turn 4 [敌方 WooDRuFF] ---
+[T4 主1] 敌方 下地: Plains
+[T4 主1] 敌方 异能结算: Altar of the Brood
+[T4 主1] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T4 主1] 敌方 施放: Voice of Victory
+[T4 主1] 敌方 结算进场: Voice of Victory
+[T4 主1] 敌方 异能结算: Altar of the Brood
+[T4 主1] 我方 磨牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Altar of the Brood]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 我方 下地: Mirrex
+[T5 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T5 主1] 我方 施放: Haliya, Guided by Light
+[T5 主1] 我方 结算进场: Haliya, Guided by Light
+[T5 主1] 我方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T5 主1] 我方 异能结算: Essence Channeler
+[T5 主1] 指示物: Essence Channeler +1 指示物#1
+[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T5 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T5 主1] 我方 异能结算: Essence Channeler
+[T5 主1] 指示物: Essence Channeler +1 指示物#1
+[T5 战斗伤害] 伤害: Essence Channeler 对 敌方 WooDRuFF 造成 4 点伤害
+[T5 战斗伤害] 生命变化: 敌方 20 -> 16 (-4) [来自 Essence Channeler]
+[T5 结束] 我方 异能结算: Haliya, Guided by Light
+[T5 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 6 [敌方 WooDRuFF] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 敌方 异能结算: Altar of the Brood
+[T6 主1] 我方 磨牌: Hushwood Verge [来自 Altar of the Brood]
+[T6 主1] 敌方 施放: Horn of Gondor
+[T6 主1] 敌方 结算进场: Horn of Gondor
+[T6 主1] 敌方 异能结算: Horn of Gondor
+[T6 主1] 敌方 派出衍生物: Token [W, 生物, Human Soldier, 1/1] [来自 Horn of Gondor]
+[T6 主1] 敌方 异能结算: Altar of the Brood
+[T6 主1] 我方 磨牌: Ocelot Pride [来自 Altar of the Brood]
+[T6 主1] 敌方 异能结算: Altar of the Brood
+[T6 主1] 我方 磨牌: Patriar's Humiliation [来自 Altar of the Brood]
+[T6 宣告攻击] 敌方 异能结算: Voice of Victory
+[T6 宣告攻击] 敌方 异能结算: Altar of the Brood
+[T6 宣告攻击] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T6 宣告攻击] 敌方 异能结算: Altar of the Brood
+[T6 宣告攻击] 我方 磨牌: Belladonna Took [来自 Altar of the Brood]
+[T6 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] 造成 1 点伤害
+[T6 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] 造成 1 点伤害
+[T6 战斗伤害] 伤害: Voice of Victory 对 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] 造成 1 点伤害
+[T6 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -3 忠诚
+[T6 结束] 敌方 异能结算: Voice of Victory
+[T6 结束] 敌方 牺牲: Token [R, 生物, Warrior, 1/1] [来自 Voice of Victory]
+[T6 结束] 敌方 牺牲: Token [R, 生物, Warrior, 1/1] [来自 Voice of Victory]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T7 主1] 我方 施放: Haliya, Guided by Light
+[T7 主1] 我方 结算进场: Haliya, Guided by Light
+[T7 主1] 我方 异能结算: Haliya, Guided by Light
+[T7 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T7 主1] 我方 异能结算: Essence Channeler
+[T7 主1] 指示物: Essence Channeler +1 指示物#1
+[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T7 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T7 主1] 我方 异能结算: Essence Channeler
+[T7 主1] 指示物: Essence Channeler +1 指示物#1
+[T7 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 8 [敌方 WooDRuFF] ---
+[T8 主1] 敌方 下地: Plains
+[T8 主1] 敌方 异能结算: Altar of the Brood
+[T8 主1] 我方 磨牌: Gala Greeters [来自 Altar of the Brood]
+[T8 主1] 敌方 施放: Esper Sentinel
+[T8 主1] 敌方 结算进场: Esper Sentinel
+[T8 主1] 敌方 异能结算: Altar of the Brood
+[T8 主1] 我方 磨牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Altar of the Brood]
+[T8 主1] 敌方 异能结算: Horn of Gondor
+[T8 主1] 敌方 派出衍生物: Token [W, 生物, Human Soldier, 1/1] [来自 Horn of Gondor]
+[T8 主1] 敌方 异能结算: Altar of the Brood
+[T8 主1] 我方 磨牌: Razorverge Thicket [来自 Altar of the Brood]
+[T8 主1] 敌方 异能结算: Altar of the Brood
+[T8 主1] 我方 磨牌: Overgrown Farmland [来自 Altar of the Brood]
+[T8 主1] 敌方 异能结算: Altar of the Brood
+[T8 主1] 我方 磨牌: Unknown#106453 [W, 结界] [来自 Altar of the Brood]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T9 主1] 我方 施放: Skrelv, Defector Mite
+[T9 主1] 我方 结算进场: Skrelv, Defector Mite
+[T9 主1] 我方 异能结算: Haliya, Guided by Light
+[T9 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Haliya, Guided by Light]
+[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T9 主1] 我方 异能结算: Essence Channeler
+[T9 主1] 指示物: Essence Channeler +1 指示物#1
+[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -4 忠诚
+[T9 主1] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani]
+[T9 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani]]
+[T9 主1] 我方 异能结算: Haliya, Guided by Light
+[T9 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Haliya, Guided by Light]
+[T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T9 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T9 主1] 我方 异能结算: Essence Channeler
+[T9 主1] 指示物: Essence Channeler +1 指示物#1
+[T9 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T9 主1] 敌方 异能结算: Esper Sentinel
+[T9 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T9 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T9 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T9 主1] 我方 异能结算: Essence Channeler
+[T9 主1] 指示物: Essence Channeler +1 指示物#1
+[T9 战斗伤害] 伤害: Essence Channeler 对 敌方 WooDRuFF 造成 9 点伤害
+[T9 战斗伤害] 生命变化: 敌方 16 -> 7 (-9) [来自 Essence Channeler]
+[T9 结束] 我方 异能结算: Haliya, Guided by Light
+[T9 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+
+--- Turn 10 [敌方 WooDRuFF] ---
+[T10 主1] 敌方 下地: Plains
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T10 主1] 敌方 施放: Ajani's Welcome
+[T10 主1] 敌方 结算进场: Ajani's Welcome
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Brushland [来自 Altar of the Brood]
+[T10 主1] 敌方 施放: Ocelot Pride
+[T10 主1] 敌方 结算进场: Ocelot Pride
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Thraben Charm [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 7 -> 8 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Horn of Gondor
+[T10 主1] 敌方 派出衍生物: Token [W, 生物, Human Soldier, 1/1] [来自 Horn of Gondor]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Delney, Streetwise Lookout [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Ocelot Pride [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Mirrex [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Brushland [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Political Triumph [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Altar of the Brood
+[T10 主1] 我方 磨牌: Reprieve [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 8 -> 9 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 9 -> 10 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 11 -> 12 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 12 -> 13 (+1) [来自 Ajani's Welcome]
+[T10 主1] 敌方 异能结算: Ajani's Welcome
+[T10 主1] 生命变化: 敌方 13 -> 14 (+1) [来自 Ajani's Welcome]
+[T10 宣告攻击] 敌方 异能结算: Voice of Victory
+[T10 宣告攻击] 敌方 异能结算: Altar of the Brood
+[T10 宣告攻击] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T10 宣告攻击] 敌方 异能结算: Altar of the Brood
+[T10 宣告攻击] 我方 磨牌: Haliya, Guided by Light [来自 Altar of the Brood]
+[T10 宣告攻击] 敌方 异能结算: Ajani's Welcome
+[T10 宣告攻击] 生命变化: 敌方 14 -> 15 (+1) [来自 Ajani's Welcome]
+[T10 宣告攻击] 敌方 异能结算: Ajani's Welcome
+[T10 宣告攻击] 生命变化: 敌方 15 -> 16 (+1) [来自 Ajani's Welcome]
+[T10 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Haliya, Guided by Light 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Voice of Victory 对 Token [W, 生物, Cat Soldier, 4/4] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 1 点伤害
+[T10 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 4/4] 对 Voice of Victory 造成 4 点伤害
+[T10 战斗伤害] 伤害: Boseiju, Who Endures 对 Token [W, 生物, Human Soldier, 1/1] 造成 3 点伤害
+[T10 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -3 忠诚
+[T10 战斗伤害] 敌方 的 Voice of Victory 致命伤害死亡进坟场
+[T10 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T10 战斗伤害] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+[T10 结束] 敌方 异能结算: Ocelot Pride
+[T10 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 敌方 派出衍生物: Token [W, 生物, Human Soldier, 1/1] [来自 Ocelot Pride]
+[T10 结束] 敌方 派出衍生物: Token [R, 生物, Warrior, 1/1] [来自 Ocelot Pride]
+[T10 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Duty Beyond Death [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Gala Greeters [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Enduring Innocence [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Razorverge Thicket [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Plains [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Patriar's Humiliation [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Erode [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Altar of the Brood
+[T10 结束] 我方 磨牌: Skrelv, Defector Mite [来自 Altar of the Brood]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 16 -> 17 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 17 -> 18 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 18 -> 19 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 19 -> 20 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 20 -> 21 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 21 -> 22 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 22 -> 23 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 23 -> 24 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 24 -> 25 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Ajani's Welcome
+[T10 结束] 生命变化: 敌方 25 -> 26 (+1) [来自 Ajani's Welcome]
+[T10 结束] 敌方 异能结算: Voice of Victory
+[T10 结束] 敌方 牺牲: Token [R, 生物, Warrior, 1/1] [来自 Voice of Victory]
+[T10 结束] 敌方 牺牲: Token [R, 生物, Warrior, 1/1] [来自 Voice of Victory]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Brushland
+[T11 主1] 我方 下地: Brushland
+[T11 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T11 主1] 我方 弃牌: Boseiju, Who Endures
+[T11 主1] 生命变化: 我方 27 -> 26 (-1) [来自 Brushland]
+[T11 主1] 我方 异能结算: Boseiju, Who Endures
+[T11 主1] 敌方 的 Horn of Gondor 被消灭进坟场 [来自 Boseiju, Who Endures]
+[T11 主1] 敌方 Plains: 牌库 -> 战场 (Put) [来自 Boseiju, Who Endures]
+[T11 主1] 敌方 洗牌库 [来自 Boseiju, Who Endures]
+[T11 主1] 敌方 异能结算: Altar of the Brood
+[T11 主1] 我方 磨牌: Unknown#106453 [W, 结界] [来自 Altar of the Brood]
+[T11 战斗伤害] 伤害: Essence Channeler 对 敌方 WooDRuFF 造成 9 点伤害
+[T11 战斗伤害] 生命变化: 敌方 26 -> 17 (-9) [来自 Essence Channeler]
+[T11 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 12 [敌方 WooDRuFF] ---
+[T12 主1] 敌方 施放: Lunarch Veteran // Luminous Phantom
+[T12 主1] 敌方 结算进场: Lunarch Veteran // Luminous Phantom
+[T12 主1] 敌方 异能结算: Altar of the Brood
+[T12 主1] 我方 磨牌: Ocelot Pride [来自 Altar of the Brood]
+[T12 主1] 敌方 异能结算: Ajani's Welcome
+[T12 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Ajani's Welcome]
+[T12 主1] 敌方 施放: Ajani, Strength of the Pride
+[T12 主1] 我方 施放: Reprieve
+[T12 主1] 敌方 异能结算: Esper Sentinel
+[T12 主1] 敌方 的 Ajani, Strength of the Pride 从堆叠回到手牌 [来自 Reprieve]
+[T12 主1] 我方 抓牌: Sheltered by Ghosts [来自 Reprieve]
+[T12 主1] 我方 结算进坟场: Reprieve
+[T12 主1] 展示卡牌 (敌方): [Ajani, Strength of the Pride]
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Essence Channeler 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Haliya, Guided by Light 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Token [W, 生物, Cat Soldier, 4/4] 造成 1 点伤害
+[T12 战斗伤害] 伤害: Essence Channeler 对 Token [W, 生物, Human Soldier, 1/1] 造成 9 点伤害
+[T12 战斗伤害] 伤害: Boseiju, Who Endures 对 Token [W, 生物, Human Soldier, 1/1] 造成 3 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 4/4] 对 Token [W, 生物, Human Soldier, 1/1] 造成 4 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T12 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T12 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T12 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T12 战斗伤害] 生命变化: 我方 26 -> 10 (-16) [来自 Token [W, 生物, Human Soldier, 1/1]]
+[T12 结束] 敌方 异能结算: Ocelot Pride
+[T12 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 敌方 异能结算: Altar of the Brood
+[T12 结束] 我方 磨牌: Soul Warden [来自 Altar of the Brood]
+[T12 结束] 敌方 异能结算: Altar of the Brood
+[T12 结束] 我方 磨牌: Soul Warden [来自 Altar of the Brood]
+[T12 结束] 敌方 异能结算: Lunarch Veteran // Luminous Phantom
+[T12 结束] 生命变化: 敌方 18 -> 19 (+1) [来自 Lunarch Veteran // Luminous Phantom]
+[T12 结束] 敌方 异能结算: Ajani's Welcome
+[T12 结束] 生命变化: 敌方 19 -> 20 (+1) [来自 Ajani's Welcome]
+[T12 结束] 敌方 异能结算: Lunarch Veteran // Luminous Phantom
+[T12 结束] 生命变化: 敌方 20 -> 21 (+1) [来自 Lunarch Veteran // Luminous Phantom]
+[T12 结束] 敌方 异能结算: Ajani's Welcome
+[T12 结束] 生命变化: 敌方 21 -> 22 (+1) [来自 Ajani's Welcome]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Voice of Resurgence
+[T13 主1] 我方 下地: Plains
+[T13 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T13 主1] 生命变化: 我方 10 -> 9 (-1) [来自 Brushland]
+[T13 主1] 我方 施放: Sheltered by Ghosts
+[T13 主1] 敌方 异能结算: Esper Sentinel
+[T13 主1] 我方 结算进场: Sheltered by Ghosts
+[T13 主1] 贴附: Sheltered by Ghosts -> Essence Channeler
+[T13 主1] 我方 异能结算: Sheltered by Ghosts
+[T13 主1] 敌方 的 Ocelot Pride 从战场被放逐 [来自 Sheltered by Ghosts]
+[T13 战斗伤害] 伤害: Essence Channeler 对 敌方 WooDRuFF 造成 10 点伤害
+[T13 战斗伤害] 生命变化: 我方 9 -> 19 (+10) [来自 Essence Channeler]
+[T13 战斗伤害] 生命变化: 敌方 22 -> 12 (-10) [来自 Essence Channeler]
+[T13 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T13 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T13 战斗伤害] 我方 异能结算: Essence Channeler
+[T13 战斗伤害] 指示物: Essence Channeler +1 指示物#1
+[T13 结束] 我方 异能结算: Haliya, Guided by Light
+[T13 结束] 我方 抓牌: Essence Channeler [来自 Haliya, Guided by Light]
+
+--- Turn 14 [敌方 WooDRuFF] ---
+[T14 主1] 敌方 下地: Plains
+[T14 主1] 敌方 异能结算: Altar of the Brood
+[T14 主1] 我方 磨牌: Brushland [来自 Altar of the Brood]
+[T14 主1] 敌方 施放: Ajani, Strength of the Pride
+[T14 主1] 敌方 结算进场: Ajani, Strength of the Pride
+[T14 主1] 指示物: Ajani, Strength of the Pride +5 忠诚
+[T14 主1] 敌方 异能结算: Altar of the Brood
+[T14 主1] 我方 磨牌: Voice of Resurgence [来自 Altar of the Brood]
+[T14 主1] 敌方 施放: Voice of Victory
+[T14 主1] 敌方 结算进场: Voice of Victory
+[T14 主1] 敌方 异能结算: Altar of the Brood
+[T14 主1] 我方 磨牌: Soul Warden [来自 Altar of the Brood]
+[T14 主1] 敌方 异能结算: Lunarch Veteran // Luminous Phantom
+[T14 主1] 生命变化: 敌方 12 -> 13 (+1) [来自 Lunarch Veteran // Luminous Phantom]
+[T14 主1] 敌方 异能结算: Ajani's Welcome
+[T14 主1] 生命变化: 敌方 13 -> 14 (+1) [来自 Ajani's Welcome]
+[T14 主1] 指示物: Ajani, Strength of the Pride +1 忠诚
+[T14 主1] 敌方 异能结算: Ajani, Strength of the Pride
+[T14 主1] 生命变化: 敌方 14 -> 36 (+22) [来自 Ajani, Strength of the Pride]
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Haliya, Guided by Light 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Token [W, 生物, Cat Soldier, 5/5] 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 Essence Channeler 造成 1 点伤害
+[T14 战斗伤害] 伤害: Essence Channeler 对 Token [W, 生物, Human Soldier, 1/1] 造成 11 点伤害
+[T14 战斗伤害] 伤害: Boseiju, Who Endures 对 Token [W, 生物, Human Soldier, 1/1] 造成 3 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 5/5] 对 Token [W, 生物, Human Soldier, 1/1] 造成 5 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [R, 生物, Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Lunarch Veteran // Luminous Phantom 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Human Soldier, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 我方 cureall 造成 1 点伤害
+[T14 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Token [W, 生物, Human Soldier, 1/1] 致命伤害死亡进坟场
+[T14 战斗伤害] 生命变化: 我方 19 -> 14 (-5) [来自 Essence Channeler]
+[T14 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
+[T14 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T14 战斗伤害] 我方 异能结算: Essence Channeler
+[T14 战斗伤害] 指示物: Essence Channeler +1 指示物#1
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Soul Warden
+[T15 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T15 主1] 生命变化: 我方 14 -> 13 (-1) [来自 Brushland]
+[T15 主1] 我方 施放: Essence Channeler
+[T15 主1] 我方 结算进场: Essence Channeler
+[T15 主1] 我方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 我方 13 -> 14 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 我方 异能结算: Essence Channeler
+[T15 主1] 指示物: Essence Channeler +1 指示物#1
+[T15 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
+[T15 主1] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T15 主1] 我方 异能结算: Essence Channeler
+[T15 主1] 指示物: Essence Channeler +1 指示物#1
+[T15 主1] 我方 施放: Soul Warden
+[T15 主1] 我方 结算进场: Soul Warden
+[T15 主1] 我方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 我方 14 -> 15 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 我方 异能结算: Essence Channeler
+[T15 主1] 指示物: Essence Channeler +1 指示物#1
+[T15 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
+[T15 主1] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T15 主1] 我方 异能结算: Essence Channeler
+[T15 主1] 指示物: Essence Channeler +1 指示物#1
+[T15 战斗伤害] 伤害: Essence Channeler 对 Ajani, Strength of the Pride 造成 14 点伤害
+[T15 战斗伤害] 指示物: Ajani, Strength of the Pride -6 忠诚
+[T15 战斗伤害] 敌方 的 Ajani, Strength of the Pride 忠诚归零进坟场
+[T15 战斗伤害] 生命变化: 我方 15 -> 29 (+14) [来自 Essence Channeler]
+[T15 战斗伤害] 我方 异能结算: Essence Channeler
+[T15 战斗伤害] 指示物: Essence Channeler +1 指示物#1
+[T15 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
+[T15 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
+[T15 战斗伤害] 我方 异能结算: Essence Channeler
+[T15 战斗伤害] 指示物: Essence Channeler +1 指示物#1
+[T15 结束] 我方 异能结算: Haliya, Guided by Light
+[T15 结束] 我方 抓牌: Haliya, Guided by Light
+
+--- Turn 16 [敌方 WooDRuFF] ---
+[T16 主1] 敌方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T16 主1] 敌方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T16 主1] 敌方 异能结算: Altar of the Brood
+[T16 主1] 我方 磨牌: Ocelot Pride [来自 Altar of the Brood]
+[T16 主1] 敌方 施放: Voice of Victory
+[T16 主1] 敌方 结算进场: Voice of Victory
+[T16 主1] 我方 异能结算: Soul Warden
+[T16 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T16 主1] 我方 异能结算: Essence Channeler
+[T16 主1] 指示物: Essence Channeler +1 指示物#1
+[T16 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
+[T16 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T16 主1] 我方 异能结算: Essence Channeler
+[T16 主1] 指示物: Essence Channeler +1 指示物#1
+[T16 主1] 敌方 异能结算: Altar of the Brood
+[T16 主1] 我方 磨牌: Razorverge Thicket [来自 Altar of the Brood]
+[T16 主1] 敌方 异能结算: Lunarch Veteran // Luminous Phantom
+[T16 主1] 生命变化: 敌方 36 -> 37 (+1) [来自 Lunarch Veteran // Luminous Phantom]
+[T16 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T16 主1] 敌方 异能结算: Ajani's Welcome
+[T16 主1] 生命变化: 敌方 37 -> 38 (+1) [来自 Ajani's Welcome]
+[T16 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
+[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -4 忠诚
+[T16 主1] 敌方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+[T16 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani]
+[T16 主1] 敌方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani]]
+[T16 主1] 我方 异能结算: Soul Warden
+[T16 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T16 主1] 我方 异能结算: Essence Channeler
+[T16 主1] 指示物: Essence Channeler +1 指示物#1
+[T16 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
+[T16 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
+[T16 主1] 我方 异能结算: Essence Channeler
+[T16 主1] 指示物: Essence Channeler +1 指示物#1
+[T16 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 WooDRuFF 获胜 (Concede) | 总回合(半回合): 16 ===
