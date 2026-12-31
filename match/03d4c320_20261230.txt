@@ -1,0 +1,434 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
+开始时间 : 2026-12-30T21:49:39
+结束时间 : 2026-12-30T22:03:59
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Dedee Jr  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=20, 我方=10 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Duty Beyond Death, Overgrown Farmland, Brushland, Haliya, Guided by Light, Erode, Thraben Charm
+我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Dedee Jr] ---
+[T1 主1] 敌方 下地: Forest
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Gala Greeters
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 Dedee Jr] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Priest of Titania
+[T3 主1] 敌方 结算进场: Priest of Titania
+[T3 战斗开始] 我方 施放: Erode
+[T3 战斗开始] 敌方 的 Priest of Titania 被消灭进坟场 [来自 Erode]
+[T3 战斗开始] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Erode]
+[T3 战斗开始] 敌方 洗牌库 [来自 Erode]
+[T3 战斗开始] 我方 结算进坟场: Erode
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Razorverge Thicket
+[T4 主1] 我方 下地: Razorverge Thicket
+[T4 主1] 我方 施放: Gala Greeters
+[T4 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 5 [敌方 Dedee Jr] ---
+[T5 主1] 敌方 施放: Marwyn, the Nurturer
+[T5 主1] 敌方 结算进场: Marwyn, the Nurturer
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Overgrown Farmland
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 生命变化: 我方 20 -> 22 (+2) [来自 Gala Greeters]
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 7 [敌方 Dedee Jr] ---
+[T7 主1] 敌方 施放: Elvish Warmaster
+[T7 主1] 敌方 结算进场: Elvish Warmaster
+[T7 主1] 我方 施放: Thraben Charm
+[T7 主1] 我方 施放选项: 模式选择 (ability#172208)
+[T7 主1] 伤害: Thraben Charm 对 Marwyn, the Nurturer 造成 2 点伤害
+[T7 主1] 我方 结算进坟场: Thraben Charm
+[T7 主1] 敌方 的 Marwyn, the Nurturer 致命伤害死亡进坟场
+[T7 主1] 敌方 异能结算: Marwyn, the Nurturer
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Soul Warden
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Soul Warden
+[T8 主1] 我方 结算进场: Soul Warden
+[T8 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T8 主1] 我方 异能结算: Gala Greeters
+[T8 主1] 指示物: Gala Greeters +1 指示物#1
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T8 主1] 我方 异能结算: Gala Greeters
+[T8 主1] 生命变化: 我方 23 -> 25 (+2) [来自 Gala Greeters]
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 抓牌: Voice of Resurgence [来自 Haliya, Guided by Light]
+
+--- Turn 9 [敌方 Dedee Jr] ---
+[T9 主1] 敌方 下地: Forest
+[T9 主1] 敌方 施放: Marwyn, the Nurturer
+[T9 主1] 敌方 结算进场: Marwyn, the Nurturer
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 异能结算: Elvish Warmaster
+[T9 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 1/1] [来自 Elvish Warmaster]
+[T9 主1] 我方 异能结算: Soul Warden
+[T9 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T9 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T9 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Ocelot Pride
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 施放: Ocelot Pride
+[T10 主1] 我方 结算进场: Ocelot Pride
+[T10 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T10 主1] 我方 异能结算: Gala Greeters
+[T10 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T10 主1] 我方 异能结算: Haliya, Guided by Light
+[T10 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Haliya, Guided by Light]
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Haliya, Guided by Light
+[T10 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Haliya, Guided by Light]
+[T10 主1] 我方 施放: Voice of Resurgence
+[T10 主1] 我方 结算进场: Voice of Resurgence
+[T10 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T10 主1] 我方 异能结算: Gala Greeters
+[T10 主1] 指示物: Gala Greeters +1 指示物#1
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Haliya, Guided by Light
+[T10 主1] 生命变化: 我方 33 -> 34 (+1) [来自 Haliya, Guided by Light]
+[T10 战斗伤害] 伤害: Gala Greeters 对 敌方 Dedee Jr 造成 3 点伤害
+[T10 战斗伤害] 伤害: Haliya, Guided by Light 对 敌方 Dedee Jr 造成 3 点伤害
+[T10 战斗伤害] 生命变化: 敌方 20 -> 14 (-6) [来自 Gala Greeters]
+[T10 结束] 我方 异能结算: Ocelot Pride
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T10 结束] 我方 异能结算: Gala Greeters
+[T10 结束] 生命变化: 我方 34 -> 36 (+2) [来自 Gala Greeters]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 36 -> 37 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 37 -> 38 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 38 -> 39 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Soul Warden
+[T10 结束] 生命变化: 我方 39 -> 40 (+1) [来自 Soul Warden]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 生命变化: 我方 40 -> 41 (+1) [来自 Haliya, Guided by Light]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+[T10 结束] 我方 抓牌: Unknown#106453 [W, 结界] [来自 Haliya, Guided by Light]
+
+--- Turn 11 [敌方 Dedee Jr] ---
+[T11 主1] 敌方 下地: Forest
+[T11 主1] 敌方 施放: Elvish Clancaller
+[T11 主1] 敌方 结算进场: Elvish Clancaller
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 41 -> 42 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T11 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T11 主1] 敌方 异能结算: Elvish Warmaster
+[T11 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 2/2] [来自 Elvish Warmaster]
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 42 -> 43 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T11 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T11 主1] 敌方 施放: Beast Whisperer
+[T11 主1] 敌方 结算进场: Beast Whisperer
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 43 -> 44 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T11 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T11 主1] 敌方 施放: Realmwalker
+[T11 主1] 敌方 异能结算: Beast Whisperer
+[T11 主1] 敌方 结算进场: Realmwalker
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 44 -> 45 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T11 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Reprieve
+[T12 主1] 我方 下地: Brushland
+[T12 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T12 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T12 主1] 我方 抓牌: Duty Beyond Death [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T12 宣告阻挡] 我方 施放: Duty Beyond Death
+[T12 战斗伤害] 伤害: Voice of Resurgence 对 敌方 Dedee Jr 造成 2 点伤害
+[T12 战斗伤害] 生命变化: 敌方 14 -> 12 (-2) [来自 Voice of Resurgence]
+[T12 主2] 我方 施放: Duty Beyond Death
+[T12 主2] 我方 牺牲: Voice of Resurgence [来自 Duty Beyond Death]
+[T12 主2] 我方 异能结算: Voice of Resurgence
+[T12 主2] 我方 派出衍生物: Token [WG, 生物, Elemental, 7/7] [来自 Voice of Resurgence]
+[T12 主2] 我方 施放选项: 模式选择 (ability#149495)
+[T12 主2] 我方 异能结算: Gala Greeters
+[T12 主2] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T12 主2] 我方 异能结算: Haliya, Guided by Light
+[T12 主2] 生命变化: 我方 45 -> 46 (+1) [来自 Haliya, Guided by Light]
+[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T12 主2] 我方 异能结算: Soul Warden
+[T12 主2] 生命变化: 我方 46 -> 47 (+1) [来自 Soul Warden]
+[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T12 主2] 我方 异能结算: Haliya, Guided by Light
+[T12 主2] 生命变化: 我方 47 -> 48 (+1) [来自 Haliya, Guided by Light]
+[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T12 主2] 指示物: Gala Greeters +1 指示物#1
+[T12 主2] 指示物: Soul Warden +1 指示物#1
+[T12 主2] 指示物: Haliya, Guided by Light +1 指示物#1
+[T12 主2] 指示物: Ocelot Pride +1 指示物#1
+[T12 主2] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T12 主2] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T12 主2] 指示物: Token [WG, 生物, Elemental, 8/8] +1 指示物#1
+[T12 主2] 我方 结算进坟场: Duty Beyond Death
+[T12 结束] 我方 异能结算: Ocelot Pride
+[T12 结束] 我方 的 Token [U, 鹏洛客, Jace] 忠诚归零进坟场
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [WG, 生物, Elemental, 10/10] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T12 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T12 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T12 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T12 结束] 我方 异能结算: Gala Greeters
+[T12 结束] 生命变化: 我方 48 -> 50 (+2) [来自 Gala Greeters]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T12 结束] 我方 异能结算: Gala Greeters
+[T12 结束] 指示物: Gala Greeters +1 指示物#1
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 51 -> 52 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 52 -> 53 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 53 -> 54 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 54 -> 55 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
+[T12 结束] 我方 异能结算: Soul Warden
+[T12 结束] 生命变化: 我方 55 -> 56 (+1) [来自 Soul Warden]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 生命变化: 我方 56 -> 57 (+1) [来自 Haliya, Guided by Light]
+[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+
+--- Turn 13 [敌方 Dedee Jr] ---
+[T13 主1] 敌方 下地: Forest
+[T13 主1] 敌方 施放: Leaf-Crowned Visionary
+[T13 主1] 敌方 异能结算: Beast Whisperer
+[T13 主1] 敌方 结算进场: Leaf-Crowned Visionary
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 57 -> 58 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
+[T13 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T13 主1] 敌方 异能结算: Elvish Warmaster
+[T13 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 3/3] [来自 Elvish Warmaster]
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 58 -> 59 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
+[T13 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T13 主1] 敌方 施放: Craterhoof Behemoth
+[T13 主1] 我方 施放: Reprieve
+[T13 主1] 我方 牺牲: Token [神器, Treasure]
+[T13 主1] 敌方 的 Craterhoof Behemoth 从堆叠回到手牌 [来自 Reprieve]
+[T13 主1] 我方 抓牌: Political Triumph [来自 Reprieve]
+[T13 主1] 我方 结算进坟场: Reprieve
+[T13 主1] 展示卡牌 (敌方): [Craterhoof Behemoth]
+[T13 主1] 敌方 异能结算: Beast Whisperer
+[T13 主1] 敌方 施放: Priest of Titania
+[T13 主1] 敌方 异能结算: Beast Whisperer
+[T13 主1] 敌方 异能结算: Leaf-Crowned Visionary
+[T13 主1] 敌方 结算进场: Priest of Titania
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 59 -> 60 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
+[T13 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+[T13 主1] 敌方 施放: Elvish Clancaller
+[T13 主1] 敌方 异能结算: Beast Whisperer
+[T13 主1] 敌方 异能结算: Leaf-Crowned Visionary
+[T13 主1] 敌方 结算进场: Elvish Clancaller
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 60 -> 61 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
+[T13 主1] 敌方 异能结算: Marwyn, the Nurturer
+[T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Soul Warden
+[T14 主1] 我方 下地: Plains
+[T14 主1] 我方 施放: Political Triumph
+[T14 主1] 我方 结算进场: Political Triumph
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] -3 忠诚
+[T14 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚14]
+[T14 主1] 我方 抓牌: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚14]]
+[T14 主1] 我方 施放: Soul Warden
+[T14 主1] 我方 结算进场: Soul Warden
+[T14 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T14 主1] 我方 异能结算: Gala Greeters
+[T14 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 61 -> 62 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
+[T14 主1] 我方 异能结算: Soul Warden
+[T14 主1] 生命变化: 我方 62 -> 63 (+1) [来自 Soul Warden]
+[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 63 -> 64 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
+[T14 主1] 我方 异能结算: Political Triumph
+[T14 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T14 主1] 指示物: Political Triumph +1 指示物#211
+[T14 战斗伤害] 伤害: Token [WG, 生物, Elemental, 12/12] 对 Token [G, 生物, Elf Warrior, 4/4] 造成 12 点伤害
+[T14 战斗伤害] 伤害: Token [WG, 生物, Elemental, 11/11] 对 Token [G, 生物, Elf Warrior, 4/4] 造成 11 点伤害
+[T14 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 4/4] 对 Token [WG, 生物, Elemental, 12/12] 造成 4 点伤害
+[T14 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 4/4] 对 Token [WG, 生物, Elemental, 11/11] 造成 4 点伤害
+[T14 战斗伤害] 敌方 的 Token [G, 生物, Elf Warrior, 4/4] 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Token [G, 生物, Elf Warrior, 4/4] 致命伤害死亡进坟场
+[T14 结束] 我方 异能结算: Ocelot Pride
+[T14 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T14 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Ocelot Pride]
+[T14 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T14 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T14 结束] 我方 施放选项: 模式选择 (ability#58847)
+[T14 结束] 我方 异能结算: Gala Greeters
+[T14 结束] 生命变化: 我方 64 -> 66 (+2) [来自 Gala Greeters]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚18] +1 忠诚
+[T14 结束] 我方 异能结算: Gala Greeters
+[T14 结束] 指示物: Gala Greeters +1 指示物#1
+[T14 结束] 我方 异能结算: Soul Warden
+[T14 结束] 生命变化: 我方 66 -> 67 (+1) [来自 Soul Warden]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚19] +1 忠诚
+[T14 结束] 我方 异能结算: Soul Warden
+[T14 结束] 生命变化: 我方 67 -> 68 (+1) [来自 Soul Warden]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚20] +1 忠诚
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 生命变化: 我方 68 -> 69 (+1) [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚21] +1 忠诚
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 生命变化: 我方 69 -> 70 (+1) [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚22] +1 忠诚
+[T14 结束] 我方 异能结算: Soul Warden
+[T14 结束] 生命变化: 我方 70 -> 71 (+1) [来自 Soul Warden]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚23] +1 忠诚
+[T14 结束] 我方 异能结算: Soul Warden
+[T14 结束] 生命变化: 我方 71 -> 72 (+1) [来自 Soul Warden]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚24] +1 忠诚
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 生命变化: 我方 72 -> 73 (+1) [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚25] +1 忠诚
+[T14 结束] 我方 异能结算: Political Triumph
+[T14 结束] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Political Triumph]
+[T14 结束] 指示物: Political Triumph +1 指示物#211
+[T14 结束] 我方 异能结算: Political Triumph
+[T14 结束] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Political Triumph]
+[T14 结束] 指示物: Political Triumph +1 指示物#211
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 我方 抓牌: Delney, Streetwise Lookout [来自 Haliya, Guided by Light]
+
+--- Turn 15 [敌方 Dedee Jr] ---
+[T15 主1] 敌方 下地: Forest
+[T15 主1] 敌方 施放: Craterhoof Behemoth
+[T15 主1] 敌方 异能结算: Beast Whisperer
+[T15 主1] 敌方 结算进场: Craterhoof Behemoth
+[T15 主1] 我方 异能结算: Soul Warden
+[T15 主1] 生命变化: 我方 73 -> 74 (+1) [来自 Soul Warden]
+[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚26] +1 忠诚
+[T15 主1] 我方 异能结算: Soul Warden
+[T15 主1] 生命变化: 我方 74 -> 75 (+1) [来自 Soul Warden]
+[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚27] +1 忠诚
+[T15 主1] 敌方 异能结算: Craterhoof Behemoth
+[T15 主1] 敌方 施放: Craterhoof Behemoth
+[T15 主1] 敌方 异能结算: Beast Whisperer
+[T15 主1] 敌方 结算进场: Craterhoof Behemoth
+[T15 主1] 我方 异能结算: Soul Warden
+[T15 主1] 生命变化: 我方 75 -> 76 (+1) [来自 Soul Warden]
+[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚28] +1 忠诚
+[T15 主1] 我方 异能结算: Soul Warden
+[T15 主1] 生命变化: 我方 76 -> 77 (+1) [来自 Soul Warden]
+[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚29] +1 忠诚
+[T15 主1] 敌方 异能结算: Craterhoof Behemoth
+[T15 宣告攻击] 我方 施放: Duty Beyond Death
+[T15 宣告攻击] 我方 牺牲: Token [W, 生物, Cat, 1/1] [来自 Duty Beyond Death]
+[T15 宣告攻击] 指示物: Gala Greeters +1 指示物#1
+[T15 宣告攻击] 指示物: Soul Warden +1 指示物#1
+[T15 宣告攻击] 指示物: Haliya, Guided by Light +1 指示物#1
+[T15 宣告攻击] 指示物: Ocelot Pride +1 指示物#1
+[T15 宣告攻击] 指示物: Token [W, 生物, Cat, 3/3] +1 指示物#1
+[T15 宣告攻击] 指示物: Token [W, 生物, Cat, 3/3] +1 指示物#1
+[T15 宣告攻击] 指示物: Token [WG, 生物, Elemental, 14/14] +1 指示物#1
+[T15 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T15 宣告攻击] 指示物: Token [WG, 生物, Elemental, 13/13] +1 指示物#1
+[T15 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T15 宣告攻击] 指示物: Soul Warden +1 指示物#1
+[T15 宣告攻击] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T15 宣告攻击] 我方 结算进坟场: Duty Beyond Death
+[T15 宣告阻挡] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Dedee Jr 获胜 (Concede) | 总回合(半回合): 15 ===

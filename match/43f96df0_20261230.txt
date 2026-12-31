@@ -1,0 +1,427 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 43f96df0-6b24-46b8-b99d-a14e4b004b61
+开始时间 : 2026-12-30T22:27:29
+结束时间 : 2026-12-30T22:40:59
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 megehara0203  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=8, 我方=4 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Duty Beyond Death, Plains, Voice of Resurgence, Haliya, Guided by Light, Erode, Brushland, Plains
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 megehara0203] ---
+[T1 主1] 敌方 下地: Swamp
+[T1 主1] 敌方 施放: Greedy Freebooter
+[T1 主1] 敌方 结算进场: Greedy Freebooter
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Mirrex
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 megehara0203] ---
+[T3 主1] 敌方 下地: Underground Mortuary
+[T3 主1] 敌方 异能结算: Underground Mortuary
+[T3 主1] 敌方 刺探置入坟场: Shambling Ghast [来自 Underground Mortuary]
+[T3 战斗伤害] 伤害: Greedy Freebooter 对 我方 cureall 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Greedy Freebooter]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Altar of the Brood
+[T4 主1] 我方 下地: Brushland
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T4 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
+[T4 主1] 我方 结算进场: Voice of Resurgence
+
+--- Turn 5 [敌方 megehara0203] ---
+[T5 主1] 敌方 下地: Indatha Triome
+[T5 主1] 敌方 施放: Prosperous Innkeeper
+[T5 主1] 敌方 结算进场: Prosperous Innkeeper
+[T5 主1] 敌方 异能结算: Prosperous Innkeeper
+[T5 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Prosperous Innkeeper]
+[T5 战斗伤害] 伤害: Greedy Freebooter 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 18 -> 17 (-1) [来自 Greedy Freebooter]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Brushland
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 17 -> 18 (+1) [来自 Haliya, Guided by Light]
+[T6 主1] 我方 施放: Altar of the Brood
+[T6 主1] 我方 结算进场: Altar of the Brood
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
+[T6 战斗伤害] 伤害: Voice of Resurgence 对 敌方 megehara0203 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Voice of Resurgence]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 7 [敌方 megehara0203] ---
+[T7 主1] 敌方 施放: Llanowar Elves
+[T7 主1] 敌方 结算进场: Llanowar Elves
+[T7 主1] 敌方 异能结算: Prosperous Innkeeper
+[T7 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Prosperous Innkeeper]
+[T7 主1] 敌方 施放: Scheming Symmetry
+[T7 主1] 敌方 洗牌库 [来自 Scheming Symmetry]
+[T7 主1] 我方 洗牌库 [来自 Scheming Symmetry]
+[T7 主1] 敌方 结算进坟场: Scheming Symmetry
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T8 主1] 我方 下地: Mirrex
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Culling the Weak [来自 Altar of the Brood]
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Llanowar Elves [来自 Altar of the Brood]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 9 [敌方 megehara0203] ---
+[T9 主1] 敌方 施放: Witherbloom Charm
+[T9 主1] 敌方 牺牲: Greedy Freebooter [来自 Witherbloom Charm]
+[T9 主1] 敌方 结算进坟场: Witherbloom Charm
+[T9 主1] 敌方 异能结算: Greedy Freebooter
+[T9 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Greedy Freebooter]
+[T9 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Greedy Freebooter]
+[T9 主1] 敌方 施放: Gilded Goose
+[T9 主1] 敌方 结算进场: Gilded Goose
+[T9 主1] 敌方 异能结算: Gilded Goose
+[T9 主1] 敌方 派出衍生物: Token [神器, Food] [来自 Gilded Goose]
+[T9 主1] 敌方 异能结算: Prosperous Innkeeper
+[T9 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Prosperous Innkeeper]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Brushland
+[T10 主1] 我方 下地: Brushland
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Tendrils of Agony [来自 Altar of the Brood]
+[T10 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T10 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Prosperous Innkeeper [来自 Altar of the Brood]
+[T10 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T10 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Shambling Ghast [来自 Altar of the Brood]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T10 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T10 主1] 我方 抓牌: Brushland [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T10 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 11 [敌方 megehara0203] ---
+[T11 主1] 敌方 施放: Bolas's Citadel
+[T11 主1] 敌方 牺牲: Token [神器, Treasure]
+[T11 主1] 敌方 牺牲: Token [神器, Treasure]
+[T11 主1] 敌方 结算进场: Bolas's Citadel
+[T11 主1] 敌方 下地: Llanowar Wastes
+[T11 主1] 敌方 施放: Witherbloom Charm
+[T11 主1] 生命变化: 敌方 20 -> 18 (-2) [来自 Witherbloom Charm]
+[T11 主1] 我方 的 Voice of Resurgence 被消灭进坟场 [来自 Witherbloom Charm]
+[T11 主1] 敌方 结算进坟场: Witherbloom Charm
+[T11 主1] 我方 异能结算: Voice of Resurgence
+[T11 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 2/2] [来自 Voice of Resurgence]
+[T11 主1] 我方 异能结算: Altar of the Brood
+[T11 主1] 敌方 磨牌: Castle Locthwain [来自 Altar of the Brood]
+[T11 主1] 敌方 施放: Witherbloom Charm
+[T11 主1] 生命变化: 敌方 18 -> 16 (-2) [来自 Witherbloom Charm]
+[T11 主1] 我方 的 Token [WG, 生物, Elemental, 2/2] 被消灭进坟场 [来自 Witherbloom Charm]
+[T11 主1] 敌方 结算进坟场: Witherbloom Charm
+[T11 主1] 我方 异能结算: Haliya, Guided by Light
+[T11 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T11 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T11 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Plains
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Underground Mortuary [来自 Altar of the Brood]
+[T12 主1] 我方 异能结算: Mirrex
+[T12 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Elas il-Kor, Sadistic Pilgrim [来自 Altar of the Brood]
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T12 主1] 我方 抓牌: Soul Warden [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T12 主1] 我方 施放: Soul Warden
+[T12 主1] 我方 结算进场: Soul Warden
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Llanowar Wastes [来自 Altar of the Brood]
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 13 [敌方 megehara0203] ---
+[T13 维持] 敌方 施放: Culling the Weak
+[T13 维持] 生命变化: 敌方 16 -> 15 (-1) [来自 Culling the Weak]
+[T13 维持] 敌方 牺牲: Llanowar Elves [来自 Culling the Weak]
+[T13 维持] 敌方 结算进坟场: Culling the Weak
+[T13 主1] 敌方 施放: Woe Strider
+[T13 主1] 敌方 结算进场: Woe Strider
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 敌方 派出衍生物: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 15 -> 16 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 16 -> 17 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Culling the Weak
+[T13 主1] 生命变化: 敌方 17 -> 16 (-1) [来自 Culling the Weak]
+[T13 主1] 敌方 牺牲: Token [W, 生物, Goat] [来自 Culling the Weak]
+[T13 主1] 敌方 结算进坟场: Culling the Weak
+[T13 主1] 敌方 下地: Deathcap Glade
+[T13 主1] 敌方 施放: Gilded Goose
+[T13 主1] 生命变化: 敌方 16 -> 15 (-1) [来自 Gilded Goose]
+[T13 主1] 敌方 结算进场: Gilded Goose
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T13 主1] 敌方 异能结算: Gilded Goose
+[T13 主1] 敌方 派出衍生物: Token [神器, Food] [来自 Gilded Goose]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 15 -> 16 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Gilded Goose
+[T13 主1] 生命变化: 敌方 16 -> 15 (-1) [来自 Gilded Goose]
+[T13 主1] 敌方 结算进场: Gilded Goose
+[T13 主1] 我方 异能结算: Soul Warden
+[T13 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T13 主1] 敌方 异能结算: Gilded Goose
+[T13 主1] 敌方 派出衍生物: Token [神器, Food] [来自 Gilded Goose]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 15 -> 16 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Gilded Goose [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Scheming Symmetry
+[T13 主1] 生命变化: 敌方 16 -> 15 (-1) [来自 Scheming Symmetry]
+[T13 主1] 敌方 洗牌库 [来自 Scheming Symmetry]
+[T13 主1] 我方 洗牌库 [来自 Scheming Symmetry]
+[T13 主1] 敌方 结算进坟场: Scheming Symmetry
+[T13 主1] 敌方 施放: Witherbloom Charm
+[T13 主1] 生命变化: 敌方 15 -> 13 (-2) [来自 Witherbloom Charm]
+[T13 主1] 我方 的 Soul Warden 被消灭进坟场 [来自 Witherbloom Charm]
+[T13 主1] 敌方 结算进坟场: Witherbloom Charm
+[T13 主1] 敌方 牺牲: Gilded Goose [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Woe Strider
+[T13 主1] 生命变化: 敌方 13 -> 10 (-3) [来自 Woe Strider]
+[T13 主1] 敌方 结算进场: Woe Strider
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 敌方 派出衍生物: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 11 -> 12 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 12 -> 10 (-2) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 结算进场: Prosperous Innkeeper
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Shambling Ghast
+[T13 主1] 生命变化: 敌方 11 -> 10 (-1) [来自 Shambling Ghast]
+[T13 主1] 敌方 结算进场: Shambling Ghast
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 11 -> 12 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Shambling Ghast [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Shambling Ghast
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Shambling Ghast]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 12 -> 10 (-2) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 结算进场: Prosperous Innkeeper
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 11 -> 12 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Gilded Goose [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Gilded Goose
+[T13 主1] 生命变化: 敌方 12 -> 11 (-1) [来自 Gilded Goose]
+[T13 主1] 敌方 结算进场: Gilded Goose
+[T13 主1] 敌方 异能结算: Gilded Goose
+[T13 主1] 敌方 派出衍生物: Token [神器, Food] [来自 Gilded Goose]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 11 -> 12 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 12 -> 13 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 13 -> 14 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Gilded Goose [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Culling the Weak
+[T13 主1] 生命变化: 敌方 14 -> 13 (-1) [来自 Culling the Weak]
+[T13 主1] 敌方 牺牲: Woe Strider [来自 Culling the Weak]
+[T13 主1] 敌方 结算进坟场: Culling the Weak
+[T13 主1] 敌方 施放: Greedy Freebooter
+[T13 主1] 生命变化: 敌方 13 -> 12 (-1) [来自 Greedy Freebooter]
+[T13 主1] 敌方 结算进场: Greedy Freebooter
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 12 -> 13 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 13 -> 14 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 14 -> 15 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Woe Strider
+[T13 主1] 生命变化: 敌方 15 -> 12 (-3) [来自 Woe Strider]
+[T13 主1] 敌方 结算进场: Woe Strider
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 敌方 派出衍生物: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 12 -> 13 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 13 -> 14 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 14 -> 15 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 15 -> 16 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 16 -> 17 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Shambling Ghast
+[T13 主1] 生命变化: 敌方 18 -> 17 (-1) [来自 Shambling Ghast]
+[T13 主1] 敌方 结算进场: Shambling Ghast
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Woe Strider
+[T13 主1] 生命变化: 敌方 20 -> 17 (-3) [来自 Woe Strider]
+[T13 主1] 敌方 结算进场: Woe Strider
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 敌方 派出衍生物: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 17 -> 18 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 牺牲: Token [W, 生物, Goat] [来自 Woe Strider]
+[T13 主1] 敌方 异能结算: Woe Strider
+[T13 主1] 未知 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Woe Strider]
+[T13 主1] 敌方 施放: Greedy Freebooter
+[T13 主1] 生命变化: 敌方 23 -> 22 (-1) [来自 Greedy Freebooter]
+[T13 主1] 敌方 结算进场: Greedy Freebooter
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Llanowar Elves
+[T13 主1] 生命变化: 敌方 25 -> 24 (-1) [来自 Llanowar Elves]
+[T13 主1] 敌方 结算进场: Llanowar Elves
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 25 -> 26 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 26 -> 27 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 施放: Greedy Freebooter
+[T13 主1] 生命变化: 敌方 27 -> 26 (-1) [来自 Greedy Freebooter]
+[T13 主1] 敌方 结算进场: Greedy Freebooter
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 26 -> 27 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 27 -> 28 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 异能结算: Prosperous Innkeeper
+[T13 主1] 生命变化: 敌方 28 -> 29 (+1) [来自 Prosperous Innkeeper]
+[T13 主1] 敌方 牺牲: Llanowar Elves [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Shambling Ghast [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Prosperous Innkeeper [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Prosperous Innkeeper [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Prosperous Innkeeper [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Woe Strider [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Woe Strider [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Woe Strider [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Greedy Freebooter [来自 Bolas's Citadel]
+[T13 主1] 敌方 牺牲: Greedy Freebooter [来自 Bolas's Citadel]
+[T13 主1] 敌方 异能结算: Greedy Freebooter
+[T13 主1] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Greedy Freebooter]
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Greedy Freebooter]
+[T13 主1] 敌方 异能结算: Greedy Freebooter
+[T13 主1] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Greedy Freebooter]
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Greedy Freebooter]
+[T13 主1] 敌方 异能结算: Shambling Ghast
+[T13 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Shambling Ghast]
+[T13 主1] 敌方 异能结算: Bolas's Citadel
+[T13 主1] 生命变化: 我方 27 -> 17 (-10) [来自 Bolas's Citadel]
+[T13 主1] 敌方 施放: Unknown#92178 [B, 结界, Room]
+[T13 主1] 生命变化: 敌方 29 -> 21 (-8) [来自 Unknown#92178 [B, 结界, Room]]
+[T13 主1] 敌方 结算进场: Funeral Room // Awakening Hall
+[T13 主1] 敌方 异能结算: Funeral Room // Awakening Hall
+[T13 主1] 敌方 的 Shambling Ghast 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Llanowar Elves 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Greedy Freebooter 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Prosperous Innkeeper 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Shambling Ghast 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Elas il-Kor, Sadistic Pilgrim 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Llanowar Elves 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Gilded Goose 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Gilded Goose 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Shambling Ghast 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Gilded Goose 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Gilded Goose 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Woe Strider 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Prosperous Innkeeper 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Woe Strider 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Prosperous Innkeeper 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Prosperous Innkeeper 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Greedy Freebooter 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Woe Strider 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Shambling Ghast 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Woe Strider 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Greedy Freebooter 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 敌方 的 Llanowar Elves 从坟场回到战场 [来自 Funeral Room // Awakening Hall]
+[T13 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 megehara0203 获胜 (Concede) | 总回合(半回合): 13 ===

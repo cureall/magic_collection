@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 0f3399af-0fd6-4f20-96ec-2b172131bb66
-开始时间 : 2026-12-31T08:14:50
-结束时间 : 2026-12-31T08:22:01
+开始时间 : 2026-12-31T0:14:50
+结束时间 : 2026-12-31T0:22:01
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 敌方 KrisIta  vs  我方 cureall
 我的套牌 : 2-token his VF

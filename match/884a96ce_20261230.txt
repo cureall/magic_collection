@@ -1,0 +1,41 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 884a96ce-f419-4e33-8901-41f33965718d
+开始时间 : 2026-12-30T23:18:20
+结束时间 : 2026-12-30T23:19:49
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Unsummon 
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=19, 敌方=9 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Plains, Enduring Innocence, Soul Warden, Ocelot Pride, Mirrex, Skrelv, Defector Mite
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Skrelv, Defector Mite
+[T1 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 2 [敌方 Unsummon ] ---
+[T2 主1] 敌方 下地: Island
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Brushland
+[T3 主1] 我方 下地: Brushland
+[T3 主1] 我方 施放: Soul Warden
+[T3 主1] 我方 结算进场: Soul Warden
+[T3 主1] 我方 施放: Ocelot Pride
+[T3 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T3 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T3 主1] 我方 结算进场: Ocelot Pride
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Soul Warden
+[T3 结束] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+
+--- Turn 4 [敌方 Unsummon ] ---
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 4 ===
