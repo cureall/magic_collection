@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : ea198ee9-5737-4e53-a2a7-37a70317427a
-开始时间 : 2026-09-06T23:06:34
-结束时间 : 2026-09-06T23:11:06
+开始时间 : 2026-9-6T15:06:34
+结束时间 : 2026-9-6T15:11:06
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 敌方 astraltemptest  vs  我方 cureall
 我的套牌 : 2-destroy kill his V2

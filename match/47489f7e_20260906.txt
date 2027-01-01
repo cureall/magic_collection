@@ -1,0 +1,114 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 47489f7e-a60b-40ea-a26d-52a76bba3fc0
+开始时间 : 2026-9-6T16:16:52
+结束时间 : 2026-9-6T16:22:02
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 敌方 Javi Phoenix  vs  我方 cureall
+我的套牌 : 8 wu soldier his fun
+掷骰先后 : 敌方=1, 我方=2 -> 我方先手 | 我方调度次数: 0
+我方起手 : Deserted Beach, Resolute Reinforcements, Resolute Reinforcements, Valiant Veteran, Island, Leonin Vanguard, Plains
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Leonin Vanguard
+[T1 主1] 我方 结算进场: Leonin Vanguard
+
+--- Turn 2 [敌方 Javi Phoenix] ---
+[T2 主1] 敌方 下地: Mountain
+[T2 主1] 敌方 的 Demonic Ruckus 从手牌被放逐
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Myrel, Shield of Argive
+[T3 主1] 我方 下地: Island
+[T3 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Leonin Vanguard]
+
+--- Turn 4 [敌方 Javi Phoenix] ---
+[T4 主1] 敌方 下地: Mountain
+[T4 主1] 敌方 施放: Emberheart Challenger
+[T4 主1] 敌方 结算进场: Emberheart Challenger
+[T4 宣告攻击] 我方 施放: Resolute Reinforcements
+[T4 宣告攻击] 我方 结算进场: Resolute Reinforcements
+[T4 宣告攻击] 我方 异能结算: Resolute Reinforcements
+[T4 宣告攻击] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Resolute Reinforcements]
+[T4 战斗伤害] 伤害: Emberheart Challenger 对 Resolute Reinforcements 造成 1 点伤害
+[T4 战斗伤害] 伤害: Emberheart Challenger 对 Token [W, 生物, Soldier, 1/1] 造成 1 点伤害
+[T4 战斗伤害] 伤害: Token [W, 生物, Soldier, 1/1] 对 Emberheart Challenger 造成 1 点伤害
+[T4 战斗伤害] 伤害: Resolute Reinforcements 对 Emberheart Challenger 造成 1 点伤害
+[T4 战斗伤害] 敌方 的 Emberheart Challenger 致命伤害死亡进坟场
+[T4 战斗伤害] 我方 的 Resolute Reinforcements 致命伤害死亡进坟场
+[T4 战斗伤害] 我方 的 Token [W, 生物, Soldier, 1/1] 致命伤害死亡进坟场
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Protect the Negotiators
+[T5 主1] 我方 下地: Deserted Beach
+[T5 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Leonin Vanguard]
+
+--- Turn 6 [敌方 Javi Phoenix] ---
+[T6 主1] 敌方 施放: Unknown#96354 [R, 生物, Mouse Soldier]
+[T6 主1] 我方 施放: Protect the Negotiators
+[T6 主1] 我方 施放选项: Kicker
+[T6 主1] 敌方 的 Unknown#96354 [R, 生物, Mouse Soldier] 被反击进坟场 [来自 Protect the Negotiators]
+[T6 主1] 我方 结算进坟场: Protect the Negotiators
+[T6 主1] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Protect the Negotiators]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Yotian Frontliner
+[T7 主1] 我方 施放: Yotian Frontliner
+[T7 主1] 我方 结算进场: Yotian Frontliner
+[T7 主1] 我方 施放: Valiant Veteran
+[T7 主1] 我方 结算进场: Valiant Veteran
+[T7 战斗开始] 我方 异能结算: Leonin Vanguard
+[T7 战斗开始] 生命变化: 我方 20 -> 21 (+1) [来自 Leonin Vanguard]
+[T7 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 3 点伤害
+[T7 战斗伤害] 伤害: Token [W, 生物, Soldier, 2/2] 对 敌方 Javi Phoenix 造成 2 点伤害
+[T7 战斗伤害] 生命变化: 敌方 18 -> 13 (-5) [来自 Leonin Vanguard]
+
+--- Turn 8 [敌方 Javi Phoenix] ---
+[T8 主1] 敌方 下地: Mountain
+[T8 主1] 敌方 下地: Mountain
+[T8 主1] 敌方 的 Slickshot Show-Off 从手牌被放逐
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Coppercoat Vanguard
+[T9 主1] 我方 施放: Coppercoat Vanguard
+[T9 主1] 我方 结算进场: Coppercoat Vanguard
+[T9 战斗开始] 我方 异能结算: Leonin Vanguard
+[T9 战斗开始] 生命变化: 我方 21 -> 22 (+1) [来自 Leonin Vanguard]
+[T9 宣告攻击] 我方 异能结算: Yotian Frontliner
+[T9 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 3 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Soldier, 2/2] 对 敌方 Javi Phoenix 造成 2 点伤害
+[T9 战斗伤害] 伤害: Yotian Frontliner 对 敌方 Javi Phoenix 造成 2 点伤害
+[T9 战斗伤害] 伤害: Valiant Veteran 对 敌方 Javi Phoenix 造成 3 点伤害
+[T9 战斗伤害] 生命变化: 敌方 13 -> 3 (-10) [来自 Leonin Vanguard]
+
+--- Turn 10 [敌方 Javi Phoenix] ---
+[T10 主1] 敌方 下地: Mountain
+[T10 主1] 敌方 施放: Slickshot Show-Off
+[T10 主1] 敌方 结算进场: Slickshot Show-Off
+[T10 主1] 敌方 施放: Demonic Ruckus
+[T10 主1] 敌方 异能结算: Slickshot Show-Off
+[T10 主1] 敌方 结算进场: Demonic Ruckus
+[T10 主1] 贴附: Demonic Ruckus -> Slickshot Show-Off
+[T10 主1] 敌方 施放: Lightning Strike
+[T10 主1] 敌方 异能结算: Slickshot Show-Off
+[T10 主1] 伤害: Lightning Strike 对 Coppercoat Vanguard 造成 3 点伤害
+[T10 主1] 敌方 结算进坟场: Lightning Strike
+[T10 主1] 我方 的 Coppercoat Vanguard 致命伤害死亡进坟场
+[T10 主1] 敌方 施放: Felonious Rage
+[T10 主1] 敌方 异能结算: Slickshot Show-Off
+[T10 主1] 敌方 结算进坟场: Felonious Rage
+[T10 主1] 敌方 施放: Felonious Rage
+[T10 主1] 敌方 异能结算: Slickshot Show-Off
+[T10 主1] 敌方 结算进坟场: Felonious Rage
+[T10 战斗伤害] 伤害: Slickshot Show-Off 对 我方 cureall 造成 14 点伤害
+[T10 战斗伤害] 生命变化: 我方 22 -> 8 (-14) [来自 Slickshot Show-Off]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Plains
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 11 ===

@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 708e5afa-03f6-48c5-9a00-cdafb4202904
-开始时间 : 2026-09-06T23:20:14
-结束时间 : 2026-09-06T23:23:34
+开始时间 : 2026-9-6T15:20:14
+结束时间 : 2026-9-6T15:23:34
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 我方 cureall  vs  敌方 Lostpharoah
 我的套牌 : 2-destroy kill his V2

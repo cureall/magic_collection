@@ -1,13 +1,13 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
-开始时间 : 2026-09-06T23:23:34
-结束时间 : 2026-09-07T00:16:51
+开始时间 : 2026-9-6T15:23:34
+结束时间 : 2026-9-6T16:16:51
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 我方 cureall  vs  敌方 Mr.Macphisto
 我的套牌 : 2-destroy kill his V2
 掷骰先后 : 我方=6, 敌方=13 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Forest, Virtue of Persistence // Locthwain Scorn, Tear Asunder, Mirrex, A-The One Ring, Deep-Cavern Bat, Swamp
-我方牌表 : (60张) 3x Adarkar Wastes, 4x Cavern of Souls, 4x Coppercoat Vanguard, 2x Deserted Beach, 2x Halo Fountain, 1x Harbin, Vanguard Aviator, 2x Leonin Vanguard, 3x Myrel, Shield of Argive, 2x Ossification, 13x Plains, 1x Platoon Dispenser, 4x Protect the Negotiators, 1x Recruitment Officer, 4x Resolute Reinforcements, 1x Seachrome Coast, 2x Siege Veteran, 1x Skystrike Officer, 1x Valiant Veteran, 2x Warden of the Inner Sky, 3x Yotian Frontliner, 4x Zephyr Sentinel
+我方牌表 : (60张) 3x Adarkar Wastes, 4x Cavern of Souls, 4x Coppercoat Vanguard, 2x Deserted Beach, 2x Halo Fountain, 1x Harbin, Vanguard Aviator, 3x Island, 2x Leonin Vanguard, 3x Myrel, Shield of Argive, 2x Ossification, 10x Plains, 1x Platoon Dispenser, 4x Protect the Negotiators, 1x Recruitment Officer, 4x Resolute Reinforcements, 1x Seachrome Coast, 2x Siege Veteran, 1x Skystrike Officer, 1x Valiant Veteran, 2x Warden of the Inner Sky, 3x Yotian Frontliner, 4x Zephyr Sentinel
 ============================================================
 [开局] 我方 决定保留手牌
 

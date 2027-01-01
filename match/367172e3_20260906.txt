@@ -1,0 +1,263 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 367172e3-2b43-48c9-b232-825207423e09
+开始时间 : 2026-9-6T17:51:51
+结束时间 : 2026-9-6T18:04:32
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 我方 cureall  vs  敌方 mini
+我的套牌 : temp red noncombat fun
+掷骰先后 : 我方=1, 敌方=16 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Mountain, Fireblade Charger, Inti, Seneschal of the Sun, Ghitu Embercoiler, Mountain, Expedited Inheritance, Abrade
+我方牌表 : (60张) 4x A-Galvanic Discharge, 4x Abrade, 4x Battle-Scarred Goblin, 1x Cacophony Scamp, 1x Chandra, Acolyte of Flame, 1x Expedited Inheritance, 1x Fall of Cair Andros, 4x Fanatical Firebrand, 1x Feldon, Ronom Excavator, 1x Fireblade Charger, 1x Ghitu Embercoiler, 2x Inti, Seneschal of the Sun, 1x Mechanized Warfare, 2x Moria Marauder, 24x Mountain, 1x Professional Face-Breaker, 1x Sarpadian Simulacrum, 4x Skewer Slinger, 1x Squee, Dubious Monarch, 1x Urabrask's Forge
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 mini] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Llanowar Elves
+[T1 主1] 敌方 结算进场: Llanowar Elves
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Skewer Slinger
+[T2 主1] 我方 下地: Mountain
+[T2 主1] 我方 施放: Fireblade Charger
+[T2 主1] 我方 结算进场: Fireblade Charger
+
+--- Turn 3 [敌方 mini] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Surrak, Elusive Hunter
+[T3 主1] 敌方 结算进场: Surrak, Elusive Hunter
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Mountain
+[T4 主1] 我方 下地: Mountain
+[T4 主1] 我方 施放: Abrade
+[T4 主1] 我方 施放选项: 模式选择 (ability#88831)
+[T4 主1] 敌方 异能结算: Surrak, Elusive Hunter
+[T4 主1] 伤害: Abrade 对 Surrak, Elusive Hunter 造成 3 点伤害
+[T4 主1] 我方 结算进坟场: Abrade
+[T4 主1] 敌方 的 Surrak, Elusive Hunter 致命伤害死亡进坟场
+[T4 战斗伤害] 伤害: Fireblade Charger 对 敌方 mini 造成 1 点伤害
+[T4 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Fireblade Charger]
+
+--- Turn 5 [敌方 mini] ---
+[T5 主1] 敌方 下地: Forest
+[T5 主1] 敌方 施放: Tribute to the World Tree
+[T5 主1] 敌方 结算进场: Tribute to the World Tree
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Abrade
+[T6 主1] 我方 下地: Mountain
+[T6 主1] 我方 施放: Inti, Seneschal of the Sun
+[T6 主1] 我方 结算进场: Inti, Seneschal of the Sun
+[T6 宣告攻击] 我方 异能结算: Inti, Seneschal of the Sun
+[T6 宣告攻击] 我方 弃牌: Skewer Slinger [来自 Inti, Seneschal of the Sun]
+[T6 宣告攻击] 我方 异能结算: Inti, Seneschal of the Sun
+[T6 宣告攻击] 指示物: Fireblade Charger +1 指示物#1
+[T6 宣告攻击] 我方 异能结算: Inti, Seneschal of the Sun
+[T6 宣告攻击] 我方 的 Mountain 从牌库被放逐 [来自 Inti, Seneschal of the Sun]
+[T6 战斗伤害] 伤害: Fireblade Charger 对 敌方 mini 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 19 -> 17 (-2) [来自 Fireblade Charger]
+
+--- Turn 7 [敌方 mini] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Hellcat, Undying Vigilante
+[T7 主1] 敌方 结算进场: Hellcat, Undying Vigilante
+[T7 主1] 敌方 异能结算: Tribute to the World Tree
+[T7 主1] 指示物: Hellcat, Undying Vigilante +2 指示物#1
+[T7 主1] 敌方 施放: Hunter's Talent
+[T7 主1] 敌方 结算进场: Hunter's Talent
+[T7 主1] 敌方 异能结算: Hunter's Talent
+[T7 主1] 伤害: Hellcat, Undying Vigilante 对 Inti, Seneschal of the Sun 造成 4 点伤害
+[T7 主1] 我方 的 Inti, Seneschal of the Sun 致命伤害死亡进坟场
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Mountain
+[T8 主1] 我方 下地: Mountain
+[T8 主1] 我方 施放: Expedited Inheritance
+[T8 主1] 我方 结算进场: Expedited Inheritance
+[T8 主1] 我方 施放: Ghitu Embercoiler
+[T8 主1] 我方 结算进场: Ghitu Embercoiler
+[T8 战斗伤害] 伤害: Fireblade Charger 对 Hellcat, Undying Vigilante 造成 2 点伤害
+[T8 战斗伤害] 伤害: Hellcat, Undying Vigilante 对 Fireblade Charger 造成 4 点伤害
+[T8 战斗伤害] 我方 的 Fireblade Charger 致命伤害死亡进坟场
+[T8 战斗伤害] 我方 异能结算: Expedited Inheritance
+[T8 战斗伤害] 我方 的 Mountain 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 我方 的 Skewer Slinger 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 我方 的 A-Galvanic Discharge 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 我方 的 Moria Marauder 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 我方 异能结算: Expedited Inheritance
+[T8 战斗伤害] 敌方 的 Forest 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 敌方 的 Outcaster Trailblazer 从牌库被放逐 [来自 Expedited Inheritance]
+[T8 战斗伤害] 我方 异能结算: Fireblade Charger
+[T8 战斗伤害] 伤害: Fireblade Charger 对 Hellcat, Undying Vigilante 造成 2 点伤害
+[T8 战斗伤害] 敌方 的 Hellcat, Undying Vigilante 致命伤害死亡进坟场
+[T8 战斗伤害] 敌方 异能结算: Hellcat, Undying Vigilante
+[T8 战斗伤害] 敌方 的 Hellcat, Undying Vigilante 从坟场回到战场
+[T8 战斗伤害] 指示物: Hellcat, Undying Vigilante +1 指示物#1
+[T8 战斗伤害] 敌方 异能结算: Tribute to the World Tree
+[T8 战斗伤害] 我方 异能结算: Expedited Inheritance
+
+--- Turn 9 [敌方 mini] ---
+[T9 主1] 敌方 下地: Forest
+[T9 主1] 敌方 施放: Atraxa's Fall
+[T9 主1] 我方 的 Expedited Inheritance 被消灭进坟场 [来自 Atraxa's Fall]
+[T9 主1] 敌方 结算进坟场: Atraxa's Fall
+[T9 主1] 敌方 施放: Outcaster Trailblazer
+[T9 主1] 敌方 结算进场: Outcaster Trailblazer
+[T9 主1] 敌方 异能结算: Tribute to the World Tree
+[T9 主1] 敌方 异能结算: Outcaster Trailblazer
+[T9 主1] 敌方 异能结算: Hunter's Talent
+[T9 宣告攻击] 敌方 异能结算: Hunter's Talent
+[T9 战斗伤害] 伤害: Hellcat, Undying Vigilante 对 我方 cureall 造成 4 点伤害
+[T9 战斗伤害] 生命变化: 我方 20 -> 16 (-4) [来自 Hellcat, Undying Vigilante]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Skewer Slinger
+[T10 主1] 我方 异能结算: Ghitu Embercoiler
+[T10 主1] 我方 弃牌: Abrade [来自 Ghitu Embercoiler]
+[T10 主1] 我方 的 Urabrask's Forge 从手牌被放逐 [来自 Ghitu Embercoiler]
+[T10 主1] 我方 下地: Mountain
+[T10 主1] 我方 施放: Skewer Slinger
+[T10 主1] 我方 结算进场: Skewer Slinger
+[T10 主1] 我方 施放: Moria Marauder
+[T10 主1] 我方 结算进场: Moria Marauder
+[T10 宣告阻挡] 我方 施放: A-Galvanic Discharge
+[T10 宣告阻挡] 指示物: 我方 cureall +2 指示物#35
+[T10 宣告阻挡] 指示物: 我方 cureall -2 指示物#35
+[T10 宣告阻挡] 伤害: A-Galvanic Discharge 对 Outcaster Trailblazer 造成 2 点伤害
+[T10 宣告阻挡] 我方 结算进坟场: A-Galvanic Discharge
+[T10 宣告阻挡] 敌方 的 Outcaster Trailblazer 致命伤害死亡进坟场
+
+--- Turn 11 [敌方 mini] ---
+[T11 主1] 敌方 下地: Forest
+[T11 主1] 敌方 施放: Surrak, the Hunt Caller
+[T11 主1] 敌方 结算进场: Surrak, the Hunt Caller
+[T11 主1] 敌方 异能结算: Tribute to the World Tree
+[T11 主1] 敌方 施放: Eager Trufflesnout
+[T11 主1] 敌方 结算进场: Eager Trufflesnout
+[T11 主1] 敌方 异能结算: Tribute to the World Tree
+[T11 战斗开始] 敌方 异能结算: Surrak, the Hunt Caller
+[T11 宣告攻击] 敌方 异能结算: Hunter's Talent
+[T11 宣告阻挡] 我方 异能结算: Skewer Slinger
+[T11 宣告阻挡] 伤害: Skewer Slinger 对 Eager Trufflesnout 造成 1 点伤害
+[T11 先攻伤害] 伤害: Moria Marauder 对 Eager Trufflesnout 造成 1 点伤害
+[T11 先攻伤害] 敌方 的 Eager Trufflesnout 致命伤害死亡进坟场
+[T11 战斗伤害] 伤害: Hellcat, Undying Vigilante 对 我方 cureall 造成 3 点伤害
+[T11 战斗伤害] 生命变化: 我方 16 -> 13 (-3) [来自 Hellcat, Undying Vigilante]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Mountain
+[T12 主1] 我方 异能结算: Ghitu Embercoiler
+[T12 主1] 我方 弃牌: Mountain [来自 Ghitu Embercoiler]
+[T12 主1] 我方 的 Battle-Scarred Goblin 从手牌被放逐 [来自 Ghitu Embercoiler]
+[T12 主1] 我方 施放: Battle-Scarred Goblin
+[T12 主1] 我方 结算进场: Battle-Scarred Goblin
+[T12 主1] 我方 施放: Urabrask's Forge
+[T12 主1] 我方 结算进场: Urabrask's Forge
+[T12 战斗开始] 我方 异能结算: Urabrask's Forge
+[T12 战斗开始] 指示物: Urabrask's Forge +1 指示物#173
+[T12 战斗开始] 我方 派出衍生物: Token [R, 生物, Phyrexian Horror, 1/1] [来自 Urabrask's Forge]
+[T12 宣告阻挡] 我方 异能结算: Skewer Slinger
+[T12 宣告阻挡] 伤害: Skewer Slinger 对 Surrak, the Hunt Caller 造成 1 点伤害
+[T12 战斗伤害] 伤害: Skewer Slinger 对 Surrak, the Hunt Caller 造成 1 点伤害
+[T12 战斗伤害] 伤害: Surrak, the Hunt Caller 对 Skewer Slinger 造成 5 点伤害
+[T12 战斗伤害] 伤害: Token [R, 生物, Phyrexian Horror, 1/1] 对 敌方 mini 造成 1 点伤害
+[T12 战斗伤害] 我方 的 Skewer Slinger 致命伤害死亡进坟场
+[T12 战斗伤害] 生命变化: 敌方 17 -> 16 (-1) [来自 Token [R, 生物, Phyrexian Horror, 1/1]]
+[T12 结束] 我方 异能结算: Urabrask's Forge
+[T12 结束] 我方 牺牲: Token [R, 生物, Phyrexian Horror, 1/1] [来自 Urabrask's Forge]
+
+--- Turn 13 [敌方 mini] ---
+[T13 主1] 敌方 下地: Nykthos, Shrine to Nyx
+[T13 主1] 敌方 施放: Insidious Fungus
+[T13 主1] 敌方 结算进场: Insidious Fungus
+[T13 主1] 敌方 异能结算: Tribute to the World Tree
+[T13 主1] 指示物: Insidious Fungus +2 指示物#1
+[T13 主1] 敌方 施放: Intrepid Stablemaster
+[T13 主1] 敌方 结算进场: Intrepid Stablemaster
+[T13 主1] 敌方 异能结算: Tribute to the World Tree
+[T13 主1] 指示物: Intrepid Stablemaster +2 指示物#1
+[T13 主1] 敌方 施放: Gilded Goose
+[T13 主1] 敌方 结算进场: Gilded Goose
+[T13 主1] 敌方 异能结算: Gilded Goose
+[T13 主1] 敌方 派出衍生物: Token [神器, Food] [来自 Gilded Goose]
+[T13 主1] 敌方 异能结算: Tribute to the World Tree
+[T13 主1] 指示物: Gilded Goose +2 指示物#1
+[T13 主1] 敌方 异能结算: Hunter's Talent
+[T13 主1] 敌方 牺牲: Insidious Fungus
+[T13 主1] 敌方 异能结算: Insidious Fungus
+[T13 主1] 我方 的 Urabrask's Forge 被消灭进坟场 [来自 Insidious Fungus]
+[T13 战斗开始] 敌方 异能结算: Surrak, the Hunt Caller
+[T13 宣告攻击] 敌方 异能结算: Hunter's Talent
+[T13 战斗伤害] 伤害: Gilded Goose 对 我方 cureall 造成 3 点伤害
+[T13 战斗伤害] 生命变化: 我方 13 -> 10 (-3) [来自 Gilded Goose]
+[T13 结束] 敌方 异能结算: Hunter's Talent
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Mountain
+[T14 主1] 我方 异能结算: Ghitu Embercoiler
+[T14 主1] 我方 弃牌: Mountain [来自 Ghitu Embercoiler]
+[T14 主1] 我方 的 Fanatical Firebrand 从手牌被放逐 [来自 Ghitu Embercoiler]
+[T14 主1] 我方 施放: Fanatical Firebrand
+[T14 主1] 我方 结算进场: Fanatical Firebrand
+[T14 主1] 我方 施放: Skewer Slinger
+[T14 主1] 我方 结算进场: Skewer Slinger
+[T14 宣告阻挡] 我方 异能结算: Battle-Scarred Goblin
+[T14 宣告阻挡] 伤害: Battle-Scarred Goblin 对 Intrepid Stablemaster 造成 1 点伤害
+[T14 宣告阻挡] 我方 牺牲: Fanatical Firebrand
+[T14 宣告阻挡] 我方 异能结算: Fanatical Firebrand
+[T14 宣告阻挡] 伤害: Fanatical Firebrand 对 Intrepid Stablemaster 造成 1 点伤害
+[T14 战斗伤害] 伤害: Battle-Scarred Goblin 对 Intrepid Stablemaster 造成 2 点伤害
+[T14 战斗伤害] 伤害: Intrepid Stablemaster 对 Battle-Scarred Goblin 造成 4 点伤害
+[T14 战斗伤害] 我方 的 Battle-Scarred Goblin 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Intrepid Stablemaster 致命伤害死亡进坟场
+
+--- Turn 15 [敌方 mini] ---
+[T15 主1] 敌方 下地: Rogue's Passage
+[T15 战斗开始] 敌方 异能结算: Surrak, the Hunt Caller
+[T15 宣告攻击] 敌方 异能结算: Hunter's Talent
+[T15 宣告阻挡] 我方 异能结算: Skewer Slinger
+[T15 宣告阻挡] 伤害: Skewer Slinger 对 Gilded Goose 造成 1 点伤害
+[T15 战斗伤害] 伤害: Gilded Goose 对 Skewer Slinger 造成 2 点伤害
+[T15 战斗伤害] 伤害: Skewer Slinger 对 Gilded Goose 造成 1 点伤害
+[T15 战斗伤害] 伤害: Hellcat, Undying Vigilante 对 我方 cureall 造成 3 点伤害
+[T15 战斗伤害] 伤害: Surrak, the Hunt Caller 对 我方 cureall 造成 6 点伤害
+[T15 战斗伤害] 生命变化: 我方 10 -> 1 (-9) [来自 Hellcat, Undying Vigilante]
+[T15 结束] 敌方 异能结算: Hunter's Talent
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Mechanized Warfare
+[T16 主1] 我方 异能结算: Ghitu Embercoiler
+[T16 主1] 我方 施放: Mechanized Warfare
+[T16 主1] 我方 结算进场: Mechanized Warfare
+[T16 先攻伤害] 伤害: Moria Marauder 对 敌方 mini 造成 2 点伤害
+[T16 先攻伤害] 生命变化: 敌方 16 -> 14 (-2) [来自 Moria Marauder]
+[T16 先攻伤害] 我方 异能结算: Moria Marauder
+[T16 先攻伤害] 我方 的 A-Galvanic Discharge 从牌库被放逐 [来自 Moria Marauder]
+[T16 战斗伤害] 伤害: Moria Marauder 对 敌方 mini 造成 2 点伤害
+[T16 战斗伤害] 生命变化: 敌方 14 -> 12 (-2) [来自 Moria Marauder]
+[T16 战斗伤害] 我方 异能结算: Moria Marauder
+[T16 战斗伤害] 我方 的 Abrade 从牌库被放逐 [来自 Moria Marauder]
+[T16 主2] 我方 施放: Abrade
+[T16 主2] 我方 施放选项: 模式选择 (ability#88831)
+[T16 主2] 伤害: Abrade 对 Hellcat, Undying Vigilante 造成 4 点伤害
+[T16 主2] 我方 结算进坟场: Abrade
+[T16 主2] 敌方 的 Hellcat, Undying Vigilante 致命伤害死亡进坟场
+
+--- Turn 17 [敌方 mini] ---
+[T17 主1] 敌方 下地: Forest
+[T17 主1] 敌方 施放: Frenzied Baloth
+[T17 主1] 敌方 结算进场: Frenzied Baloth
+[T17 主1] 敌方 异能结算: Tribute to the World Tree
+[T17 战斗开始] 敌方 异能结算: Surrak, the Hunt Caller
+[T17 宣告攻击] 敌方 异能结算: Hunter's Talent
+[T17 宣告阻挡] 我方 异能结算: Skewer Slinger
+[T17 宣告阻挡] 伤害: Skewer Slinger 对 Frenzied Baloth 造成 2 点伤害
+[T17 宣告阻挡] 敌方 的 Frenzied Baloth 致命伤害死亡进坟场
+[T17 战斗伤害] 伤害: Gilded Goose 对 我方 cureall 造成 2 点伤害
+[T17 战斗伤害] 伤害: Surrak, the Hunt Caller 对 我方 cureall 造成 6 点伤害
+[T17 战斗伤害] 伤害: Llanowar Elves 对 我方 cureall 造成 1 点伤害
+[T17 战斗伤害] 生命变化: 我方 1 -> -8 (-9) [来自 Gilded Goose]
+
+============================================================
+=== 对局结束: 敌方 mini 获胜 (Game) | 总回合(半回合): 17 ===

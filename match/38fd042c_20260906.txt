@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
-开始时间 : 2026-09-06T22:32:42
-结束时间 : 2026-09-06T22:39:21
+开始时间 : 2026-9-6T14:32:42
+结束时间 : 2026-9-6T14:39:21
 赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
 对阵双方 : 我方 cureall  vs  敌方 lrvro
 我的套牌 : 4-mono blue his V3

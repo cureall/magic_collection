@@ -1,13 +1,13 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 0b98e954-83a7-47da-8fe4-90fff3e660be
-开始时间 : 2026-09-06T22:27:01
-结束时间 : 2026-09-06T22:32:41
+开始时间 : 2026-9-6T14:27:01
+结束时间 : 2026-9-6T14:32:41
 赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
 对阵双方 : 敌方 MagnusPrimus  vs  我方 cureall
 我的套牌 : 4-mono blue his V3
 掷骰先后 : 敌方=17, 我方=9 -> 敌方先手 | 我方调度次数: 1
 我方起手 : Island, Tolarian Terror, Island, Flow of Knowledge, Island, Fading Hope, Counterspell
-我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 2x Negate, 2x Picklock Prankster // Free the Fae, 22x Plains, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
+我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 22x Island, 2x Negate, 2x Picklock Prankster // Free the Fae, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌

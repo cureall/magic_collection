@@ -1,13 +1,13 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
-开始时间 : 2026-09-06T22:39:41
-结束时间 : 2026-09-06T22:57:54
+开始时间 : 2026-9-6T14:39:41
+结束时间 : 2026-9-6T14:57:54
 赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
 对阵双方 : 敌方 Spencerhauk  vs  我方 cureall
 我的套牌 : 4-mono blue his V3
 掷骰先后 : 敌方=7, 我方=4 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Essence Scatter, Island, Island, Picklock Prankster // Free the Fae, Shore Up, Island, Haughty Djinn
-我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 2x Negate, 2x Picklock Prankster // Free the Fae, 22x Plains, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
+我方牌表 : (60张) 4x Consider, 2x Counterspell, 4x Essence Scatter, 4x Fading Hope, 3x Flow of Knowledge, 3x Haughty Djinn, 22x Island, 2x Negate, 2x Picklock Prankster // Free the Fae, 3x Shore Up, 2x Sleight of Hand, 1x Spell Pierce, 2x Surgical Extraction, 2x Three Steps Ahead, 2x Timely Interference, 2x Tolarian Terror
 ============================================================
 [开局] 我方 决定保留手牌
 

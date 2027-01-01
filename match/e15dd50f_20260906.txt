@@ -1,0 +1,91 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e15dd50f-cd97-44c1-b98e-0930a89bedcc
+开始时间 : 2026-9-6T17:05:53
+结束时间 : 2026-9-6T17:26:41
+赛制模式 : Historic/Play/BO1 (Event: Historic_Play)
+对阵双方 : 我方 cureall  vs  敌方 aRTZ
+我的套牌 : elf his fun
+掷骰先后 : 我方=9, 敌方=8 -> 我方先手 | 我方调度次数: 0
+我方起手 : Tyvar's Stand, Llanowar Elves, Forest, Forest, Nissa, Resurgent Animist, Forest, Ojer Kaslem, Deepest Growth // Temple of Cultivation
+我方牌表 : (60张) 2x A-Llanowar Loamspeaker, 2x A-The One Ring, 1x Blooming Marsh, 1x Boseiju, Who Endures, 3x Bramble Familiar // Fetch Quest, 4x Bushwhack, 4x Cavern of Souls, 1x Deathcap Glade, 1x Delighted Halfling, 7x Forest, 4x Glissa Sunslayer, 2x Intrepid Paleontologist, 2x Jaspera Sentinel, 4x Llanowar Wastes, 4x Malamet Battle Glyph, 3x Mirrex, 1x Nissa, Ascended Animist, 1x Poison Dart Frog, 2x Swamp, 4x Tail Swipe, 1x Takenuma, Abandoned Mire, 2x Tear Asunder, 2x Tyvar's Stand, 2x Vraska, the Silencer
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Forest
+[T1 主1] 我方 施放: Llanowar Elves
+[T1 主1] 我方 结算进场: Llanowar Elves
+
+--- Turn 2 [敌方 aRTZ] ---
+[T2 主1] 敌方 下地: Restless Cottage
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Silverback Elder
+[T3 主1] 我方 下地: Forest
+[T3 主1] 我方 施放: Nissa, Resurgent Animist
+[T3 主1] 我方 结算进场: Nissa, Resurgent Animist
+
+--- Turn 4 [敌方 aRTZ] ---
+[T4 主1] 敌方 下地: Forest
+[T4 主1] 敌方 施放: Sheoldred's Edict
+[T4 主1] 我方 牺牲: Llanowar Elves [来自 Sheoldred's Edict]
+[T4 主1] 敌方 结算进坟场: Sheoldred's Edict
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Forest
+[T5 主1] 我方 下地: Forest
+[T5 主1] 我方 异能结算: Nissa, Resurgent Animist
+[T5 战斗伤害] 伤害: Nissa, Resurgent Animist 对 敌方 aRTZ 造成 3 点伤害
+[T5 战斗伤害] 生命变化: 敌方 20 -> 17 (-3) [来自 Nissa, Resurgent Animist]
+
+--- Turn 6 [敌方 aRTZ] ---
+[T6 主1] 敌方 下地: Mountain
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Primeval Titan
+[T7 主1] 我方 下地: Forest
+[T7 主1] 我方 异能结算: Nissa, Resurgent Animist
+[T7 主1] 我方 施放: Silverback Elder
+[T7 主1] 我方 结算进场: Silverback Elder
+[T7 战斗伤害] 伤害: Nissa, Resurgent Animist 对 敌方 aRTZ 造成 3 点伤害
+[T7 战斗伤害] 生命变化: 敌方 17 -> 14 (-3) [来自 Nissa, Resurgent Animist]
+
+--- Turn 8 [敌方 aRTZ] ---
+[T8 主1] 敌方 下地: Fabled Passage
+[T8 主1] 敌方 牺牲: Fabled Passage
+[T8 主1] 敌方 异能结算: Fabled Passage
+[T8 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T8 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T8 主1] 敌方 施放: Unknown#90142 [R, 法术, Adventure]
+[T8 主1] 敌方 结算进入放逐区: Steady Tortoise // Harried Dash
+[T8 主1] 敌方 派出衍生物: Token [W, 生物, Rabbit, 1/1] [来自 Unknown#90142 [R, 法术, Adventure]]
+[T8 宣告攻击] 敌方 异能结算: Steady Tortoise // Harried Dash
+[T8 战斗伤害] 伤害: Token [W, 生物, Rabbit, 1/1] 对 Silverback Elder 造成 1 点伤害
+[T8 战斗伤害] 伤害: Silverback Elder 对 Token [W, 生物, Rabbit, 1/1] 造成 5 点伤害
+[T8 战斗伤害] 敌方 的 Token [W, 生物, Rabbit, 1/1] 致命伤害死亡进坟场
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Tail Swipe
+[T9 战斗伤害] 伤害: Nissa, Resurgent Animist 对 敌方 aRTZ 造成 3 点伤害
+[T9 战斗伤害] 伤害: Silverback Elder 对 敌方 aRTZ 造成 5 点伤害
+[T9 战斗伤害] 生命变化: 敌方 14 -> 6 (-8) [来自 Nissa, Resurgent Animist]
+
+--- Turn 10 [敌方 aRTZ] ---
+[T10 主1] 敌方 下地: Great Hall of the Citadel
+[T10 主1] 敌方 施放: Vorinclex // The Grand Evolution
+[T10 主1] 敌方 结算进场: Vorinclex // The Grand Evolution
+[T10 主1] 敌方 异能结算: Vorinclex // The Grand Evolution
+[T10 主1] 展示卡牌 (敌方): [Forest, Forest]
+[T10 主1] 敌方 洗牌库 [来自 Vorinclex // The Grand Evolution]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Fierce Empath
+[T11 主1] 我方 施放: Tail Swipe
+[T11 主1] 伤害: Silverback Elder 对 Vorinclex // The Grand Evolution 造成 6 点伤害
+[T11 主1] 伤害: Vorinclex // The Grand Evolution 对 Silverback Elder 造成 6 点伤害
+[T11 主1] 我方 结算进坟场: Tail Swipe
+[T11 主1] 敌方 的 Vorinclex // The Grand Evolution 致命伤害死亡进坟场
+[T11 主1] 我方 施放: Fierce Empath
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 11 ===

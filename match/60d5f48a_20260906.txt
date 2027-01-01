@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : 60d5f48a-966e-4736-978d-79a01fb222a5
-开始时间 : 2026-09-06T23:11:54
-结束时间 : 2026-09-06T23:19:41
+开始时间 : 2026-9-6T15:11:54
+结束时间 : 2026-9-6T15:19:41
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 我方 cureall  vs  敌方 jbomb
 我的套牌 : 2-destroy kill his V2

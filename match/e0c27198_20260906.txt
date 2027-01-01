@@ -1,7 +1,7 @@
 === MTGA 对局流水账 (逐行事实版) ===
 Match ID : e0c27198-f80e-4b02-bf17-386cc937b211
-开始时间 : 2026-09-06T22:57:54
-结束时间 : 2026-09-06T23:06:08
+开始时间 : 2026-9-6T14:57:54
+结束时间 : 2026-9-6T15:06:08
 赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
 对阵双方 : 敌方 Igor  vs  我方 cureall
 我的套牌 : 2-destroy kill his V2
