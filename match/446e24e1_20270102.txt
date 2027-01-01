@@ -1,0 +1,189 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
+开始时间 : 2027-1-1T21:01:41
+结束时间 : 2027-1-1T21:08:41
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 ミスタ
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=13, 敌方=12 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Altar of the Brood, Essence Channeler, Haliya, Guided by Light, Reprieve, Forest, Brushland
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Brushland
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T1 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Brushland]
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 ミスタ] ---
+[T2 主1] 敌方 下地: Swamp
+[T2 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
+[T2 主1] 生命变化: 敌方 20 -> 16 (-4) [来自 Unknown#34952 [B, 瞬间]]
+[T2 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Unknown#34952 [B, 瞬间]]
+[T2 主1] 敌方 结算进坟场: Unknown#34952 [B, 瞬间]
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T3 主1] 我方 下地: Forest
+[T3 主1] 我方 施放: Altar of the Brood
+[T3 主1] 我方 结算进场: Altar of the Brood
+[T3 主1] 我方 施放: Haliya, Guided by Light
+[T3 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T3 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
+[T3 主1] 我方 结算进场: Haliya, Guided by Light
+[T3 主1] 我方 异能结算: Altar of the Brood
+[T3 主1] 敌方 磨牌: Damnation [来自 Altar of the Brood]
+[T3 主1] 我方 异能结算: Haliya, Guided by Light
+[T3 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 4 [敌方 ミスタ] ---
+[T4 主1] 敌方 下地: Swamp
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Hushwood Verge
+[T5 主1] 我方 下地: Hushwood Verge
+[T5 主1] 我方 异能结算: Altar of the Brood
+[T5 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T5 主1] 我方 施放: Haliya, Guided by Light
+[T5 主1] 我方 结算进场: Haliya, Guided by Light
+[T5 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
+[T5 主1] 生命变化: 敌方 16 -> 12 (-4) [来自 Unknown#34952 [B, 瞬间]]
+[T5 主1] 我方 施放: Reprieve
+[T5 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T5 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
+[T5 主1] 敌方 的 Unknown#34952 [B, 瞬间] 从堆叠回到手牌 [来自 Reprieve]
+[T5 主1] 我方 抓牌: Enduring Innocence [来自 Reprieve]
+[T5 主1] 我方 结算进坟场: Reprieve
+[T5 主1] 展示卡牌 (敌方): [Unknown#34952 [B, 瞬间]]
+[T5 主1] 我方 异能结算: Altar of the Brood
+[T5 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T5 主1] 我方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
+[T5 结束] 我方 异能结算: Haliya, Guided by Light
+[T5 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 6 [敌方 ミスタ] ---
+[T6 主1] 敌方 下地: Swamp
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Boseiju, Who Endures
+[T7 主1] 我方 施放: Enduring Innocence
+[T7 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T7 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
+[T7 主1] 我方 结算进场: Enduring Innocence
+[T7 主1] 我方 异能结算: Altar of the Brood
+[T7 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T7 战斗开始] 敌方 施放: Death in the Family
+[T7 战斗开始] 我方 的 Enduring Innocence 从战场被放逐 [来自 Death in the Family]
+[T7 战斗开始] 敌方 结算进坟场: Death in the Family
+[T7 主2] 我方 下地: Boseiju, Who Endures
+[T7 主2] 我方 异能结算: Altar of the Brood
+[T7 主2] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+
+--- Turn 8 [敌方 ミスタ] ---
+[T8 主1] 敌方 下地: Swamp
+[T8 主1] 敌方 施放: Hymn to Tourach
+[T8 主1] 我方 弃牌: Essence Channeler [来自 Hymn to Tourach]
+[T8 主1] 敌方 结算进坟场: Hymn to Tourach
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Belladonna Took
+[T9 主1] 我方 施放: Haliya, Guided by Light
+[T9 主1] 我方 结算进场: Haliya, Guided by Light
+[T9 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
+[T9 主1] 生命变化: 敌方 12 -> 8 (-4) [来自 Unknown#34952 [B, 瞬间]]
+[T9 主1] 我方 的 Haliya, Guided by Light 被消灭进坟场 [来自 Unknown#34952 [B, 瞬间]]
+[T9 主1] 敌方 结算进坟场: Unknown#34952 [B, 瞬间]
+[T9 主1] 我方 异能结算: Altar of the Brood
+[T9 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T9 主1] 我方 异能结算: Haliya, Guided by Light
+[T9 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
+
+--- Turn 10 [敌方 ミスタ] ---
+[T10 主1] 敌方 下地: Swamp
+[T10 主1] 敌方 施放: Sheoldred, the Apocalypse
+[T10 主1] 敌方 结算进场: Sheoldred, the Apocalypse
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Plains
+[T11 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T11 抓牌] 生命变化: 我方 19 -> 17 (-2) [来自 Sheoldred, the Apocalypse]
+[T11 主1] 我方 下地: Plains
+[T11 主1] 我方 异能结算: Altar of the Brood
+[T11 主1] 敌方 磨牌: Baleful Mastery [来自 Altar of the Brood]
+[T11 主1] 我方 施放: Haliya, Guided by Light
+[T11 主1] 我方 结算进场: Haliya, Guided by Light
+[T11 主1] 我方 异能结算: Altar of the Brood
+[T11 主1] 敌方 磨牌: Professor Onyx [来自 Altar of the Brood]
+[T11 主1] 我方 异能结算: Haliya, Guided by Light
+[T11 主1] 生命变化: 我方 17 -> 18 (+1) [来自 Haliya, Guided by Light]
+[T11 主1] 我方 施放: Belladonna Took
+[T11 主1] 我方 结算进场: Belladonna Took
+[T11 主1] 我方 异能结算: Altar of the Brood
+[T11 主1] 敌方 磨牌: Unknown#98803 [B, 生物, Human Pilot, 2/1] [来自 Altar of the Brood]
+[T11 主1] 我方 异能结算: Haliya, Guided by Light
+[T11 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
+[T11 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 12 [敌方 ミスタ] ---
+[T12 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T12 抓牌] 生命变化: 敌方 8 -> 10 (+2) [来自 Sheoldred, the Apocalypse]
+[T12 主1] 敌方 施放: Phyrexian Obliterator
+[T12 主1] 敌方 结算进场: Phyrexian Obliterator
+[T12 主1] 敌方 施放: Unknown#98803 [B, 生物, Human Pilot, 2/1]
+[T12 主1] 敌方 结算进场: Unknown#98803 [B, 生物, Human Pilot, 2/1]
+[T12 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
+[T12 战斗伤害] 生命变化: 我方 19 -> 15 (-4) [来自 Sheoldred, the Apocalypse]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Soul Warden
+[T13 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T13 抓牌] 生命变化: 我方 15 -> 13 (-2) [来自 Sheoldred, the Apocalypse]
+[T13 主1] 我方 施放: Soul Warden
+[T13 主1] 我方 结算进场: Soul Warden
+[T13 主1] 我方 异能结算: Altar of the Brood
+[T13 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
+[T13 主1] 我方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 我方 13 -> 14 (+1) [来自 Haliya, Guided by Light]
+[T13 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 14 [敌方 ミスタ] ---
+[T14 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T14 抓牌] 生命变化: 敌方 10 -> 12 (+2) [来自 Sheoldred, the Apocalypse]
+[T14 主1] 敌方 下地: Swamp
+[T14 战斗伤害] 伤害: Unknown#98803 [B, 生物, Human Pilot, 2/1] 对 Belladonna Took 造成 2 点伤害
+[T14 战斗伤害] 伤害: Belladonna Took 对 Unknown#98803 [B, 生物, Human Pilot, 2/1] 造成 2 点伤害
+[T14 战斗伤害] 伤害: Phyrexian Obliterator 对 我方 cureall 造成 5 点伤害
+[T14 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
+[T14 战斗伤害] 我方 的 Belladonna Took 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Unknown#98803 [B, 生物, Human Pilot, 2/1] 致命伤害死亡进坟场
+[T14 战斗伤害] 生命变化: 我方 14 -> 5 (-9) [来自 Phyrexian Obliterator]
+
+--- Turn 15 [我方 cureall] ---
+[T15 抓牌] 我方 抓牌: Erode
+[T15 抓牌] 我方 施放: Erode
+[T15 抓牌] 敌方 的 Sheoldred, the Apocalypse 被消灭进坟场 [来自 Erode]
+[T15 抓牌] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Erode]
+[T15 抓牌] 敌方 洗牌库 [来自 Erode]
+[T15 抓牌] 我方 结算进坟场: Erode
+[T15 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
+[T15 抓牌] 生命变化: 我方 5 -> 3 (-2) [来自 Sheoldred, the Apocalypse]
+[T15 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 16 [敌方 ミスタ] ---
+[T16 主1] 敌方 施放: Night's Whisper
+[T16 主1] 敌方 结算进坟场: Night's Whisper
+[T16 主1] 生命变化: 敌方 12 -> 10 (-2) [来自 Night's Whisper]
+[T16 主1] 敌方 施放: Sheoldred, the Apocalypse
+[T16 主1] 敌方 结算进场: Sheoldred, the Apocalypse
+[T16 主1] 我方 异能结算: Soul Warden
+[T16 主1] 生命变化: 我方 3 -> 4 (+1) [来自 Soul Warden]
+[T16 宣告攻击] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 ミスタ 获胜 (Concede) | 总回合(半回合): 16 ===

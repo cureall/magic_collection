@@ -1,0 +1,129 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : b60478e8-83cd-489d-8f14-5a6519efea0f
+开始时间 : 2027-1-1T21:52:41
+结束时间 : 2027-1-1T21:57:20
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 SpiceWolf  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=6, 我方=8 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ocelot Pride, Soul Warden, Skrelv, Defector Mite, Forest, Way of the Mentor, Haliya, Guided by Light, Razorverge Thicket
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Razorverge Thicket
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 SpiceWolf] ---
+[T2 主1] 敌方 下地: Snow-Covered Forest
+[T2 主1] 敌方 施放: Llanowar Elves
+[T2 主1] 敌方 结算进场: Llanowar Elves
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Essence Channeler
+[T3 主1] 我方 下地: Forest
+[T3 主1] 我方 施放: Haliya, Guided by Light
+[T3 主1] 我方 结算进场: Haliya, Guided by Light
+[T3 主1] 我方 异能结算: Haliya, Guided by Light
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T3 先攻伤害] 伤害: Ocelot Pride 对 敌方 SpiceWolf 造成 1 点伤害
+[T3 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 我方 21 -> 22 (+1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 生命变化: 我方 22 -> 23 (+1) [来自 Haliya, Guided by Light]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 4 [敌方 SpiceWolf] ---
+[T4 主1] 敌方 施放: Scythecat Cub
+[T4 主1] 敌方 结算进场: Scythecat Cub
+[T4 主1] 敌方 下地: Fabled Passage
+[T4 主1] 敌方 异能结算: Scythecat Cub
+[T4 主1] 指示物: Scythecat Cub +1 指示物#1
+[T4 主1] 敌方 牺牲: Fabled Passage
+[T4 主1] 敌方 异能结算: Fabled Passage
+[T4 主1] 敌方 Snow-Covered Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T4 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T4 主1] 敌方 异能结算: Scythecat Cub
+[T4 主1] 指示物: Scythecat Cub +1 指示物#1
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Patriar's Humiliation
+[T5 主1] 我方 下地: Plains
+[T5 主1] 我方 施放: Soul Warden
+[T5 主1] 我方 结算进场: Soul Warden
+[T5 主1] 我方 施放: Patriar's Humiliation
+[T5 主1] 伤害: Patriar's Humiliation 对 Scythecat Cub 造成 3 点伤害
+[T5 主1] 我方 结算进坟场: Patriar's Humiliation
+[T5 先攻伤害] 伤害: Ocelot Pride 对 敌方 SpiceWolf 造成 1 点伤害
+[T5 先攻伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Ocelot Pride]
+[T5 先攻伤害] 生命变化: 我方 23 -> 24 (+1) [来自 Ocelot Pride]
+[T5 结束] 我方 异能结算: Ocelot Pride
+[T5 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T5 结束] 我方 异能结算: Soul Warden
+[T5 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+
+--- Turn 6 [敌方 SpiceWolf] ---
+[T6 主1] 敌方 施放: Mossborn Hydra
+[T6 主1] 敌方 结算进场: Mossborn Hydra
+[T6 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 下地: Terramorphic Expanse
+[T6 主1] 敌方 异能结算: Mossborn Hydra
+[T6 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T6 主1] 敌方 牺牲: Terramorphic Expanse
+[T6 主1] 敌方 异能结算: Terramorphic Expanse
+[T6 主1] 敌方 Snow-Covered Forest: 牌库 -> 战场 (Put) [来自 Terramorphic Expanse]
+[T6 主1] 敌方 洗牌库 [来自 Terramorphic Expanse]
+[T6 主1] 敌方 异能结算: Mossborn Hydra
+[T6 主1] 指示物: Mossborn Hydra +2 指示物#1
+[T6 战斗伤害] 伤害: Scythecat Cub 对 我方 cureall 造成 4 点伤害
+[T6 战斗伤害] 生命变化: 我方 26 -> 22 (-4) [来自 Scythecat Cub]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Soul Warden
+[T7 主1] 我方 施放: Way of the Mentor
+[T7 主1] 我方 结算进场: Way of the Mentor
+[T7 主1] 我方 异能结算: Way of the Mentor
+[T7 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T7 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T7 主1] 我方 抓牌: Reprieve [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+
+--- Turn 8 [敌方 SpiceWolf] ---
+[T8 主1] 敌方 下地: Snow-Covered Forest
+[T8 主1] 敌方 异能结算: Mossborn Hydra
+[T8 主1] 指示物: Mossborn Hydra +4 指示物#1
+[T8 主1] 敌方 施放: Ordeal of Nylea
+[T8 主1] 敌方 结算进场: Ordeal of Nylea
+[T8 主1] 贴附: Ordeal of Nylea -> Mossborn Hydra
+[T8 主1] 敌方 施放: Ordeal of Nylea
+[T8 主1] 敌方 结算进场: Ordeal of Nylea
+[T8 主1] 贴附: Ordeal of Nylea -> Mossborn Hydra
+[T8 宣告攻击] 敌方 异能结算: Ordeal of Nylea
+[T8 宣告攻击] 指示物: Mossborn Hydra +1 指示物#1
+[T8 宣告攻击] 敌方 牺牲: Ordeal of Nylea
+[T8 宣告攻击] 敌方 异能结算: Ordeal of Nylea
+[T8 宣告攻击] 敌方 Snow-Covered Forest: 牌库 -> 战场 (Put) [来自 Ordeal of Nylea]
+[T8 宣告攻击] 敌方 Snow-Covered Forest: 牌库 -> 战场 (Put) [来自 Ordeal of Nylea]
+[T8 宣告攻击] 敌方 洗牌库 [来自 Ordeal of Nylea]
+[T8 宣告攻击] 敌方 异能结算: Mossborn Hydra
+[T8 宣告攻击] 指示物: Mossborn Hydra +9 指示物#1
+[T8 宣告攻击] 敌方 异能结算: Mossborn Hydra
+[T8 宣告攻击] 指示物: Mossborn Hydra +18 指示物#1
+[T8 宣告攻击] 敌方 异能结算: Ordeal of Nylea
+[T8 宣告攻击] 指示物: Mossborn Hydra +1 指示物#1
+[T8 宣告攻击] 敌方 牺牲: Ordeal of Nylea
+[T8 宣告攻击] 敌方 异能结算: Ordeal of Nylea
+[T8 宣告攻击] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 SpiceWolf 获胜 (Concede) | 总回合(半回合): 8 ===

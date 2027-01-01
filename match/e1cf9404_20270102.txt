@@ -1,0 +1,429 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
+开始时间 : 2027-1-1T21:57:21
+结束时间 : 2027-1-1T22:24:00
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Thallium  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=12, 我方=8 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Essence Channeler, Duty Beyond Death, Patriar's Humiliation, Plains, Voice of Resurgence, Brushland, Ocelot Pride
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Thallium] ---
+[T1 主1] 敌方 下地: Restless Ridgeline
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 Thallium] ---
+[T3 主1] 敌方 下地: Bountiful Landscape
+[T3 主1] 敌方 施放: Lizard Blades
+[T3 主1] 敌方 结算进场: Lizard Blades
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Voice of Resurgence
+[T4 主1] 我方 下地: Brushland
+[T4 主1] 我方 施放: Essence Channeler
+[T4 主1] 我方 结算进场: Essence Channeler
+
+--- Turn 5 [敌方 Thallium] ---
+[T5 主1] 敌方 下地: Rockfall Vale
+[T5 主1] 敌方 施放: Delighted Halfling
+[T5 主1] 敌方 结算进场: Delighted Halfling
+[T5 先攻伤害] 伤害: Lizard Blades 对 我方 cureall 造成 1 点伤害
+[T5 先攻伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Lizard Blades]
+[T5 战斗伤害] 伤害: Lizard Blades 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 19 -> 18 (-1) [来自 Lizard Blades]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Way of the Mentor
+[T6 主1] 我方 施放: Voice of Resurgence
+[T6 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T6 主1] 生命变化: 我方 18 -> 17 (-1) [来自 Brushland]
+[T6 主1] 我方 结算进场: Voice of Resurgence
+[T6 宣告攻击] 敌方 施放: Gift of the Viper
+[T6 宣告攻击] 我方 异能结算: Voice of Resurgence
+[T6 宣告攻击] 我方 派出衍生物: Token [WG, 生物, Elemental, 4/4] [来自 Voice of Resurgence]
+[T6 宣告攻击] 指示物: Lizard Blades +1 指示物#1
+[T6 宣告攻击] 指示物: Lizard Blades +1 指示物#141
+[T6 宣告攻击] 指示物: Lizard Blades +1 指示物#135
+[T6 宣告攻击] 敌方 结算进坟场: Gift of the Viper
+[T6 先攻伤害] 伤害: Lizard Blades 对 Essence Channeler 造成 2 点伤害
+[T6 先攻伤害] 我方 的 Essence Channeler 致命伤害死亡进坟场
+[T6 先攻伤害] 我方 异能结算: Essence Channeler
+
+--- Turn 7 [敌方 Thallium] ---
+[T7 主1] 敌方 下地: Treetop Village
+[T7 主1] 敌方 施放: Ouroboroid
+[T7 主1] 敌方 结算进场: Ouroboroid
+[T7 战斗开始] 敌方 异能结算: Ouroboroid
+[T7 战斗开始] 指示物: Lizard Blades +1 指示物#1
+[T7 战斗开始] 指示物: Delighted Halfling +1 指示物#1
+[T7 战斗开始] 指示物: Ouroboroid +1 指示物#1
+[T7 先攻伤害] 伤害: Lizard Blades 对 我方 cureall 造成 3 点伤害
+[T7 先攻伤害] 生命变化: 我方 17 -> 14 (-3) [来自 Lizard Blades]
+[T7 战斗伤害] 伤害: Lizard Blades 对 我方 cureall 造成 3 点伤害
+[T7 战斗伤害] 生命变化: 我方 14 -> 11 (-3) [来自 Lizard Blades]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Skrelv, Defector Mite
+[T8 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 9 [敌方 Thallium] ---
+[T9 主1] 敌方 下地: Mountain
+[T9 主1] 敌方 施放: Ouroboroid
+[T9 主1] 敌方 结算进场: Ouroboroid
+[T9 战斗开始] 敌方 异能结算: Ouroboroid
+[T9 战斗开始] 指示物: Lizard Blades +2 指示物#1
+[T9 战斗开始] 指示物: Delighted Halfling +2 指示物#1
+[T9 战斗开始] 指示物: Ouroboroid +2 指示物#1
+[T9 战斗开始] 指示物: Ouroboroid +2 指示物#1
+[T9 战斗开始] 敌方 异能结算: Ouroboroid
+[T9 战斗开始] 指示物: Lizard Blades +3 指示物#1
+[T9 战斗开始] 指示物: Delighted Halfling +3 指示物#1
+[T9 战斗开始] 指示物: Ouroboroid +3 指示物#1
+[T9 战斗开始] 指示物: Ouroboroid +3 指示物#1
+[T9 宣告攻击] 我方 施放: Duty Beyond Death
+[T9 宣告攻击] 我方 牺牲: Voice of Resurgence [来自 Duty Beyond Death]
+[T9 宣告攻击] 我方 异能结算: Voice of Resurgence
+[T9 宣告攻击] 我方 派出衍生物: Token [WG, 生物, Elemental, 4/4] [来自 Voice of Resurgence]
+[T9 宣告攻击] 指示物: Ocelot Pride +1 指示物#1
+[T9 宣告攻击] 指示物: Token [WG, 生物, Elemental, 5/5] +1 指示物#1
+[T9 宣告攻击] 指示物: Skrelv, Defector Mite +1 指示物#1
+[T9 宣告攻击] 指示物: Token [WG, 生物, Elemental, 5/5] +1 指示物#1
+[T9 宣告攻击] 我方 结算进坟场: Duty Beyond Death
+[T9 先攻伤害] 伤害: Lizard Blades 对 Token [WG, 生物, Elemental, 5/5] 造成 1 点伤害
+[T9 先攻伤害] 伤害: Lizard Blades 对 Token [WG, 生物, Elemental, 5/5] 造成 7 点伤害
+[T9 先攻伤害] 伤害: Ocelot Pride 对 Ouroboroid 造成 2 点伤害
+[T9 先攻伤害] 生命变化: 我方 11 -> 13 (+2) [来自 Ocelot Pride]
+[T9 战斗伤害] 伤害: Lizard Blades 对 Token [WG, 生物, Elemental, 5/5] 造成 1 点伤害
+[T9 战斗伤害] 伤害: Lizard Blades 对 Token [WG, 生物, Elemental, 5/5] 造成 7 点伤害
+[T9 战斗伤害] 伤害: Ouroboroid 对 Ocelot Pride 造成 7 点伤害
+[T9 战斗伤害] 伤害: Token [WG, 生物, Elemental, 5/5] 对 Lizard Blades 造成 5 点伤害
+[T9 战斗伤害] 伤害: Token [WG, 生物, Elemental, 5/5] 对 Lizard Blades 造成 5 点伤害
+[T9 战斗伤害] 伤害: Delighted Halfling 对 我方 cureall 造成 7 点伤害
+[T9 战斗伤害] 敌方 的 Lizard Blades 致命伤害死亡进坟场
+[T9 战斗伤害] 生命变化: 我方 13 -> 6 (-7) [来自 Delighted Halfling]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Thraben Charm
+[T10 主1] 我方 施放: Thraben Charm
+[T10 主1] 我方 施放选项: 模式选择 (ability#172208)
+[T10 主1] 伤害: Thraben Charm 对 Ouroboroid 造成 8 点伤害
+[T10 主1] 我方 结算进坟场: Thraben Charm
+[T10 主1] 敌方 的 Ouroboroid 致命伤害死亡进坟场
+[T10 主1] 我方 施放: Patriar's Humiliation
+[T10 主1] 伤害: Patriar's Humiliation 对 Ouroboroid 造成 4 点伤害
+[T10 主1] 我方 结算进坟场: Patriar's Humiliation
+[T10 先攻伤害] 伤害: Ocelot Pride 对 敌方 Thallium 造成 2 点伤害
+[T10 先攻伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Ocelot Pride]
+[T10 先攻伤害] 生命变化: 我方 6 -> 8 (+2) [来自 Ocelot Pride]
+[T10 结束] 我方 异能结算: Ocelot Pride
+[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+
+--- Turn 11 [敌方 Thallium] ---
+[T11 主1] 敌方 施放: Bushwhack
+[T11 主1] 生命变化: 我方 8 -> 6 (-2) [来自 Skrelv, Defector Mite]
+[T11 主1] 我方 异能结算: Skrelv, Defector Mite
+[T11 主1] 敌方 结算进坟场: Bushwhack
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Prismatic Vista
+[T12 主1] 我方 施放: Way of the Mentor
+[T12 主1] 我方 结算进场: Way of the Mentor
+[T12 主1] 我方 异能结算: Way of the Mentor
+[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T12 主1] 我方 抓牌: Gala Greeters [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T12 主1] 我方 下地: Prismatic Vista
+
+--- Turn 13 [敌方 Thallium] ---
+[T13 结束] 我方 牺牲: Prismatic Vista
+[T13 结束] 生命变化: 我方 6 -> 5 (-1) [来自 Prismatic Vista]
+[T13 结束] 我方 异能结算: Prismatic Vista
+[T13 结束] 我方 Forest: 牌库 -> 战场 (Put) [来自 Prismatic Vista]
+[T13 结束] 我方 洗牌库 [来自 Prismatic Vista]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T14 主1] 我方 施放: Haliya, Guided by Light
+[T14 主1] 我方 结算进场: Haliya, Guided by Light
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 5 -> 6 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Way of the Mentor
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T14 主1] 我方 施放: Gala Greeters
+[T14 主1] 我方 结算进场: Gala Greeters
+[T14 主1] 敌方 施放: Spikefield Hazard // Spikefield Cave
+[T14 主1] 伤害: Spikefield Hazard // Spikefield Cave 对 Gala Greeters 造成 1 点伤害
+[T14 主1] 敌方 结算进坟场: Spikefield Hazard // Spikefield Cave
+[T14 主1] 我方 的 Gala Greeters 致命伤害死亡进坟场
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Way of the Mentor
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T14 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T14 主1] 我方 抓牌: Ajani Resolute [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T14 结束] 我方 异能结算: Ocelot Pride
+[T14 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 生命变化: 我方 7 -> 8 (+1) [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Way of the Mentor
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 生命变化: 我方 8 -> 9 (+1) [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Way of the Mentor
+[T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 我方 抓牌: Ajani Resolute [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 15 [敌方 Thallium] ---
+[T15 主1] 敌方 施放: Brash Taunter
+[T15 主1] 敌方 结算进场: Brash Taunter
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Belladonna Took
+[T16 主1] 我方 施放: Ajani Resolute
+[T16 主1] 我方 结算进场: Ajani Resolute
+[T16 主1] 指示物: Ajani Resolute +2 忠诚
+[T16 主1] 我方 异能结算: Ajani Resolute
+[T16 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Ajani Resolute]
+[T16 主1] 我方 异能结算: Ajani Resolute
+[T16 主1] 指示物: Ajani Resolute +1 忠诚
+[T16 主1] 我方 异能结算: Way of the Mentor
+[T16 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T16 主1] 指示物: Ajani Resolute +1 忠诚
+[T16 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
+[T16 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
+[T16 主1] 我方 抓牌: Hushwood Verge [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T16 主1] 我方 下地: Hushwood Verge
+[T16 主1] 我方 施放: Belladonna Took
+[T16 主1] 我方 结算进场: Belladonna Took
+[T16 战斗伤害] 伤害: Token [WG, 生物, Elemental, 9/9] 对 Brash Taunter 造成 9 点伤害
+[T16 战斗伤害] 伤害: Brash Taunter 对 Token [WG, 生物, Elemental, 9/9] 造成 1 点伤害
+[T16 战斗伤害] 敌方 异能结算: Brash Taunter
+[T16 战斗伤害] 伤害: Brash Taunter 对 我方 cureall 造成 9 点伤害
+[T16 战斗伤害] 生命变化: 我方 10 -> 1 (-9) [来自 Brash Taunter]
+[T16 结束] 我方 异能结算: Ocelot Pride
+[T16 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T16 结束] 我方 异能结算: Belladonna Took
+[T16 结束] 生命变化: 我方 1 -> 2 (+1) [来自 Belladonna Took]
+[T16 结束] 我方 异能结算: Ajani Resolute
+[T16 结束] 指示物: Ajani Resolute +1 忠诚
+[T16 结束] 我方 异能结算: Way of the Mentor
+[T16 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T16 结束] 指示物: Ajani Resolute +1 忠诚
+[T16 结束] 我方 异能结算: Belladonna Took
+[T16 结束] 我方 抓牌: Plains [来自 Belladonna Took]
+
+--- Turn 17 [敌方 Thallium] ---
+[T17 主1] 敌方 下地: Forest
+[T17 主1] 我方 异能结算: Skrelv, Defector Mite
+
+--- Turn 18 [我方 cureall] ---
+[T18 抓牌] 我方 抓牌: Boseiju, Who Endures
+[T18 主1] 我方 下地: Plains
+[T18 主1] 我方 施放: Haliya, Guided by Light
+[T18 主1] 我方 结算进场: Haliya, Guided by Light
+[T18 主1] 我方 异能结算: Haliya, Guided by Light
+[T18 主1] 生命变化: 我方 2 -> 3 (+1) [来自 Haliya, Guided by Light]
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 我方 异能结算: Way of the Mentor
+[T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 指示物: Ajani Resolute -4 忠诚
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T18 主1] 我方 异能结算: Haliya, Guided by Light
+[T18 主1] 生命变化: 我方 3 -> 4 (+1) [来自 Haliya, Guided by Light]
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T18 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T18 主1] 我方 异能结算: Way of the Mentor
+[T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 我方 异能结算: Belladonna Took
+[T18 主1] 生命变化: 我方 4 -> 5 (+1) [来自 Belladonna Took]
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T18 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T18 主1] 我方 异能结算: Way of the Mentor
+[T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T18 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T18 主1] 我方 抓牌: Ajani Resolute [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T18 战斗伤害] 伤害: Token [WG, 生物, Elemental, 13/13] 对 Delighted Halfling 造成 8 点伤害
+[T18 战斗伤害] 伤害: Token [WG, 生物, Elemental, 13/13] 对 Ouroboroid 造成 5 点伤害
+[T18 战斗伤害] 伤害: Delighted Halfling 对 Token [WG, 生物, Elemental, 13/13] 造成 7 点伤害
+[T18 战斗伤害] 伤害: Ouroboroid 对 Token [WG, 生物, Elemental, 13/13] 造成 7 点伤害
+[T18 战斗伤害] 敌方 的 Delighted Halfling 致命伤害死亡进坟场
+[T18 战斗伤害] 我方 的 Token [WG, 生物, Elemental, 13/13] 致命伤害死亡进坟场
+[T18 结束] 我方 异能结算: Ocelot Pride
+[T18 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T18 结束] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ocelot Pride]
+[T18 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T18 结束] 我方 异能结算: Haliya, Guided by Light
+[T18 结束] 生命变化: 我方 5 -> 6 (+1) [来自 Haliya, Guided by Light]
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T18 结束] 我方 异能结算: Way of the Mentor
+[T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Haliya, Guided by Light
+[T18 结束] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T18 结束] 我方 异能结算: Way of the Mentor
+[T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Haliya, Guided by Light
+[T18 结束] 生命变化: 我方 7 -> 8 (+1) [来自 Haliya, Guided by Light]
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T18 结束] 我方 异能结算: Way of the Mentor
+[T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
+[T18 结束] 我方 异能结算: Belladonna Took
+[T18 结束] 我方 抓牌: Haliya, Guided by Light [来自 Belladonna Took]
+[T18 结束] 我方 异能结算: Belladonna Took
+[T18 结束] 指示物: Ocelot Pride +1 指示物#1
+[T18 结束] 指示物: Skrelv, Defector Mite +1 指示物#1
+[T18 结束] 指示物: Token [WG, 生物, Elemental, 16/16] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Belladonna Took +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Haliya, Guided by Light +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T18 结束] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T18 结束] 我方 异能结算: Belladonna Took
+[T18 结束] 我方 异能结算: Haliya, Guided by Light
+[T18 结束] 我方 抓牌: Branchloft Pathway // Boulderloft Pathway [来自 Haliya, Guided by Light]
+
+--- Turn 19 [敌方 Thallium] ---
+[T19 主1] 敌方 下地: Temple of Abandon
+[T19 主1] 敌方 异能结算: Temple of Abandon
+[T19 主1] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Temple of Abandon]
+
+--- Turn 20 [我方 cureall] ---
+[T20 抓牌] 我方 抓牌: Soul Warden
+[T20 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T20 主1] 我方 施放: Soul Warden
+[T20 主1] 我方 结算进场: Soul Warden
+[T20 主1] 我方 异能结算: Haliya, Guided by Light
+[T20 主1] 生命变化: 我方 8 -> 9 (+1) [来自 Haliya, Guided by Light]
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] -3 忠诚
+[T20 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚3]
+[T20 主1] 我方 抓牌: Ocelot Pride [来自 Token [U, 鹏洛客, Jace, 忠诚3]]
+[T20 主1] 我方 施放: Ocelot Pride
+[T20 主1] 我方 结算进场: Ocelot Pride
+[T20 主1] 我方 异能结算: Soul Warden
+[T20 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Soul Warden]
+[T20 主1] 敌方 施放: Hidetsugu's Second Rite
+[T20 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T20 主1] 生命变化: 我方 10 -> 9 (-1) [来自 Brushland]
+[T20 主1] 敌方 结算进坟场: Hidetsugu's Second Rite
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Haliya, Guided by Light
+[T20 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Haliya, Guided by Light]
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 施放: Voice of Resurgence
+[T20 主1] 我方 结算进场: Voice of Resurgence
+[T20 主1] 我方 异能结算: Soul Warden
+[T20 主1] 生命变化: 我方 10 -> 11 (+1) [来自 Soul Warden]
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 12/12] +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Haliya, Guided by Light
+[T20 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Haliya, Guided by Light]
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
+[T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 13/13]
+[T20 主1] 指示物: Token [W, 生物, Cat Soldier, 13/13] +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 指示物: Ajani Resolute -10 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 15/15] 对 Brash Taunter 造成 15 点伤害
+[T20 战斗伤害] 伤害: Token [WG, 生物, Elemental, 21/21] 对 Ouroboroid 造成 21 点伤害
+[T20 战斗伤害] 伤害: Brash Taunter 对 Token [W, 生物, Cat Soldier, 15/15] 造成 1 点伤害
+[T20 战斗伤害] 伤害: Ouroboroid 对 Token [WG, 生物, Elemental, 21/21] 造成 7 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 4/4] 对 敌方 Thallium 造成 4 点伤害
+[T20 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 13/13] 对 敌方 Thallium 造成 13 点伤害
+[T20 战斗伤害] 敌方 的 Ouroboroid 致命伤害死亡进坟场
+[T20 战斗伤害] 生命变化: 敌方 18 -> -23 (-41) [来自 Token [W, 生物, Cat, 4/4]]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 20 ===

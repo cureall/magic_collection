@@ -1,0 +1,91 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 5d532a1f-bc55-4b5d-b1d4-45a9eada8792
+开始时间 : 2027-1-1T21:08:41
+结束时间 : 2027-1-1T21:11:24
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 ベオ・マジック
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=3, 敌方=20 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Brushland, Gala Greeters, Brushland, Reprieve, Ocelot Pride, Plains, Razorverge Thicket
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 ベオ・マジック] ---
+[T1 主1] 敌方 下地: Forest
+[T1 主1] 敌方 施放: Llanowar Elves
+[T1 主1] 敌方 结算进场: Llanowar Elves
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Ocelot Pride
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 ベオ・マジック] ---
+[T3 主1] 敌方 下地: Demolition Field
+[T3 主1] 敌方 施放: Llanowar Visionary
+[T3 主1] 敌方 结算进场: Llanowar Visionary
+[T3 主1] 敌方 异能结算: Llanowar Visionary
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Delney, Streetwise Lookout
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Gala Greeters
+[T4 主1] 我方 结算进场: Gala Greeters
+
+--- Turn 5 [敌方 ベオ・マジック] ---
+[T5 主1] 敌方 下地: Starting Town
+[T5 主1] 敌方 施放: Blossoming Tortoise
+[T5 主1] 敌方 结算进场: Blossoming Tortoise
+[T5 主1] 敌方 异能结算: Blossoming Tortoise
+[T5 主1] 敌方 磨牌: Llanowar Visionary [来自 Blossoming Tortoise]
+[T5 主1] 敌方 磨牌: Tyrranax Rex [来自 Blossoming Tortoise]
+[T5 主1] 敌方 磨牌: Unknown#99609 [BG, 法术] [来自 Blossoming Tortoise]
+[T5 战斗伤害] 伤害: Llanowar Visionary 对 我方 cureall 造成 2 点伤害
+[T5 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Llanowar Visionary]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Way of the Mentor
+[T6 主1] 我方 下地: Brushland
+[T6 主1] 我方 施放: Ocelot Pride
+[T6 主1] 我方 结算进场: Ocelot Pride
+[T6 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T6 主1] 我方 异能结算: Gala Greeters
+[T6 主1] 生命变化: 我方 18 -> 20 (+2) [来自 Gala Greeters]
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 施放选项: 模式选择 (ability#149495)
+[T6 结束] 我方 异能结算: Gala Greeters
+[T6 结束] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T6 结束] 我方 异能结算: Ocelot Pride
+[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 施放选项: 模式选择 (ability#60590)
+[T6 结束] 我方 异能结算: Gala Greeters
+[T6 结束] 指示物: Gala Greeters +1 指示物#1
+
+--- Turn 7 [敌方 ベオ・マジック] ---
+[T7 主1] 敌方 下地: Stomping Ground
+[T7 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T7 主1] 敌方 施放: Primeval Titan
+[T7 主1] 我方 施放: Reprieve
+[T7 主1] 敌方 的 Primeval Titan 从堆叠回到手牌 [来自 Reprieve]
+[T7 主1] 我方 抓牌: Gala Greeters [来自 Reprieve]
+[T7 主1] 我方 结算进坟场: Reprieve
+[T7 主1] 展示卡牌 (敌方): [Primeval Titan]
+[T7 宣告攻击] 敌方 异能结算: Blossoming Tortoise
+[T7 宣告攻击] 敌方 磨牌: Deeproot Wayfinder [来自 Blossoming Tortoise]
+[T7 宣告攻击] 敌方 磨牌: Deeproot Wayfinder [来自 Blossoming Tortoise]
+[T7 宣告攻击] 敌方 磨牌: Utopia Sprawl [来自 Blossoming Tortoise]
+[T7 战斗伤害] 伤害: Blossoming Tortoise 对 Token [W, 生物, Cat, 1/1] 造成 3 点伤害
+[T7 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Blossoming Tortoise 造成 1 点伤害
+[T7 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T8 主1] 我方 下地: Brushland
+[T8 主1] 我方 施放: Delney, Streetwise Lookout
+[T8 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T8 主1] 我方 施放选项: 模式选择 (ability#149495)
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 8 ===

@@ -1,0 +1,183 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : a9fa7f6e-1239-47e8-86ca-dbb8d2573b0f
+开始时间 : 2027-1-1T21:16:01
+结束时间 : 2027-1-1T21:19:48
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 Artemis  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=7, 我方=13 -> 我方先手 | 我方调度次数: 1
+我方起手 : Patriar's Humiliation, Razorverge Thicket, Enduring Innocence, Duty Beyond Death, Ajani Resolute, Prismatic Vista, Haliya, Guided by Light
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Plains
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 Artemis] ---
+[T2 主1] 敌方 下地: Plains
+[T2 主1] 敌方 施放: Ocelot Pride
+[T2 主1] 敌方 结算进场: Ocelot Pride
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Soul Warden
+[T3 主1] 我方 下地: Mirrex
+[T3 主1] 我方 施放: Haliya, Guided by Light
+[T3 主1] 我方 结算进场: Haliya, Guided by Light
+[T3 主1] 我方 异能结算: Haliya, Guided by Light
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T3 主1] 我方 施放: Soul Warden
+[T3 主1] 我方 结算进场: Soul Warden
+[T3 主1] 我方 异能结算: Haliya, Guided by Light
+[T3 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T3 先攻伤害] 伤害: Ocelot Pride 对 Ocelot Pride 造成 1 点伤害
+[T3 先攻伤害] 伤害: Ocelot Pride 对 Ocelot Pride 造成 1 点伤害
+[T3 先攻伤害] 我方 的 Ocelot Pride 致命伤害死亡进坟场
+[T3 先攻伤害] 敌方 的 Ocelot Pride 致命伤害死亡进坟场
+[T3 先攻伤害] 生命变化: 敌方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 我方 22 -> 23 (+1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+[T3 结束] 我方 异能结算: Haliya, Guided by Light
+[T3 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 4 [敌方 Artemis] ---
+[T4 主1] 敌方 下地: Plains
+[T4 主1] 敌方 施放: Soul Warden
+[T4 主1] 敌方 结算进场: Soul Warden
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T4 主1] 敌方 施放: Ocelot Pride
+[T4 主1] 敌方 结算进场: Ocelot Pride
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T4 主1] 敌方 异能结算: Soul Warden
+[T4 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Soul Warden]
+[T4 结束] 敌方 异能结算: Ocelot Pride
+[T4 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Soul Warden
+[T4 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T4 结束] 敌方 异能结算: Soul Warden
+[T4 结束] 生命变化: 敌方 22 -> 23 (+1) [来自 Soul Warden]
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Brushland
+[T5 主1] 我方 下地: Plains
+[T5 主1] 我方 施放: Haliya, Guided by Light
+[T5 主1] 我方 结算进场: Haliya, Guided by Light
+[T5 主1] 敌方 异能结算: Soul Warden
+[T5 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Soul Warden]
+[T5 主1] 我方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Haliya, Guided by Light]
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T5 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 6 [敌方 Artemis] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 敌方 施放: Ajani's Welcome
+[T6 主1] 敌方 结算进场: Ajani's Welcome
+[T6 主1] 敌方 施放: Essence Channeler
+[T6 主1] 敌方 结算进场: Essence Channeler
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 异能结算: Ajani's Welcome
+[T6 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Ajani's Welcome]
+[T6 主1] 敌方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 主1] 敌方 异能结算: Soul Warden
+[T6 主1] 生命变化: 敌方 25 -> 26 (+1) [来自 Soul Warden]
+[T6 主1] 敌方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 结束] 敌方 异能结算: Ocelot Pride
+[T6 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 异能结算: Soul Warden
+[T6 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T6 结束] 敌方 异能结算: Ajani's Welcome
+[T6 结束] 生命变化: 敌方 26 -> 27 (+1) [来自 Ajani's Welcome]
+[T6 结束] 敌方 异能结算: Essence Channeler
+[T6 结束] 指示物: Essence Channeler +1 指示物#1
+[T6 结束] 敌方 异能结算: Soul Warden
+[T6 结束] 生命变化: 敌方 27 -> 28 (+1) [来自 Soul Warden]
+[T6 结束] 敌方 异能结算: Essence Channeler
+[T6 结束] 指示物: Essence Channeler +1 指示物#1
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Belladonna Took
+[T7 主1] 我方 下地: Brushland
+[T7 主1] 我方 施放: Belladonna Took
+[T7 主1] 我方 结算进场: Belladonna Took
+[T7 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T7 主1] 我方 弃牌: Boseiju, Who Endures
+[T7 主1] 生命变化: 我方 30 -> 29 (-1) [来自 Brushland]
+[T7 主1] 我方 异能结算: Boseiju, Who Endures
+[T7 主1] 敌方 的 Ajani's Welcome 被消灭进坟场 [来自 Boseiju, Who Endures]
+[T7 主1] 敌方 Plains: 牌库 -> 战场 (Put) [来自 Boseiju, Who Endures]
+[T7 主1] 敌方 洗牌库 [来自 Boseiju, Who Endures]
+[T7 主1] 敌方 异能结算: Soul Warden
+[T7 主1] 生命变化: 敌方 28 -> 29 (+1) [来自 Soul Warden]
+[T7 主1] 敌方 异能结算: Essence Channeler
+[T7 主1] 指示物: Essence Channeler +1 指示物#1
+[T7 主1] 我方 异能结算: Haliya, Guided by Light
+[T7 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Haliya, Guided by Light]
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T7 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 8 [敌方 Artemis] ---
+[T8 主1] 敌方 施放: Ajani Resolute
+[T8 主1] 敌方 结算进场: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +2 忠诚
+[T8 主1] 敌方 施放: Ajani's Pridemate
+[T8 主1] 敌方 结算进场: Ajani's Pridemate
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
+[T8 主1] 敌方 异能结算: Soul Warden
+[T8 主1] 生命变化: 敌方 29 -> 30 (+1) [来自 Soul Warden]
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 主1] 敌方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T8 主1] 敌方 异能结算: Essence Channeler
+[T8 主1] 指示物: Essence Channeler +1 指示物#1
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 生命变化: 敌方 30 -> 31 (+1) [来自 Ajani Resolute]
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 主1] 敌方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T8 主1] 敌方 异能结算: Essence Channeler
+[T8 主1] 指示物: Essence Channeler +1 指示物#1
+[T8 战斗伤害] 伤害: Essence Channeler 对 我方 cureall 造成 9 点伤害
+[T8 战斗伤害] 生命变化: 我方 32 -> 23 (-9) [来自 Essence Channeler]
+[T8 结束] 敌方 异能结算: Ocelot Pride
+[T8 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T8 结束] 我方 异能结算: Soul Warden
+[T8 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T8 结束] 敌方 异能结算: Soul Warden
+[T8 结束] 生命变化: 敌方 31 -> 32 (+1) [来自 Soul Warden]
+[T8 结束] 敌方 异能结算: Ajani Resolute
+[T8 结束] 指示物: Ajani Resolute +1 忠诚
+[T8 结束] 敌方 异能结算: Ajani's Pridemate
+[T8 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T8 结束] 敌方 异能结算: Essence Channeler
+[T8 结束] 指示物: Essence Channeler +1 指示物#1
+[T8 结束] 敌方 异能结算: Soul Warden
+[T8 结束] 生命变化: 敌方 32 -> 33 (+1) [来自 Soul Warden]
+[T8 结束] 敌方 异能结算: Ajani Resolute
+[T8 结束] 指示物: Ajani Resolute +1 忠诚
+[T8 结束] 敌方 异能结算: Ajani's Pridemate
+[T8 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T8 结束] 敌方 异能结算: Essence Channeler
+[T8 结束] 指示物: Essence Channeler +1 指示物#1
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Plains
+[T9 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Artemis 获胜 (Concede) | 总回合(半回合): 9 ===

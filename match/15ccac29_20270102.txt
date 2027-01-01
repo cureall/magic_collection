@@ -1,0 +1,155 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 15ccac29-c746-4177-8312-c5ce086c35b9
+开始时间 : 2027-1-1T21:30:31
+结束时间 : 2027-1-1T21:36:50
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Louis.Vuitton
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=10, 敌方=3 -> 我方先手 | 我方调度次数: 0
+我方起手 : Ajani Resolute, Ajani Resolute, Gala Greeters, Skrelv, Defector Mite, Razorverge Thicket, Hushwood Verge, Plains
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Razorverge Thicket
+[T1 主1] 我方 施放: Skrelv, Defector Mite
+[T1 主1] 我方 结算进场: Skrelv, Defector Mite
+
+--- Turn 2 [敌方 Louis.Vuitton] ---
+[T2 主1] 敌方 下地: Dreamroot Cascade
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Soul Warden
+[T3 主1] 我方 下地: Plains
+[T3 主1] 我方 施放: Gala Greeters
+[T3 主1] 我方 结算进场: Gala Greeters
+[T3 战斗伤害] 伤害: Skrelv, Defector Mite 对 敌方 Louis.Vuitton 造成 1 点伤害
+[T3 战斗伤害] 指示物: 敌方 Louis.Vuitton +1 指示物#3
+[T3 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Skrelv, Defector Mite]
+
+--- Turn 4 [敌方 Louis.Vuitton] ---
+[T4 主1] 敌方 下地: Breeding Pool
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Reprieve
+[T5 主1] 我方 下地: Hushwood Verge
+[T5 主1] 我方 施放: Ajani Resolute
+[T5 主1] 我方 结算进场: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +2 忠诚
+[T5 主1] 我方 施放: Soul Warden
+[T5 主1] 我方 结算进场: Soul Warden
+[T5 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T5 主1] 我方 异能结算: Gala Greeters
+[T5 主1] 生命变化: 我方 20 -> 22 (+2) [来自 Gala Greeters]
+[T5 主1] 我方 异能结算: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +1 忠诚
+[T5 主1] 我方 异能结算: Ajani Resolute
+[T5 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Ajani Resolute]
+[T5 主1] 我方 异能结算: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +1 忠诚
+[T5 战斗伤害] 伤害: Gala Greeters 对 敌方 Louis.Vuitton 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Gala Greeters]
+
+--- Turn 6 [敌方 Louis.Vuitton] ---
+[T6 主1] 敌方 下地: Dreamroot Cascade
+[T6 主1] 敌方 施放: Teferi's Tutelage
+[T6 主1] 敌方 结算进场: Teferi's Tutelage
+[T6 主1] 敌方 异能结算: Teferi's Tutelage
+[T6 主1] 敌方 弃牌: Sphinx's Tutelage [来自 Teferi's Tutelage]
+[T6 主1] 敌方 异能结算: Teferi's Tutelage
+[T6 主1] 我方 磨牌: Patriar's Humiliation [来自 Teferi's Tutelage]
+[T6 主1] 我方 磨牌: Voice of Resurgence [来自 Teferi's Tutelage]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Branchloft Pathway // Boulderloft Pathway
+[T7 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T7 主1] 指示物: Ajani Resolute -4 忠诚
+[T7 主1] 我方 的 Ajani Resolute 忠诚归零进坟场
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T7 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T7 主1] 我方 异能结算: Gala Greeters
+[T7 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
+[T7 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T7 主1] 我方 施放: Ajani Resolute
+[T7 主1] 我方 结算进场: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +2 忠诚
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Ajani Resolute]
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +1 忠诚
+[T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
+[T7 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T7 战斗伤害] 伤害: Gala Greeters 对 敌方 Louis.Vuitton 造成 1 点伤害
+[T7 战斗伤害] 伤害: Soul Warden 对 敌方 Louis.Vuitton 造成 1 点伤害
+[T7 战斗伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Gala Greeters]
+
+--- Turn 8 [敌方 Louis.Vuitton] ---
+[T8 抓牌] 敌方 异能结算: Teferi's Tutelage
+[T8 抓牌] 我方 磨牌: Mirrex [来自 Teferi's Tutelage]
+[T8 抓牌] 我方 磨牌: Voice of Resurgence [来自 Teferi's Tutelage]
+[T8 主1] 敌方 下地: Boseiju, Who Endures
+[T8 主1] 敌方 施放: Sphinx's Tutelage
+[T8 主1] 我方 施放: Reprieve
+[T8 主1] 敌方 的 Sphinx's Tutelage 从堆叠回到手牌 [来自 Reprieve]
+[T8 主1] 我方 抓牌: Brushland [来自 Reprieve]
+[T8 主1] 我方 结算进坟场: Reprieve
+[T8 主1] 展示卡牌 (敌方): [Sphinx's Tutelage]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Razorverge Thicket
+[T9 主1] 我方 下地: Razorverge Thicket
+[T9 主1] 我方 异能结算: Ajani Resolute
+[T9 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Ajani Resolute]
+[T9 主1] 我方 异能结算: Ajani Resolute
+[T9 主1] 指示物: Ajani Resolute +1 忠诚
+[T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
+[T9 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T9 战斗伤害] 伤害: Gala Greeters 对 敌方 Louis.Vuitton 造成 1 点伤害
+[T9 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 5/5] 对 敌方 Louis.Vuitton 造成 5 点伤害
+[T9 战斗伤害] 生命变化: 敌方 16 -> 10 (-6) [来自 Gala Greeters]
+[T9 结束] 敌方 施放: Opt
+[T9 结束] 未知 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Opt]
+[T9 结束] 敌方 结算进坟场: Opt
+[T9 结束] 敌方 异能结算: Teferi's Tutelage
+[T9 结束] 我方 磨牌: Plains [来自 Teferi's Tutelage]
+[T9 结束] 我方 磨牌: Sheltered by Ghosts [来自 Teferi's Tutelage]
+
+--- Turn 10 [敌方 Louis.Vuitton] ---
+[T10 抓牌] 敌方 异能结算: Teferi's Tutelage
+[T10 抓牌] 我方 磨牌: Ajani Resolute [来自 Teferi's Tutelage]
+[T10 抓牌] 我方 磨牌: Altar of the Brood [来自 Teferi's Tutelage]
+[T10 主1] 敌方 下地: Botanical Sanctum
+[T10 主1] 敌方 施放: Teferi's Tutelage
+[T10 主1] 敌方 结算进场: Teferi's Tutelage
+[T10 主1] 敌方 异能结算: Teferi's Tutelage
+[T10 主1] 敌方 弃牌: Dreamroot Cascade [来自 Teferi's Tutelage]
+[T10 主1] 敌方 异能结算: Teferi's Tutelage
+[T10 主1] 我方 磨牌: Duty Beyond Death [来自 Teferi's Tutelage]
+[T10 主1] 我方 磨牌: Plains [来自 Teferi's Tutelage]
+[T10 主1] 敌方 异能结算: Teferi's Tutelage
+[T10 主1] 我方 磨牌: Essence Channeler [来自 Teferi's Tutelage]
+[T10 主1] 我方 磨牌: Patriar's Humiliation [来自 Teferi's Tutelage]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Mirrex
+[T11 主1] 我方 下地: Mirrex
+[T11 主1] 我方 异能结算: Mirrex
+[T11 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T11 主1] 我方 施放选项: 模式选择 (ability#60590)
+[T11 主1] 我方 异能结算: Gala Greeters
+[T11 主1] 指示物: Gala Greeters +1 指示物#1
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
+[T11 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
+[T11 主1] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T11 主1] 指示物: Ajani Resolute -4 忠诚
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 11 ===

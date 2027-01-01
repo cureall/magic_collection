@@ -1,0 +1,225 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
+开始时间 : 2027-1-1T22:24:02
+结束时间 : 2027-1-1T22:31:30
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Dauthi
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=9, 敌方=10 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Razorverge Thicket, Patriar's Humiliation, Delney, Streetwise Lookout, Razorverge Thicket, Ocelot Pride, Prismatic Vista, Ajani Resolute
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Dauthi] ---
+[T1 主1] 敌方 下地: Den of the Bugbear
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Soul Warden
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Ocelot Pride
+[T2 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 3 [敌方 Dauthi] ---
+[T3 主1] 敌方 下地: Snow-Covered Mountain
+[T3 主1] 敌方 施放: Battle Cry Goblin
+[T3 主1] 敌方 结算进场: Battle Cry Goblin
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Hushwood Verge
+[T4 主1] 我方 下地: Razorverge Thicket
+[T4 主1] 我方 施放: Soul Warden
+[T4 主1] 我方 结算进场: Soul Warden
+[T4 主1] 我方 施放: Patriar's Humiliation
+[T4 主1] 伤害: Patriar's Humiliation 对 Battle Cry Goblin 造成 2 点伤害
+[T4 主1] 我方 结算进坟场: Patriar's Humiliation
+[T4 主1] 敌方 的 Battle Cry Goblin 致命伤害死亡进坟场
+[T4 先攻伤害] 伤害: Ocelot Pride 对 敌方 Dauthi 造成 1 点伤害
+[T4 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T4 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Ocelot Pride
+[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T4 结束] 我方 异能结算: Soul Warden
+[T4 结束] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+
+--- Turn 5 [敌方 Dauthi] ---
+[T5 主1] 敌方 施放: Invasion of Tarkir // Defiant Thundermaw
+[T5 主1] 敌方 结算进场: Invasion of Tarkir // Defiant Thundermaw
+[T5 主1] 指示物: Invasion of Tarkir // Defiant Thundermaw +5 指示物#174
+[T5 主1] 敌方 异能结算: Invasion of Tarkir // Defiant Thundermaw
+[T5 主1] 伤害: Invasion of Tarkir // Defiant Thundermaw 对 Ocelot Pride 造成 2 点伤害
+[T5 主1] 我方 的 Ocelot Pride 致命伤害死亡进坟场
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Reprieve
+[T6 主1] 我方 下地: Hushwood Verge
+[T6 主1] 我方 施放: Delney, Streetwise Lookout
+[T6 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T6 战斗伤害] 伤害: Soul Warden 对 敌方 Dauthi 造成 1 点伤害
+[T6 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Dauthi 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 敌方 19 -> 17 (-2) [来自 Soul Warden]
+
+--- Turn 7 [敌方 Dauthi] ---
+[T7 主1] 敌方 下地: Snow-Covered Mountain
+[T7 主1] 敌方 施放: Howlsquad Heavy
+[T7 主1] 敌方 结算进场: Howlsquad Heavy
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T7 主1] 我方 异能结算: Soul Warden
+[T7 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
+[T7 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T7 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Howlsquad Heavy]
+[T7 战斗开始] 我方 异能结算: Soul Warden
+[T7 战斗开始] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T7 战斗开始] 我方 异能结算: Soul Warden
+[T7 战斗开始] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T7 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Delney, Streetwise Lookout 造成 1 点伤害
+[T7 战斗伤害] 伤害: Delney, Streetwise Lookout 对 Token [R, 生物, Goblin, 1/1] 造成 2 点伤害
+[T7 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Altar of the Brood
+[T8 主1] 我方 施放: Altar of the Brood
+[T8 主1] 我方 结算进场: Altar of the Brood
+[T8 主1] 我方 下地: Prismatic Vista
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Goblin Warchief [来自 Altar of the Brood]
+[T8 主1] 我方 牺牲: Prismatic Vista
+[T8 主1] 生命变化: 我方 28 -> 27 (-1) [来自 Prismatic Vista]
+[T8 主1] 我方 异能结算: Prismatic Vista
+[T8 主1] 我方 Plains: 牌库 -> 战场 (Put) [来自 Prismatic Vista]
+[T8 主1] 我方 洗牌库 [来自 Prismatic Vista]
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Snow-Covered Mountain [来自 Altar of the Brood]
+
+--- Turn 9 [敌方 Dauthi] ---
+[T9 主1] 敌方 下地: Snow-Covered Mountain
+[T9 主1] 敌方 施放: Hobgoblin Bandit Lord
+[T9 主1] 我方 施放: Reprieve
+[T9 主1] 敌方 的 Hobgoblin Bandit Lord 从堆叠回到手牌 [来自 Reprieve]
+[T9 主1] 我方 抓牌: Plains [来自 Reprieve]
+[T9 主1] 我方 结算进坟场: Reprieve
+[T9 主1] 展示卡牌 (敌方): [Hobgoblin Bandit Lord]
+[T9 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T9 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Howlsquad Heavy]
+[T9 战斗开始] 我方 异能结算: Soul Warden
+[T9 战斗开始] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
+[T9 战斗开始] 我方 异能结算: Soul Warden
+[T9 战斗开始] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
+[T9 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Delney, Streetwise Lookout 造成 1 点伤害
+[T9 战斗伤害] 伤害: Delney, Streetwise Lookout 对 Token [R, 生物, Goblin, 1/1] 造成 2 点伤害
+[T9 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Enduring Innocence
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Castle Embereth [来自 Altar of the Brood]
+[T10 主1] 我方 施放: Ajani Resolute
+[T10 主1] 我方 结算进场: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +2 忠诚
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Snow-Covered Mountain [来自 Altar of the Brood]
+[T10 主1] 我方 施放: Enduring Innocence
+[T10 主1] 我方 结算进场: Enduring Innocence
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Thundering Rebuke [来自 Altar of the Brood]
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Soul Warden
+[T10 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+
+--- Turn 11 [敌方 Dauthi] ---
+[T11 主1] 敌方 下地: Fire Nation Palace
+[T11 主1] 敌方 施放: Hobgoblin Bandit Lord
+[T11 主1] 敌方 结算进场: Hobgoblin Bandit Lord
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 33 -> 34 (+1) [来自 Soul Warden]
+[T11 主1] 敌方 异能结算: Hobgoblin Bandit Lord
+[T11 主1] 伤害: Hobgoblin Bandit Lord 对 Soul Warden 造成 1 点伤害
+[T11 主1] 我方 的 Soul Warden 致命伤害死亡进坟场
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
+[T11 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T11 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
+[T11 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 Token [W, 生物, Cat, 1/1] 造成 2 点伤害
+[T11 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Token [R, 生物, Goblin, 2/2] 造成 1 点伤害
+[T11 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Plains
+[T12 主1] 指示物: Ajani Resolute -4 忠诚
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Snow-Covered Mountain [来自 Altar of the Brood]
+[T12 主1] 我方 异能结算: Enduring Innocence
+[T12 主1] 我方 抓牌: Plains [来自 Enduring Innocence]
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Tundra Fumarole [来自 Altar of the Brood]
+
+--- Turn 13 [敌方 Dauthi] ---
+[T13 主1] 敌方 下地: Snow-Covered Mountain
+[T13 主1] 敌方 施放: Rundvelt Hordemaster
+[T13 主1] 敌方 结算进场: Rundvelt Hordemaster
+[T13 主1] 敌方 施放: Krenko, Mob Boss
+[T13 主1] 敌方 结算进场: Krenko, Mob Boss
+[T13 主1] 敌方 异能结算: Krenko, Mob Boss
+[T13 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 3/3] [来自 Krenko, Mob Boss]
+[T13 战斗开始] 敌方 异能结算: Howlsquad Heavy
+[T13 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 3/3] [来自 Howlsquad Heavy]
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 指示物: Ajani Resolute -3 忠诚
+[T13 战斗伤害] 我方 的 Ajani Resolute 忠诚归零进坟场
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Way of the Mentor
+[T14 主1] 我方 下地: Plains
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Goblin Warchief [来自 Altar of the Brood]
+[T14 主1] 我方 施放: Way of the Mentor
+[T14 主1] 我方 结算进场: Way of the Mentor
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Squee, Dubious Monarch [来自 Altar of the Brood]
+[T14 主1] 我方 异能结算: Way of the Mentor
+[T14 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T14 主1] 我方 异能结算: Altar of the Brood
+[T14 主1] 敌方 磨牌: Krenko, Mob Boss [来自 Altar of the Brood]
+[T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T14 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T14 主1] 我方 抓牌: Duty Beyond Death [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+
+--- Turn 15 [敌方 Dauthi] ---
+[T15 主1] 敌方 施放: Muxus, Goblin Grandee
+[T15 主1] 敌方 结算进场: Muxus, Goblin Grandee
+[T15 主1] 敌方 异能结算: Muxus, Goblin Grandee
+[T15 主1] 敌方 Pashalik Mons: 牌库 -> 战场 (Put) [来自 Muxus, Goblin Grandee]
+[T15 主1] 敌方 Moria Marauder: 牌库 -> 战场 (Put) [来自 Muxus, Goblin Grandee]
+[T15 主1] 敌方 Hobgoblin Bandit Lord: 牌库 -> 战场 (Put) [来自 Muxus, Goblin Grandee]
+[T15 主1] 敌方 洗牌库 [来自 Muxus, Goblin Grandee]
+[T15 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Dauthi 获胜 (Concede) | 总回合(半回合): 15 ===
