@@ -6,7 +6,7 @@ Match ID : a9fa7f6e-1239-47e8-86ca-dbb8d2573b0f
 对阵双方 : 敌方 Artemis  vs  我方 cureall
 我的套牌 : 2-token his VF
 掷骰先后 : 敌方=7, 我方=13 -> 我方先手 | 我方调度次数: 1
-我方起手 : Patriar's Humiliation, Razorverge Thicket, Enduring Innocence, Duty Beyond Death, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Prismatic Vista, Haliya, Guided by Light
+我方起手 : Patriar's Humiliation, Razorverge Thicket, Enduring Innocence, Duty Beyond Death, Ajani Resolute, Prismatic Vista, Haliya, Guided by Light
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌
@@ -127,25 +127,25 @@ Match ID : a9fa7f6e-1239-47e8-86ca-dbb8d2573b0f
 [T7 结束] 我方 异能结算: Haliya, Guided by Light
 
 --- Turn 8 [敌方 Artemis] ---
-[T8 主1] 敌方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T8 主1] 敌方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T8 主1] 敌方 施放: Ajani Resolute
+[T8 主1] 敌方 结算进场: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +2 忠诚
 [T8 主1] 敌方 施放: Ajani's Pridemate
 [T8 主1] 敌方 结算进场: Ajani's Pridemate
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
 [T8 主1] 敌方 异能结算: Soul Warden
 [T8 主1] 生命变化: 敌方 29 -> 30 (+1) [来自 Soul Warden]
-[T8 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
 [T8 主1] 敌方 异能结算: Ajani's Pridemate
 [T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 敌方 异能结算: Essence Channeler
 [T8 主1] 指示物: Essence Channeler +1 指示物#1
-[T8 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T8 主1] 生命变化: 敌方 30 -> 31 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
-[T8 主1] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 生命变化: 敌方 30 -> 31 (+1) [来自 Ajani Resolute]
+[T8 主1] 敌方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
 [T8 主1] 敌方 异能结算: Ajani's Pridemate
 [T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 敌方 异能结算: Essence Channeler
@@ -160,16 +160,16 @@ Match ID : a9fa7f6e-1239-47e8-86ca-dbb8d2573b0f
 [T8 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T8 结束] 敌方 异能结算: Soul Warden
 [T8 结束] 生命变化: 敌方 31 -> 32 (+1) [来自 Soul Warden]
-[T8 结束] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T8 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T8 结束] 敌方 异能结算: Ajani Resolute
+[T8 结束] 指示物: Ajani Resolute +1 忠诚
 [T8 结束] 敌方 异能结算: Ajani's Pridemate
 [T8 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 结束] 敌方 异能结算: Essence Channeler
 [T8 结束] 指示物: Essence Channeler +1 指示物#1
 [T8 结束] 敌方 异能结算: Soul Warden
 [T8 结束] 生命变化: 敌方 32 -> 33 (+1) [来自 Soul Warden]
-[T8 结束] 敌方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
-[T8 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T8 结束] 敌方 异能结算: Ajani Resolute
+[T8 结束] 指示物: Ajani Resolute +1 忠诚
 [T8 结束] 敌方 异能结算: Ajani's Pridemate
 [T8 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 结束] 敌方 异能结算: Essence Channeler

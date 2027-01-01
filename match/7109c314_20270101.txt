@@ -6,8 +6,8 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 对阵双方 : 我方 cureall  vs  敌方 Éric
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=20, 敌方=2 -> 我方先手 | 我方调度次数: 0
-我方起手 : Duty Beyond Death, Unknown#106453 [W, 结界], Prismatic Vista, Ocelot Pride, Duty Beyond Death, Soul Warden, Forest
-我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方起手 : Duty Beyond Death, Way of the Mentor, Prismatic Vista, Ocelot Pride, Duty Beyond Death, Soul Warden, Forest
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -45,10 +45,10 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 --- Turn 5 [我方 cureall] ---
 [T5 抓牌] 我方 抓牌: Patriar's Humiliation
 [T5 主1] 我方 下地: Forest
-[T5 主1] 我方 施放: Unknown#106453 [W, 结界]
-[T5 主1] 我方 结算进场: Unknown#106453 [W, 结界]
-[T5 主1] 我方 异能结算: Unknown#106453 [W, 结界]
-[T5 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T5 主1] 我方 施放: Way of the Mentor
+[T5 主1] 我方 结算进场: Way of the Mentor
+[T5 主1] 我方 异能结算: Way of the Mentor
+[T5 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
 [T5 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
 [T5 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
 [T5 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
@@ -63,7 +63,7 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 [T6 主1] 敌方 结算进场: Deep-Cavern Bat
 [T6 主1] 我方 异能结算: Soul Warden
 [T6 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
-[T6 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T6 主1] 我方 异能结算: Way of the Mentor
 [T6 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 [T6 主1] 敌方 异能结算: Deep-Cavern Bat
 [T6 主1] 我方 的 Ocelot Pride 从手牌被放逐 [来自 Deep-Cavern Bat]
@@ -80,7 +80,7 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 [T7 主1] 我方 结算进场: Ocelot Pride
 [T7 主1] 我方 异能结算: Soul Warden
 [T7 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
-[T7 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 主1] 我方 异能结算: Way of the Mentor
 [T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
 [T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
 [T7 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
@@ -92,11 +92,11 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 [T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T7 结束] 我方 异能结算: Soul Warden
 [T7 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
-[T7 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 结束] 我方 异能结算: Way of the Mentor
 [T7 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
 [T7 结束] 我方 异能结算: Soul Warden
 [T7 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
-[T7 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T7 结束] 我方 异能结算: Way of the Mentor
 [T7 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 
 --- Turn 8 [敌方 Éric] ---
@@ -120,7 +120,7 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 [T9 先攻伤害] 伤害: Ocelot Pride 对 敌方 Éric 造成 2 点伤害
 [T9 先攻伤害] 生命变化: 我方 25 -> 27 (+2) [来自 Ocelot Pride]
 [T9 先攻伤害] 生命变化: 敌方 15 -> 13 (-2) [来自 Ocelot Pride]
-[T9 先攻伤害] 我方 异能结算: Unknown#106453 [W, 结界]
+[T9 先攻伤害] 我方 异能结算: Way of the Mentor
 [T9 先攻伤害] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
 [T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 Éric 造成 2 点伤害
 [T9 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 敌方 Éric 造成 2 点伤害
@@ -139,7 +139,7 @@ Match ID : 7109c314-bc4e-4d34-b1f5-42a925e65cf0
 [T10 主1] 敌方 结算进场: Bloodletter of Aclazotz
 
 --- Turn 11 [我方 cureall] ---
-[T11 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T11 抓牌] 我方 抓牌: Ajani Resolute
 
 ============================================================
 === 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 11 ===

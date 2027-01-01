@@ -7,7 +7,7 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 我的套牌 : 2-token his VF
 掷骰先后 : 敌方=12, 我方=8 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Essence Channeler, Duty Beyond Death, Patriar's Humiliation, Plains, Voice of Resurgence, Brushland, Ocelot Pride
-我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -41,7 +41,7 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T5 战斗伤害] 生命变化: 我方 19 -> 18 (-1) [来自 Lizard Blades]
 
 --- Turn 6 [我方 cureall] ---
-[T6 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T6 抓牌] 我方 抓牌: Way of the Mentor
 [T6 主1] 我方 施放: Voice of Resurgence
 [T6 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
 [T6 主1] 生命变化: 我方 18 -> 17 (-1) [来自 Brushland]
@@ -136,10 +136,10 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Prismatic Vista
-[T12 主1] 我方 施放: Unknown#106453 [W, 结界]
-[T12 主1] 我方 结算进场: Unknown#106453 [W, 结界]
-[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
-[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T12 主1] 我方 施放: Way of the Mentor
+[T12 主1] 我方 结算进场: Way of the Mentor
+[T12 主1] 我方 异能结算: Way of the Mentor
+[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
 [T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
 [T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
 [T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
@@ -159,7 +159,7 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T14 主1] 我方 结算进场: Haliya, Guided by Light
 [T14 主1] 我方 异能结算: Haliya, Guided by Light
 [T14 主1] 生命变化: 我方 5 -> 6 (+1) [来自 Haliya, Guided by Light]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 [T14 主1] 我方 施放: Gala Greeters
 [T14 主1] 我方 结算进场: Gala Greeters
@@ -169,23 +169,23 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T14 主1] 我方 的 Gala Greeters 致命伤害死亡进坟场
 [T14 主1] 我方 异能结算: Haliya, Guided by Light
 [T14 主1] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
 [T14 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
-[T14 主1] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T14 主1] 我方 抓牌: Ajani Resolute [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
 [T14 结束] 我方 异能结算: Ocelot Pride
 [T14 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 生命变化: 我方 7 -> 8 (+1) [来自 Haliya, Guided by Light]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 生命变化: 我方 8 -> 9 (+1) [来自 Haliya, Guided by Light]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
-[T14 结束] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Haliya, Guided by Light]
+[T14 结束] 我方 抓牌: Ajani Resolute [来自 Haliya, Guided by Light]
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
 
@@ -195,16 +195,16 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 
 --- Turn 16 [我方 cureall] ---
 [T16 抓牌] 我方 抓牌: Belladonna Took
-[T16 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T16 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
-[T16 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T16 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T16 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
-[T16 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T16 主1] 我方 施放: Ajani Resolute
+[T16 主1] 我方 结算进场: Ajani Resolute
+[T16 主1] 指示物: Ajani Resolute +2 忠诚
+[T16 主1] 我方 异能结算: Ajani Resolute
+[T16 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Ajani Resolute]
+[T16 主1] 我方 异能结算: Ajani Resolute
+[T16 主1] 指示物: Ajani Resolute +1 忠诚
+[T16 主1] 我方 异能结算: Way of the Mentor
 [T16 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T16 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T16 主1] 指示物: Ajani Resolute +1 忠诚
 [T16 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
 [T16 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
 [T16 主1] 我方 抓牌: Hushwood Verge [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
@@ -220,11 +220,11 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T16 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T16 结束] 我方 异能结算: Belladonna Took
 [T16 结束] 生命变化: 我方 1 -> 2 (+1) [来自 Belladonna Took]
-[T16 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T16 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
-[T16 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T16 结束] 我方 异能结算: Ajani Resolute
+[T16 结束] 指示物: Ajani Resolute +1 忠诚
+[T16 结束] 我方 异能结算: Way of the Mentor
 [T16 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
-[T16 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T16 结束] 指示物: Ajani Resolute +1 忠诚
 [T16 结束] 我方 异能结算: Belladonna Took
 [T16 结束] 我方 抓牌: Plains [来自 Belladonna Took]
 
@@ -239,35 +239,35 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T18 主1] 我方 结算进场: Haliya, Guided by Light
 [T18 主1] 我方 异能结算: Haliya, Guided by Light
 [T18 主1] 生命变化: 我方 2 -> 3 (+1) [来自 Haliya, Guided by Light]
-[T18 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
-[T18 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 我方 异能结算: Way of the Mentor
 [T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] -4 忠诚
-[T18 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T18 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]]
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 指示物: Ajani Resolute -4 忠诚
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T18 主1] 我方 异能结算: Haliya, Guided by Light
 [T18 主1] 生命变化: 我方 3 -> 4 (+1) [来自 Haliya, Guided by Light]
-[T18 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
 [T18 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T18 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
-[T18 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 主1] 我方 异能结算: Way of the Mentor
 [T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
 [T18 主1] 我方 异能结算: Belladonna Took
 [T18 主1] 生命变化: 我方 4 -> 5 (+1) [来自 Belladonna Took]
-[T18 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T18 主1] 我方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
 [T18 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T18 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
-[T18 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 主1] 我方 异能结算: Way of the Mentor
 [T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
-[T18 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
 [T18 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
 [T18 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
-[T18 主1] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T18 主1] 我方 抓牌: Ajani Resolute [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
 [T18 战斗伤害] 伤害: Token [WG, 生物, Elemental, 13/13] 对 Delighted Halfling 造成 8 点伤害
 [T18 战斗伤害] 伤害: Token [WG, 生物, Elemental, 13/13] 对 Ouroboroid 造成 5 点伤害
 [T18 战斗伤害] 伤害: Delighted Halfling 对 Token [WG, 生物, Elemental, 13/13] 造成 7 点伤害
@@ -280,37 +280,37 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T18 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T18 结束] 我方 异能结算: Haliya, Guided by Light
 [T18 结束] 生命变化: 我方 5 -> 6 (+1) [来自 Haliya, Guided by Light]
-[T18 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
-[T18 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 结束] 我方 异能结算: Way of the Mentor
 [T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Haliya, Guided by Light
 [T18 结束] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
-[T18 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
-[T18 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 结束] 我方 异能结算: Way of the Mentor
 [T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚12] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Haliya, Guided by Light
 [T18 结束] 生命变化: 我方 7 -> 8 (+1) [来自 Haliya, Guided by Light]
-[T18 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13]
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13] +1 忠诚
+[T18 结束] 我方 异能结算: Ajani Resolute
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T18 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
 [T18 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
-[T18 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T18 结束] 我方 异能结算: Way of the Mentor
 [T18 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
-[T18 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚14] +1 忠诚
+[T18 结束] 指示物: Ajani Resolute +1 忠诚
 [T18 结束] 我方 异能结算: Belladonna Took
 [T18 结束] 我方 抓牌: Haliya, Guided by Light [来自 Belladonna Took]
 [T18 结束] 我方 异能结算: Belladonna Took
@@ -344,15 +344,15 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T20 主1] 我方 结算进场: Soul Warden
 [T20 主1] 我方 异能结算: Haliya, Guided by Light
 [T20 主1] 生命变化: 我方 8 -> 9 (+1) [来自 Haliya, Guided by Light]
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚15]
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚15] +1 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
-[T20 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T20 主1] 我方 异能结算: Way of the Mentor
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚16] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] -3 忠诚
 [T20 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚3]
 [T20 主1] 我方 抓牌: Ocelot Pride [来自 Token [U, 鹏洛客, Jace, 忠诚3]]
@@ -364,52 +364,52 @@ Match ID : e1cf9404-0965-454b-b3a0-3188aa6cdfef
 [T20 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
 [T20 主1] 生命变化: 我方 10 -> 9 (-1) [来自 Brushland]
 [T20 主1] 敌方 结算进坟场: Hidetsugu's Second Rite
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚17]
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚17] +1 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
-[T20 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T20 主1] 我方 异能结算: Way of the Mentor
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚18] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Haliya, Guided by Light
 [T20 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Haliya, Guided by Light]
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚19]
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚19] +1 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
-[T20 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T20 主1] 我方 异能结算: Way of the Mentor
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚20] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 施放: Voice of Resurgence
 [T20 主1] 我方 结算进场: Voice of Resurgence
 [T20 主1] 我方 异能结算: Soul Warden
 [T20 主1] 生命变化: 我方 10 -> 11 (+1) [来自 Soul Warden]
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚21]
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚21] +1 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 12/12] +1 指示物#1
-[T20 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T20 主1] 我方 异能结算: Way of the Mentor
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚22] +1 忠诚
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Haliya, Guided by Light
 [T20 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Haliya, Guided by Light]
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚23]
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚23] +1 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
 [T20 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 13/13]
 [T20 主1] 指示物: Token [W, 生物, Cat Soldier, 13/13] +1 指示物#1
-[T20 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T20 主1] 我方 异能结算: Way of the Mentor
 [T20 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚24] +1 忠诚
-[T20 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚14] -10 忠诚
-[T20 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚14]
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 指示物: Ajani Resolute -10 忠诚
+[T20 主1] 我方 异能结算: Ajani Resolute
 [T20 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 15/15] 对 Brash Taunter 造成 15 点伤害
 [T20 战斗伤害] 伤害: Token [WG, 生物, Elemental, 21/21] 对 Ouroboroid 造成 21 点伤害
 [T20 战斗伤害] 伤害: Brash Taunter 对 Token [W, 生物, Cat Soldier, 15/15] 造成 1 点伤害

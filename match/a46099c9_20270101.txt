@@ -6,7 +6,7 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 对阵双方 : 我方 cureall  vs  敌方 Dauthi
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=9, 敌方=10 -> 敌方先手 | 我方调度次数: 0
-我方起手 : Razorverge Thicket, Patriar's Humiliation, Delney, Streetwise Lookout, Razorverge Thicket, Ocelot Pride, Prismatic Vista, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+我方起手 : Razorverge Thicket, Patriar's Humiliation, Delney, Streetwise Lookout, Razorverge Thicket, Ocelot Pride, Prismatic Vista, Ajani Resolute
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -118,9 +118,9 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 [T10 主1] 我方 下地: Plains
 [T10 主1] 我方 异能结算: Altar of the Brood
 [T10 主1] 敌方 磨牌: Castle Embereth [来自 Altar of the Brood]
-[T10 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T10 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T10 主1] 我方 施放: Ajani Resolute
+[T10 主1] 我方 结算进场: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +2 忠诚
 [T10 主1] 我方 异能结算: Altar of the Brood
 [T10 主1] 敌方 磨牌: Snow-Covered Mountain [来自 Altar of the Brood]
 [T10 主1] 我方 施放: Enduring Innocence
@@ -129,16 +129,16 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 [T10 主1] 敌方 磨牌: Thundering Rebuke [来自 Altar of the Brood]
 [T10 主1] 我方 异能结算: Soul Warden
 [T10 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 [T10 主1] 我方 异能结算: Soul Warden
 [T10 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T10 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 11 [敌方 Dauthi] ---
 [T11 主1] 敌方 下地: Fire Nation Palace
@@ -146,15 +146,15 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 [T11 主1] 敌方 结算进场: Hobgoblin Bandit Lord
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 33 -> 34 (+1) [来自 Soul Warden]
 [T11 主1] 敌方 异能结算: Hobgoblin Bandit Lord
 [T11 主1] 伤害: Hobgoblin Bandit Lord 对 Soul Warden 造成 1 点伤害
 [T11 主1] 我方 的 Soul Warden 致命伤害死亡进坟场
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 战斗开始] 敌方 异能结算: Howlsquad Heavy
 [T11 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 2/2] [来自 Howlsquad Heavy]
 [T11 战斗伤害] 伤害: Token [R, 生物, Goblin, 2/2] 对 Token [W, 生物, Cat, 1/1] 造成 2 点伤害
@@ -163,9 +163,9 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Plains
-[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] -4 忠诚
-[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T12 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T12 主1] 指示物: Ajani Resolute -4 忠诚
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T12 主1] 我方 异能结算: Altar of the Brood
 [T12 主1] 敌方 磨牌: Snow-Covered Mountain [来自 Altar of the Brood]
 [T12 主1] 我方 异能结算: Enduring Innocence
@@ -184,26 +184,26 @@ Match ID : a46099c9-eddb-42b9-8ccd-9f059d12c25a
 [T13 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 3/3] [来自 Krenko, Mob Boss]
 [T13 战斗开始] 敌方 异能结算: Howlsquad Heavy
 [T13 战斗开始] 敌方 派出衍生物: Token [R, 生物, Goblin, 3/3] [来自 Howlsquad Heavy]
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 3 点伤害
-[T13 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -3 忠诚
-[T13 战斗伤害] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 伤害: Token [R, 生物, Goblin, 3/3] 对 Ajani Resolute 造成 3 点伤害
+[T13 战斗伤害] 指示物: Ajani Resolute -3 忠诚
+[T13 战斗伤害] 我方 的 Ajani Resolute 忠诚归零进坟场
 
 --- Turn 14 [我方 cureall] ---
-[T14 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T14 抓牌] 我方 抓牌: Way of the Mentor
 [T14 主1] 我方 下地: Plains
 [T14 主1] 我方 异能结算: Altar of the Brood
 [T14 主1] 敌方 磨牌: Goblin Warchief [来自 Altar of the Brood]
-[T14 主1] 我方 施放: Unknown#106453 [W, 结界]
-[T14 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T14 主1] 我方 施放: Way of the Mentor
+[T14 主1] 我方 结算进场: Way of the Mentor
 [T14 主1] 我方 异能结算: Altar of the Brood
 [T14 主1] 敌方 磨牌: Squee, Dubious Monarch [来自 Altar of the Brood]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
-[T14 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T14 主1] 我方 异能结算: Way of the Mentor
+[T14 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
 [T14 主1] 我方 异能结算: Altar of the Brood
 [T14 主1] 敌方 磨牌: Krenko, Mob Boss [来自 Altar of the Brood]
