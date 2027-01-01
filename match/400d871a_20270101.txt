@@ -1,0 +1,201 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
+开始时间 : 2027-1-1T21:44:41
+结束时间 : 2027-1-1T21:52:40
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 カタッツ
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=5, 敌方=7 -> 敌方先手 | 我方调度次数: 1
+我方起手 : Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Razorverge Thicket, Thraben Charm, Forest, Patriar's Humiliation, Patriar's Humiliation, Altar of the Brood
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定调度 (重抓)
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 カタッツ] ---
+[T1 主1] 敌方 下地: Creosote Heath
+[T1 主1] 敌方 异能结算: Creosote Heath
+[T1 主1] 伤害: Creosote Heath 对 我方 cureall 造成 1 点伤害
+[T1 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Creosote Heath]
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Branchloft Pathway // Boulderloft Pathway
+[T2 主1] 我方 下地: Razorverge Thicket
+
+--- Turn 3 [敌方 カタッツ] ---
+[T3 主1] 敌方 下地: Hashep Oasis
+[T3 主1] 敌方 施放: Aftermath Analyst
+[T3 主1] 敌方 结算进场: Aftermath Analyst
+[T3 主1] 敌方 异能结算: Aftermath Analyst
+[T3 主1] 敌方 磨牌: Shefet Dunes [来自 Aftermath Analyst]
+[T3 主1] 敌方 磨牌: Mirage Mesa [来自 Aftermath Analyst]
+[T3 主1] 敌方 磨牌: Mountain [来自 Aftermath Analyst]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Altar of the Brood
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Voice of Resurgence
+[T4 主1] 我方 结算进场: Voice of Resurgence
+
+--- Turn 5 [敌方 カタッツ] ---
+[T5 主1] 敌方 下地: Shefet Dunes
+[T5 主1] 敌方 施放: Sandcloud Harbinger
+[T5 主1] 敌方 结算进场: Sandcloud Harbinger
+[T5 主1] 敌方 异能结算: Sandcloud Harbinger
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Duty Beyond Death
+[T6 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T6 主1] 我方 施放: Altar of the Brood
+[T6 主1] 我方 结算进场: Altar of the Brood
+[T6 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T6 主1] 我方 异能结算: Altar of the Brood
+[T6 主1] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+
+--- Turn 7 [敌方 カタッツ] ---
+[T7 战斗伤害] 伤害: Sandcloud Harbinger 对 Voice of Resurgence 造成 2 点伤害
+[T7 战斗伤害] 伤害: Voice of Resurgence 对 Sandcloud Harbinger 造成 2 点伤害
+[T7 战斗伤害] 我方 的 Voice of Resurgence 致命伤害死亡进坟场
+[T7 战斗伤害] 我方 异能结算: Voice of Resurgence
+[T7 战斗伤害] 我方 派出衍生物: Token [WG, 生物, Elemental, 1/1] [来自 Voice of Resurgence]
+[T7 战斗伤害] 我方 异能结算: Altar of the Brood
+[T7 战斗伤害] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+[T7 主2] 敌方 下地: Creosote Heath
+[T7 主2] 敌方 异能结算: Creosote Heath
+[T7 主2] 伤害: Creosote Heath 对 我方 cureall 造成 1 点伤害
+[T7 主2] 生命变化: 我方 20 -> 19 (-1) [来自 Creosote Heath]
+[T7 主2] 敌方 异能结算: Sandcloud Harbinger
+[T7 主2] 生命变化: 敌方 20 -> 23 (+3) [来自 Sandcloud Harbinger]
+[T7 主2] 敌方 施放: Arboreal Grazer
+[T7 主2] 敌方 结算进场: Arboreal Grazer
+[T7 主2] 敌方 异能结算: Arboreal Grazer
+[T7 主2] 敌方 Bristling Backwoods: 手牌 -> 战场 (Put) [来自 Arboreal Grazer]
+[T7 主2] 敌方 异能结算: Bristling Backwoods
+[T7 主2] 伤害: Bristling Backwoods 对 我方 cureall 造成 1 点伤害
+[T7 主2] 生命变化: 我方 19 -> 18 (-1) [来自 Bristling Backwoods]
+[T7 主2] 敌方 施放: Get Lost
+[T7 主2] 生命变化: 敌方 23 -> 22 (-1) [来自 Shefet Dunes]
+[T7 主2] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 被消灭进坟场 [来自 Get Lost]
+[T7 主2] 敌方 结算进坟场: Get Lost
+[T7 主2] 我方 派出衍生物: Token [神器, Map] [来自 Get Lost]
+[T7 主2] 我方 异能结算: Altar of the Brood
+[T7 主2] 敌方 磨牌: Shefet Dunes [来自 Altar of the Brood]
+[T7 主2] 我方 异能结算: Altar of the Brood
+[T7 主2] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T8 主1] 我方 下地: Forest
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Unknown#106762 [G, 法术] [来自 Altar of the Brood]
+[T8 主1] 我方 施放: Skrelv, Defector Mite
+[T8 主1] 我方 结算进场: Skrelv, Defector Mite
+[T8 主1] 我方 异能结算: Altar of the Brood
+[T8 主1] 敌方 磨牌: Icetill Explorer [来自 Altar of the Brood]
+[T8 主1] 我方 牺牲: Token [神器, Map]
+[T8 主1] 我方 异能结算: Token [神器, Map]
+
+--- Turn 9 [敌方 カタッツ] ---
+[T9 主1] 敌方 施放: Yuma, Proud Protector
+[T9 主1] 敌方 结算进场: Yuma, Proud Protector
+[T9 主1] 敌方 异能结算: Yuma, Proud Protector
+[T9 主1] 敌方 牺牲: Creosote Heath [来自 Yuma, Proud Protector]
+[T9 主1] 敌方 异能结算: Yuma, Proud Protector
+[T9 主1] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
+[T9 主1] 敌方 下地: Abraded Bluffs
+[T9 主1] 敌方 异能结算: Abraded Bluffs
+[T9 主1] 伤害: Abraded Bluffs 对 我方 cureall 造成 1 点伤害
+[T9 主1] 生命变化: 我方 18 -> 17 (-1) [来自 Abraded Bluffs]
+[T9 主1] 敌方 异能结算: Sandcloud Harbinger
+[T9 主1] 生命变化: 敌方 22 -> 25 (+3) [来自 Sandcloud Harbinger]
+[T9 主1] 敌方 施放: Aftermath Analyst
+[T9 主1] 生命变化: 敌方 25 -> 24 (-1) [来自 Hashep Oasis]
+[T9 主1] 敌方 结算进场: Aftermath Analyst
+[T9 主1] 敌方 异能结算: Aftermath Analyst
+[T9 主1] 敌方 磨牌: Sabotender [来自 Aftermath Analyst]
+[T9 主1] 敌方 磨牌: Arboreal Grazer [来自 Aftermath Analyst]
+[T9 主1] 敌方 磨牌: Erode [来自 Aftermath Analyst]
+[T9 战斗伤害] 伤害: Sandcloud Harbinger 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 生命变化: 我方 17 -> 15 (-2) [来自 Sandcloud Harbinger]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Unknown#95332 [地, Desert]
+[T10 主1] 我方 下地: Unknown#95332 [地, Desert]
+[T10 主1] 敌方 异能结算: Sandcloud Harbinger
+[T10 主1] 我方 抓牌: Duty Beyond Death [来自 Sandcloud Harbinger]
+[T10 主1] 生命变化: 敌方 24 -> 27 (+3) [来自 Sandcloud Harbinger]
+[T10 主1] 我方 异能结算: Unknown#95332 [地, Desert]
+[T10 主1] 伤害: Unknown#95332 [地, Desert] 对 敌方 カタッツ 造成 1 点伤害
+[T10 主1] 生命变化: 敌方 27 -> 26 (-1) [来自 Unknown#95332 [地, Desert]]
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Unknown#97070 [地, Desert] [来自 Altar of the Brood]
+[T10 主1] 敌方 异能结算: Yuma, Proud Protector
+[T10 主1] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
+[T10 主1] 我方 施放: Delney, Streetwise Lookout
+[T10 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T10 主1] 我方 异能结算: Altar of the Brood
+[T10 主1] 敌方 磨牌: Forest [来自 Altar of the Brood]
+
+--- Turn 11 [敌方 カタッツ] ---
+[T11 主1] 敌方 下地: Abraded Bluffs
+[T11 主1] 敌方 异能结算: Abraded Bluffs
+[T11 主1] 伤害: Abraded Bluffs 对 我方 cureall 造成 1 点伤害
+[T11 主1] 生命变化: 我方 15 -> 14 (-1) [来自 Abraded Bluffs]
+[T11 主1] 敌方 异能结算: Sandcloud Harbinger
+[T11 主1] 生命变化: 敌方 26 -> 29 (+3) [来自 Sandcloud Harbinger]
+[T11 主1] 敌方 施放: Sabotender
+[T11 主1] 敌方 结算进场: Sabotender
+[T11 主1] 敌方 施放: Explore
+[T11 主1] 敌方 结算进坟场: Explore
+[T11 宣告攻击] 敌方 异能结算: Yuma, Proud Protector
+[T11 宣告攻击] 敌方 牺牲: Shefet Dunes [来自 Yuma, Proud Protector]
+[T11 宣告攻击] 我方 施放: Duty Beyond Death
+[T11 宣告攻击] 我方 牺牲: Skrelv, Defector Mite [来自 Duty Beyond Death]
+[T11 宣告攻击] 指示物: Token [WG, 生物, Elemental, 3/3] +1 指示物#1
+[T11 宣告攻击] 指示物: Delney, Streetwise Lookout +1 指示物#1
+[T11 宣告攻击] 我方 结算进坟场: Duty Beyond Death
+[T11 宣告攻击] 敌方 异能结算: Yuma, Proud Protector
+[T11 宣告攻击] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
+[T11 战斗伤害] 伤害: Yuma, Proud Protector 对 Token [WG, 生物, Elemental, 3/3] 造成 3 点伤害
+[T11 战斗伤害] 伤害: Yuma, Proud Protector 对 Delney, Streetwise Lookout 造成 3 点伤害
+[T11 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 Yuma, Proud Protector 造成 3 点伤害
+[T11 战斗伤害] 伤害: Delney, Streetwise Lookout 对 Yuma, Proud Protector 造成 3 点伤害
+[T11 战斗伤害] 伤害: Token [G, 生物, Plant Warrior, 4/2] 对 我方 cureall 造成 4 点伤害
+[T11 战斗伤害] 伤害: Token [G, 生物, Plant Warrior, 4/2] 对 我方 cureall 造成 4 点伤害
+[T11 战斗伤害] 敌方 的 Yuma, Proud Protector 致命伤害死亡进坟场
+[T11 战斗伤害] 生命变化: 我方 14 -> 6 (-8) [来自 Token [G, 生物, Plant Warrior, 4/2]]
+[T11 主2] 敌方 下地: Bristling Backwoods
+[T11 主2] 敌方 异能结算: Bristling Backwoods
+[T11 主2] 伤害: Bristling Backwoods 对 我方 cureall 造成 1 点伤害
+[T11 主2] 生命变化: 我方 6 -> 5 (-1) [来自 Bristling Backwoods]
+[T11 主2] 敌方 异能结算: Sabotender
+[T11 主2] 伤害: Sabotender 对 我方 cureall 造成 1 点伤害
+[T11 主2] 生命变化: 我方 5 -> 4 (-1) [来自 Sabotender]
+[T11 主2] 敌方 异能结算: Sandcloud Harbinger
+[T11 主2] 生命变化: 敌方 29 -> 32 (+3) [来自 Sandcloud Harbinger]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Brushland
+[T12 主1] 我方 下地: Unknown#95332 [地, Desert]
+[T12 主1] 敌方 异能结算: Sandcloud Harbinger
+[T12 主1] 我方 抓牌: Brushland [来自 Sandcloud Harbinger]
+[T12 主1] 生命变化: 敌方 32 -> 35 (+3) [来自 Sandcloud Harbinger]
+[T12 主1] 我方 异能结算: Unknown#95332 [地, Desert]
+[T12 主1] 伤害: Unknown#95332 [地, Desert] 对 敌方 カタッツ 造成 1 点伤害
+[T12 主1] 生命变化: 敌方 35 -> 34 (-1) [来自 Unknown#95332 [地, Desert]]
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Abrade [来自 Altar of the Brood]
+[T12 主1] 我方 牺牲: Token [神器, Map]
+[T12 主1] 我方 异能结算: Token [神器, Map]
+[T12 主1] 指示物: Token [WG, 生物, Elemental, 4/4] +1 指示物#1
+[T12 主1] 我方 Soul Warden: 牌库 -> 坟场 (Put) [来自 Token [神器, Map]]
+[T12 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 カタッツ 获胜 (Concede) | 总回合(半回合): 12 ===

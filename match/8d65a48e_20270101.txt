@@ -1,0 +1,231 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 8d65a48e-9966-4bfd-8ed0-d33a24798409
+开始时间 : 2027-1-1T21:36:51
+结束时间 : 2027-1-1T21:44:40
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 敌方 teresa  vs  我方 cureall
+我的套牌 : 2-token his VF
+掷骰先后 : 敌方=18, 我方=7 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Patriar's Humiliation, Soul Warden, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Belladonna Took, Haliya, Guided by Light, Razorverge Thicket, Plains
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 teresa] ---
+[T1 主1] 敌方 下地: Eclipsed Realms
+[T1 主1] 敌方 施放: Mist-Cloaked Herald
+[T1 主1] 敌方 结算进场: Mist-Cloaked Herald
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Brushland
+[T2 主1] 我方 下地: Razorverge Thicket
+[T2 主1] 我方 施放: Soul Warden
+[T2 主1] 我方 结算进场: Soul Warden
+
+--- Turn 3 [敌方 teresa] ---
+[T3 主1] 敌方 下地: Plains
+[T3 主1] 敌方 施放: Silvergill Mentor
+[T3 主1] 展示卡牌 (敌方): [Silvergill Mentor]
+[T3 主1] 敌方 结算进场: Silvergill Mentor
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
+[T3 主1] 敌方 异能结算: Silvergill Mentor
+[T3 主1] 敌方 派出衍生物: Token [WU, 生物, Merfolk, 1/1] [来自 Silvergill Mentor]
+[T3 主1] 我方 异能结算: Soul Warden
+[T3 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T3 战斗伤害] 伤害: Mist-Cloaked Herald 对 我方 cureall 造成 1 点伤害
+[T3 战斗伤害] 生命变化: 我方 22 -> 21 (-1) [来自 Mist-Cloaked Herald]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Essence Channeler
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Essence Channeler
+[T4 主1] 我方 结算进场: Essence Channeler
+[T4 主1] 我方 异能结算: Soul Warden
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
+[T4 主1] 我方 异能结算: Essence Channeler
+[T4 主1] 指示物: Essence Channeler +1 指示物#1
+
+--- Turn 5 [敌方 teresa] ---
+[T5 主1] 敌方 下地: Hallowed Fountain
+[T5 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T5 主1] 敌方 施放: Harbinger of the Seas
+[T5 主1] 敌方 结算进场: Harbinger of the Seas
+[T5 主1] 我方 异能结算: Soul Warden
+[T5 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T5 主1] 我方 异能结算: Essence Channeler
+[T5 主1] 指示物: Essence Channeler +1 指示物#1
+[T5 战斗伤害] 伤害: Mist-Cloaked Herald 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 23 -> 22 (-1) [来自 Mist-Cloaked Herald]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T6 主1] 我方 下地: Brushland
+[T6 主1] 我方 施放: Patriar's Humiliation
+[T6 主1] 伤害: Patriar's Humiliation 对 Harbinger of the Seas 造成 2 点伤害
+[T6 主1] 我方 结算进坟场: Patriar's Humiliation
+[T6 主1] 敌方 的 Harbinger of the Seas 致命伤害死亡进坟场
+[T6 主1] 我方 施放: Haliya, Guided by Light
+[T6 主1] 我方 结算进场: Haliya, Guided by Light
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
+[T6 主1] 我方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
+[T6 主1] 我方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
+[T6 主1] 生命变化: 我方 24 -> 23 (-1) [来自 Brushland]
+[T6 主1] 我方 施放: Skrelv, Defector Mite
+[T6 主1] 我方 结算进场: Skrelv, Defector Mite
+[T6 主1] 我方 异能结算: Soul Warden
+[T6 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
+[T6 主1] 我方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 主1] 我方 异能结算: Haliya, Guided by Light
+[T6 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Haliya, Guided by Light]
+[T6 主1] 我方 异能结算: Essence Channeler
+[T6 主1] 指示物: Essence Channeler +1 指示物#1
+[T6 战斗伤害] 伤害: Essence Channeler 对 敌方 teresa 造成 8 点伤害
+[T6 战斗伤害] 生命变化: 敌方 18 -> 10 (-8) [来自 Essence Channeler]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 抓牌: Gala Greeters [来自 Haliya, Guided by Light]
+[T6 结束] 我方 异能结算: Haliya, Guided by Light
+[T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 7 [敌方 teresa] ---
+[T7 主1] 敌方 施放: Ossification
+[T7 主1] 敌方 结算进场: Ossification
+[T7 主1] 贴附: Ossification -> Plains
+[T7 主1] 敌方 异能结算: Ossification
+[T7 主1] 我方 的 Essence Channeler 从战场被放逐 [来自 Ossification]
+[T7 战斗伤害] 伤害: Mist-Cloaked Herald 对 我方 cureall 造成 1 点伤害
+[T7 战斗伤害] 生命变化: 我方 25 -> 24 (-1) [来自 Mist-Cloaked Herald]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Gala Greeters
+[T8 主1] 我方 结算进场: Gala Greeters
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
+[T8 主1] 我方 施放: Belladonna Took
+[T8 主1] 我方 结算进场: Belladonna Took
+[T8 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T8 主1] 我方 异能结算: Gala Greeters
+[T8 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T8 主1] 我方 异能结算: Belladonna Took
+[T8 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Belladonna Took]
+[T8 主1] 我方 异能结算: Soul Warden
+[T8 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+
+--- Turn 9 [敌方 teresa] ---
+[T9 战斗伤害] 伤害: Mist-Cloaked Herald 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 生命变化: 我方 27 -> 26 (-1) [来自 Mist-Cloaked Herald]
+[T9 主2] 敌方 施放: Chart a Course
+[T9 主2] 敌方 结算进坟场: Chart a Course
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T10 主1] 我方 施放: Unknown#106453 [W, 结界]
+[T10 主1] 我方 结算进场: Unknown#106453 [W, 结界]
+[T10 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T10 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T10 主1] 我方 异能结算: Belladonna Took
+[T10 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Belladonna Took]
+[T10 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] -3 忠诚
+[T10 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚3]
+[T10 主1] 我方 抓牌: Altar of the Brood [来自 Token [U, 鹏洛客, Jace, 忠诚3]]
+[T10 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 我方 牺牲: Token [神器, Treasure]
+[T10 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T10 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+
+--- Turn 11 [敌方 teresa] ---
+[T11 主1] 敌方 施放: Unable to Scream
+[T11 主1] 生命变化: 我方 28 -> 26 (-2) [来自 Skrelv, Defector Mite]
+[T11 主1] 敌方 施放: Vodalian Hexcatcher
+[T11 主1] 敌方 结算进场: Vodalian Hexcatcher
+[T11 主1] 敌方 结算进场: Vodalian Hexcatcher
+[T11 主1] 我方 异能结算: Soul Warden
+[T11 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
+[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T11 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T11 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T11 主1] 我方 异能结算: Skrelv, Defector Mite
+[T11 主1] 敌方 Unable to Scream: 堆叠 -> 坟场 (nil)
+[T11 战斗伤害] 伤害: Mist-Cloaked Herald 对 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] 造成 2 点伤害
+[T11 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] -2 忠诚
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Skrelv, Defector Mite
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
+[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
+[T12 主1] 我方 抓牌: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 施放: Haliya, Guided by Light
+[T12 主1] 我方 结算进场: Haliya, Guided by Light
+[T12 主1] 我方 施放选项: 模式选择 (ability#149495)
+[T12 主1] 我方 异能结算: Gala Greeters
+[T12 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T12 主1] 我方 异能结算: Belladonna Took
+[T12 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Belladonna Took]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T12 主1] 我方 异能结算: Soul Warden
+[T12 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚12] +1 忠诚
+[T12 主1] 我方 施放: Altar of the Brood
+[T12 主1] 我方 结算进场: Altar of the Brood
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13]
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13] +1 忠诚
+[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚14] +1 忠诚
+[T12 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] -4 忠诚
+[T12 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10]
+[T12 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10]]
+[T12 主1] 我方 施放选项: 模式选择 (ability#58847)
+[T12 主1] 我方 异能结算: Altar of the Brood
+[T12 主1] 敌方 磨牌: Merrow Reejerey [来自 Altar of the Brood]
+[T12 主1] 我方 异能结算: Gala Greeters
+[T12 主1] 生命变化: 我方 32 -> 34 (+2) [来自 Gala Greeters]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 12 ===

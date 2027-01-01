@@ -1,0 +1,140 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : be4acefb-17dd-46c6-b2c9-71d40cc13237
+开始时间 : 2027-1-1T21:20:10
+结束时间 : 2027-1-1T21:30:30
+赛制模式 : Historic/Ranked/BO1 (Event: Historic_Ladder)
+对阵双方 : 我方 cureall  vs  敌方 ColdAcidBurn
+我的套牌 : 2-token his VF
+掷骰先后 : 我方=20, 敌方=7 -> 我方先手 | 我方调度次数: 0
+我方起手 : Altar of the Brood, Ocelot Pride, Plains, Razorverge Thicket, Altar of the Brood, Enduring Innocence, Thraben Charm
+我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [我方 cureall] ---
+[T1 主1] 我方 下地: Razorverge Thicket
+[T1 主1] 我方 施放: Ocelot Pride
+[T1 主1] 我方 结算进场: Ocelot Pride
+
+--- Turn 2 [敌方 ColdAcidBurn] ---
+[T2 主1] 敌方 下地: Plains
+[T2 主1] 敌方 施放: Selfless Savior
+[T2 主1] 敌方 结算进场: Selfless Savior
+
+--- Turn 3 [我方 cureall] ---
+[T3 抓牌] 我方 抓牌: Plains
+[T3 主1] 我方 下地: Plains
+[T3 主1] 我方 施放: Altar of the Brood
+[T3 主1] 我方 结算进场: Altar of the Brood
+[T3 主1] 我方 施放: Altar of the Brood
+[T3 主1] 我方 结算进场: Altar of the Brood
+[T3 主1] 我方 异能结算: Altar of the Brood
+[T3 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T3 先攻伤害] 伤害: Ocelot Pride 对 敌方 ColdAcidBurn 造成 1 点伤害
+[T3 先攻伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Ocelot Pride]
+[T3 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Ocelot Pride
+[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 异能结算: Altar of the Brood
+[T3 结束] 敌方 磨牌: Inspiring Overseer [来自 Altar of the Brood]
+[T3 结束] 我方 异能结算: Altar of the Brood
+[T3 结束] 敌方 磨牌: Luminarch Aspirant [来自 Altar of the Brood]
+
+--- Turn 4 [敌方 ColdAcidBurn] ---
+[T4 主1] 敌方 下地: Plains
+[T4 主1] 敌方 施放: Thalia, Guardian of Thraben
+[T4 主1] 敌方 结算进场: Thalia, Guardian of Thraben
+
+--- Turn 5 [我方 cureall] ---
+[T5 抓牌] 我方 抓牌: Boseiju, Who Endures
+[T5 主1] 我方 下地: Plains
+[T5 主1] 我方 异能结算: Altar of the Brood
+[T5 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T5 主1] 我方 异能结算: Altar of the Brood
+[T5 主1] 敌方 磨牌: Adeline, Resplendent Cathar [来自 Altar of the Brood]
+
+--- Turn 6 [敌方 ColdAcidBurn] ---
+[T6 主1] 敌方 下地: Plains
+[T6 主1] 敌方 施放: Elite Spellbinder
+[T6 主1] 敌方 结算进场: Elite Spellbinder
+[T6 主1] 敌方 异能结算: Elite Spellbinder
+[T6 主1] 我方 的 Thraben Charm 从手牌被放逐 [来自 Elite Spellbinder]
+
+--- Turn 7 [我方 cureall] ---
+[T7 抓牌] 我方 抓牌: Delney, Streetwise Lookout
+[T7 主1] 我方 下地: Boseiju, Who Endures
+[T7 主1] 我方 异能结算: Altar of the Brood
+[T7 主1] 敌方 磨牌: Thalia's Lieutenant [来自 Altar of the Brood]
+[T7 主1] 我方 异能结算: Altar of the Brood
+[T7 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T7 主1] 我方 施放: Enduring Innocence
+[T7 主1] 我方 结算进场: Enduring Innocence
+[T7 主1] 我方 异能结算: Altar of the Brood
+[T7 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T7 主1] 我方 异能结算: Altar of the Brood
+[T7 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+
+--- Turn 8 [敌方 ColdAcidBurn] ---
+[T8 主1] 敌方 下地: Plains
+[T8 主1] 敌方 施放: Brutal Cathar // Moonrage Brute
+[T8 主1] 敌方 结算进场: Brutal Cathar // Moonrage Brute
+[T8 主1] 敌方 异能结算: Brutal Cathar // Moonrage Brute
+[T8 主1] 我方 的 Enduring Innocence 从战场被放逐 [来自 Brutal Cathar // Moonrage Brute]
+[T8 主1] 敌方 施放: Selfless Savior
+[T8 主1] 敌方 结算进场: Selfless Savior
+[T8 战斗伤害] 伤害: Elite Spellbinder 对 我方 cureall 造成 3 点伤害
+[T8 战斗伤害] 生命变化: 我方 21 -> 18 (-3) [来自 Elite Spellbinder]
+
+--- Turn 9 [我方 cureall] ---
+[T9 抓牌] 我方 抓牌: Brushland
+[T9 主1] 我方 下地: Brushland
+[T9 主1] 我方 异能结算: Altar of the Brood
+[T9 主1] 敌方 磨牌: Adeline, Resplendent Cathar [来自 Altar of the Brood]
+[T9 主1] 我方 异能结算: Altar of the Brood
+[T9 主1] 敌方 磨牌: Dauntless Bodyguard [来自 Altar of the Brood]
+[T9 主1] 我方 施放: Delney, Streetwise Lookout
+[T9 主1] 我方 结算进场: Delney, Streetwise Lookout
+[T9 主1] 我方 异能结算: Altar of the Brood
+[T9 主1] 敌方 磨牌: Elite Spellbinder [来自 Altar of the Brood]
+[T9 主1] 我方 异能结算: Altar of the Brood
+[T9 主1] 敌方 磨牌: Thalia's Lieutenant [来自 Altar of the Brood]
+
+--- Turn 10 [敌方 ColdAcidBurn] ---
+[T10 主1] 敌方 下地: Plains
+[T10 主1] 敌方 施放: Skyclave Apparition
+[T10 主1] 敌方 结算进场: Skyclave Apparition
+[T10 主1] 敌方 异能结算: Skyclave Apparition
+[T10 主1] 我方 的 Delney, Streetwise Lookout 从战场被放逐 [来自 Skyclave Apparition]
+[T10 战斗伤害] 伤害: Elite Spellbinder 对 我方 cureall 造成 3 点伤害
+[T10 战斗伤害] 伤害: Brutal Cathar // Moonrage Brute 对 我方 cureall 造成 2 点伤害
+[T10 战斗伤害] 生命变化: 我方 18 -> 13 (-5) [来自 Elite Spellbinder]
+
+--- Turn 11 [我方 cureall] ---
+[T11 抓牌] 我方 抓牌: Patriar's Humiliation
+[T11 主1] 我方 施放: Patriar's Humiliation
+[T11 主1] 敌方 牺牲: Selfless Savior
+[T11 主1] 敌方 异能结算: Selfless Savior
+[T11 主1] 伤害: Patriar's Humiliation 对 Thalia, Guardian of Thraben 造成 2 点伤害
+[T11 主1] 我方 结算进坟场: Patriar's Humiliation
+[T11 主1] 敌方 的 Thalia, Guardian of Thraben 致命伤害死亡进坟场
+
+--- Turn 12 [敌方 ColdAcidBurn] ---
+[T12 主1] 敌方 施放: Unknown#108082 [W, 生物, Human Knight, 3/4]
+[T12 主1] 敌方 结算进场: Unknown#108082 [W, 生物, Human Knight, 3/4]
+[T12 战斗伤害] 伤害: Brutal Cathar // Moonrage Brute 对 Token [W, 生物, Cat, 1/1] 造成 2 点伤害
+[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Brutal Cathar // Moonrage Brute 造成 1 点伤害
+[T12 战斗伤害] 伤害: Elite Spellbinder 对 我方 cureall 造成 3 点伤害
+[T12 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T12 战斗伤害] 生命变化: 我方 13 -> 10 (-3) [来自 Elite Spellbinder]
+
+--- Turn 13 [我方 cureall] ---
+[T13 抓牌] 我方 抓牌: Plains
+[T13 主1] 我方 下地: Plains
+[T13 主1] 我方 异能结算: Altar of the Brood
+[T13 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T13 主1] 我方 异能结算: Altar of the Brood
+[T13 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
+[T13 宣告攻击] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 ColdAcidBurn 获胜 (Concede) | 总回合(半回合): 13 ===
