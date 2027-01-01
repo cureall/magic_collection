@@ -7,7 +7,7 @@ Match ID : 79ee4502-d252-4733-9976-12a7e383d46e
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=11, 敌方=15 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Soul Warden, Belladonna Took, Soul Warden, Plains, Reprieve, Haliya, Guided by Light, Overgrown Farmland
-我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -53,7 +53,7 @@ Match ID : 79ee4502-d252-4733-9976-12a7e383d46e
 [T5 战斗伤害] 生命变化: 我方 24 -> 23 (-1) [来自 Bishop of Wings]
 
 --- Turn 6 [我方 cureall] ---
-[T6 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 抓牌] 我方 抓牌: Ajani Resolute
 [T6 主1] 我方 施放: Belladonna Took
 [T6 主1] 我方 结算进场: Belladonna Took
 [T6 主1] 我方 异能结算: Soul Warden
@@ -122,23 +122,23 @@ Match ID : 79ee4502-d252-4733-9976-12a7e383d46e
 --- Turn 10 [我方 cureall] ---
 [T10 抓牌] 我方 抓牌: Razorverge Thicket
 [T10 主1] 我方 下地: Razorverge Thicket
-[T10 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T10 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T10 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T10 主1] 我方 施放: Ajani Resolute
+[T10 主1] 我方 结算进场: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +2 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 [T10 主1] 我方 施放: Soul Warden
 [T10 主1] 我方 结算进场: Soul Warden
 [T10 主1] 我方 异能结算: Soul Warden
 [T10 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 [T10 主1] 我方 异能结算: Soul Warden
 [T10 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 11 [敌方 haeger von hagen] ---
 [T11 主1] 生命变化: 敌方 44 -> 43 (-1) [来自 Mana Confluence]
@@ -146,32 +146,32 @@ Match ID : 79ee4502-d252-4733-9976-12a7e383d46e
 [T11 主1] 敌方 结算进场: Leonardo, Cutting Edge
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 敌方 施放: Authority of the Consuls
 [T11 主1] 敌方 结算进场: Authority of the Consuls
 [T11 主1] 敌方 施放: Righteous Valkyrie
 [T11 主1] 敌方 结算进场: Righteous Valkyrie
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 敌方 异能结算: Bishop of Wings
 [T11 主1] 生命变化: 敌方 43 -> 47 (+4) [来自 Bishop of Wings]
 [T11 主1] 敌方 异能结算: Leonardo, Cutting Edge

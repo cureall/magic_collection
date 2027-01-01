@@ -6,7 +6,7 @@ Match ID : ba516b30-63a8-423d-9cc5-1e8a1b520cf1
 对阵双方 : 我方 cureall  vs  敌方 Architector
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=5, 敌方=11 -> 敌方先手 | 我方调度次数: 1
-我方起手 : Brushland, Mirrex, Delney, Streetwise Lookout, Patriar's Humiliation, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Plains, Duty Beyond Death
+我方起手 : Brushland, Mirrex, Delney, Streetwise Lookout, Patriar's Humiliation, Ajani Resolute, Plains, Duty Beyond Death
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌

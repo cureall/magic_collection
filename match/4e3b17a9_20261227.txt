@@ -6,8 +6,8 @@ Match ID : 4e3b17a9-c9ce-4f05-a64d-1954e5a9fe39
 对阵双方 : 敌方 metalslime  vs  我方 cureall
 我的套牌 : 2-token his VF
 掷骰先后 : 敌方=15, 我方=14 -> 敌方先手 | 我方调度次数: 1
-我方起手 : Plains, Erode, Mirrex, Unknown#106453 [W, 结界], Unknown#106453 [W, 结界], Plains, Patriar's Humiliation
-我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方起手 : Plains, Erode, Mirrex, Way of the Mentor, Way of the Mentor, Plains, Patriar's Humiliation
+我方牌表 : (60张) 4x Ajani Resolute, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌

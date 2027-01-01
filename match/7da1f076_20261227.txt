@@ -6,8 +6,8 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 对阵双方 : 我方 cureall  vs  敌方 Powermatrix74
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=14, 敌方=8 -> 我方先手 | 我方调度次数: 0
-我方起手 : Skrelv, Defector Mite, Mirrex, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Voice of Resurgence, Plains, Enduring Innocence, Soul Warden
-我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方起手 : Skrelv, Defector Mite, Mirrex, Ajani Resolute, Voice of Resurgence, Plains, Enduring Innocence, Soul Warden
+我方牌表 : (60张) 4x Ajani Resolute, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -19,7 +19,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 --- Turn 2 [敌方 Powermatrix74] ---
 [T2 主1] 敌方 下地: Swamp
 [T2 主1] 敌方 施放: Thoughtseize
-[T2 主1] 我方 弃牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Thoughtseize]
+[T2 主1] 我方 弃牌: Ajani Resolute [来自 Thoughtseize]
 [T2 主1] 敌方 结算进坟场: Thoughtseize
 [T2 主1] 生命变化: 敌方 20 -> 18 (-2) [来自 Thoughtseize]
 
@@ -416,13 +416,13 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T26 主1] 我方 弃牌: Plains [来自 Liliana of the Veil]
 
 --- Turn 27 [我方 cureall] ---
-[T27 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T27 抓牌] 我方 抓牌: Way of the Mentor
 [T27 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T27 抓牌] 生命变化: 我方 23 -> 21 (-2) [来自 Sheoldred, the Apocalypse]
-[T27 主1] 我方 施放: Unknown#106453 [W, 结界]
-[T27 主1] 我方 结算进场: Unknown#106453 [W, 结界]
-[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
-[T27 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T27 主1] 我方 施放: Way of the Mentor
+[T27 主1] 我方 结算进场: Way of the Mentor
+[T27 主1] 我方 异能结算: Way of the Mentor
+[T27 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
 [T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
 [T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
 [T27 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
@@ -435,13 +435,13 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T27 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
 [T27 主1] 我方 异能结算: Essence Channeler
 [T27 主1] 指示物: Essence Channeler +1 指示物#1
-[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 我方 异能结算: Way of the Mentor
 [T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 [T27 主1] 我方 异能结算: Soul Warden
 [T27 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
 [T27 主1] 我方 异能结算: Essence Channeler
 [T27 主1] 指示物: Essence Channeler +1 指示物#1
-[T27 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 主1] 我方 异能结算: Way of the Mentor
 [T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
 [T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
 [T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
@@ -472,25 +472,25 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T27 结束] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
-[T27 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 结束] 我方 异能结算: Way of the Mentor
 [T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
-[T27 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 结束] 我方 异能结算: Way of the Mentor
 [T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
-[T27 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 结束] 我方 异能结算: Way of the Mentor
 [T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
-[T27 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T27 结束] 我方 异能结算: Way of the Mentor
 [T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
 
 --- Turn 28 [敌方 Powermatrix74] ---
@@ -499,57 +499,57 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T28 主1] 敌方 下地: Swamp
 
 --- Turn 29 [我方 cureall] ---
-[T29 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T29 抓牌] 我方 抓牌: Ajani Resolute
 [T29 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T29 抓牌] 生命变化: 我方 25 -> 23 (-2) [来自 Sheoldred, the Apocalypse]
-[T29 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T29 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T29 主1] 我方 施放: Ajani Resolute
+[T29 主1] 我方 结算进场: Ajani Resolute
+[T29 主1] 指示物: Ajani Resolute +2 忠诚
 [T29 主1] 我方 异能结算: Mirrex
 [T29 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
-[T29 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T29 主1] 我方 异能结算: Ajani Resolute
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
-[T29 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 主1] 我方 异能结算: Way of the Mentor
 [T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] +1 忠诚
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
-[T29 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T29 主1] 我方 异能结算: Ajani Resolute
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
-[T29 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 主1] 我方 异能结算: Way of the Mentor
 [T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] -4 忠诚
-[T29 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T29 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
+[T29 主1] 指示物: Ajani Resolute -4 忠诚
+[T29 主1] 我方 异能结算: Ajani Resolute
+[T29 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
-[T29 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T29 主1] 我方 异能结算: Ajani Resolute
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T29 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
-[T29 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 主1] 我方 异能结算: Way of the Mentor
 [T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
-[T29 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T29 主1] 我方 异能结算: Ajani Resolute
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T29 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
-[T29 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 主1] 我方 异能结算: Way of the Mentor
 [T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
-[T29 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] -3 忠诚
 [T29 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚9]
 [T29 主1] 我方 抓牌: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚9]]
@@ -581,116 +581,116 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T29 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚11] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚12] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚13] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚14] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚15]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚15] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚16] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚17]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚17] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚18] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚19]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚19] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚20] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
-[T29 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚21]
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚21] +1 忠诚
+[T29 结束] 我方 异能结算: Ajani Resolute
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
 [T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
 [T29 结束] 指示物: Token [W, 生物, Cat Soldier, 12/12] +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
-[T29 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T29 结束] 我方 异能结算: Way of the Mentor
 [T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
-[T29 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚22] +1 忠诚
+[T29 结束] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 30 [敌方 Powermatrix74] ---
 [T30 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T30 抓牌] 生命变化: 敌方 35 -> 37 (+2) [来自 Sheoldred, the Apocalypse]
 [T30 主1] 敌方 施放: Invoke Despair
 [T30 主1] 我方 牺牲: Token [W, 生物, Cat, 1/1] [来自 Invoke Despair]
-[T30 主1] 我方 牺牲: Unknown#106453 [W, 结界] [来自 Invoke Despair]
-[T30 主1] 我方 牺牲: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Invoke Despair]
+[T30 主1] 我方 牺牲: Way of the Mentor [来自 Invoke Despair]
+[T30 主1] 我方 牺牲: Ajani Resolute [来自 Invoke Despair]
 [T30 主1] 敌方 结算进坟场: Invoke Despair
 [T30 主1] 敌方 异能结算: The Meathook Massacre
 [T30 主1] 生命变化: 敌方 37 -> 38 (+1) [来自 The Meathook Massacre]

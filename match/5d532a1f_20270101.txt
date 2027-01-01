@@ -45,7 +45,7 @@ Match ID : 5d532a1f-bc55-4b5d-b1d4-45a9eada8792
 [T5 战斗伤害] 生命变化: 我方 20 -> 18 (-2) [来自 Llanowar Visionary]
 
 --- Turn 6 [我方 cureall] ---
-[T6 抓牌] 我方 抓牌: Unknown#106453 [W, 结界]
+[T6 抓牌] 我方 抓牌: Way of the Mentor
 [T6 主1] 我方 下地: Brushland
 [T6 主1] 我方 施放: Ocelot Pride
 [T6 主1] 我方 结算进场: Ocelot Pride

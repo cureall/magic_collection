@@ -7,7 +7,7 @@ Match ID : 11ff76e5-9a8e-45e1-9a61-2de731b01ec6
 我的套牌 : 2-token his VF
 掷骰先后 : 敌方=14, 我方=5 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Soul Warden, Soul Warden, Plains, Erode, Ocelot Pride, Voice of Resurgence, Mirrex
-我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -151,7 +151,7 @@ Match ID : 11ff76e5-9a8e-45e1-9a61-2de731b01ec6
 [T14 宣告攻击] 我方 异能结算: Enduring Innocence
 [T14 宣告攻击] 我方 的 Enduring Innocence 从坟场回到战场
 [T14 宣告攻击] 我方 异能结算: Altar of the Brood
-[T14 宣告攻击] 敌方 磨牌: Unknown#106270 [U, 鹏洛客, Jace, 忠诚3] [来自 Altar of the Brood]
+[T14 宣告攻击] 敌方 磨牌: The Theorist, Jace Beleren [来自 Altar of the Brood]
 
 --- Turn 15 [敌方 Avacyn] ---
 [T15 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse

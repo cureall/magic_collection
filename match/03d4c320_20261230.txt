@@ -7,7 +7,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 我的套牌 : 2-token his VF
 掷骰先后 : 敌方=20, 我方=10 -> 敌方先手 | 我方调度次数: 0
 我方起手 : Plains, Duty Beyond Death, Overgrown Farmland, Brushland, Haliya, Guided by Light, Erode, Thraben Charm
-我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -140,7 +140,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T10 结束] 我方 异能结算: Haliya, Guided by Light
 [T10 结束] 生命变化: 我方 40 -> 41 (+1) [来自 Haliya, Guided by Light]
 [T10 结束] 我方 异能结算: Haliya, Guided by Light
-[T10 结束] 我方 抓牌: Unknown#106453 [W, 结界] [来自 Haliya, Guided by Light]
+[T10 结束] 我方 抓牌: Way of the Mentor [来自 Haliya, Guided by Light]
 
 --- Turn 11 [敌方 Dedee Jr] ---
 [T11 主1] 敌方 下地: Forest
@@ -173,10 +173,10 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Reprieve
 [T12 主1] 我方 下地: Brushland
-[T12 主1] 我方 施放: Unknown#106453 [W, 结界]
-[T12 主1] 我方 结算进场: Unknown#106453 [W, 结界]
-[T12 主1] 我方 异能结算: Unknown#106453 [W, 结界]
-[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Unknown#106453 [W, 结界]]
+[T12 主1] 我方 施放: Way of the Mentor
+[T12 主1] 我方 结算进场: Way of the Mentor
+[T12 主1] 我方 异能结算: Way of the Mentor
+[T12 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
 [T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
 [T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
 [T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
@@ -193,15 +193,15 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T12 主2] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
 [T12 主2] 我方 异能结算: Haliya, Guided by Light
 [T12 主2] 生命变化: 我方 45 -> 46 (+1) [来自 Haliya, Guided by Light]
-[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 我方 异能结算: Way of the Mentor
 [T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
 [T12 主2] 我方 异能结算: Soul Warden
 [T12 主2] 生命变化: 我方 46 -> 47 (+1) [来自 Soul Warden]
-[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 我方 异能结算: Way of the Mentor
 [T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
 [T12 主2] 我方 异能结算: Haliya, Guided by Light
 [T12 主2] 生命变化: 我方 47 -> 48 (+1) [来自 Haliya, Guided by Light]
-[T12 主2] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 主2] 我方 异能结算: Way of the Mentor
 [T12 主2] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
 [T12 主2] 指示物: Gala Greeters +1 指示物#1
 [T12 主2] 指示物: Soul Warden +1 指示物#1
@@ -221,37 +221,37 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T12 结束] 我方 施放选项: 模式选择 (ability#58847)
 [T12 结束] 我方 异能结算: Gala Greeters
 [T12 结束] 生命变化: 我方 48 -> 50 (+2) [来自 Gala Greeters]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
 [T12 结束] 我方 异能结算: Gala Greeters
 [T12 结束] 指示物: Gala Greeters +1 指示物#1
 [T12 结束] 我方 异能结算: Soul Warden
 [T12 结束] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
 [T12 结束] 我方 异能结算: Soul Warden
 [T12 结束] 生命变化: 我方 51 -> 52 (+1) [来自 Soul Warden]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
 [T12 结束] 我方 异能结算: Haliya, Guided by Light
 [T12 结束] 生命变化: 我方 52 -> 53 (+1) [来自 Haliya, Guided by Light]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] +1 忠诚
 [T12 结束] 我方 异能结算: Haliya, Guided by Light
 [T12 结束] 生命变化: 我方 53 -> 54 (+1) [来自 Haliya, Guided by Light]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
 [T12 结束] 我方 异能结算: Haliya, Guided by Light
 [T12 结束] 生命变化: 我方 54 -> 55 (+1) [来自 Haliya, Guided by Light]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
 [T12 结束] 我方 异能结算: Soul Warden
 [T12 结束] 生命变化: 我方 55 -> 56 (+1) [来自 Soul Warden]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
 [T12 结束] 我方 异能结算: Haliya, Guided by Light
 [T12 结束] 生命变化: 我方 56 -> 57 (+1) [来自 Haliya, Guided by Light]
-[T12 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T12 结束] 我方 异能结算: Way of the Mentor
 [T12 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
 [T12 结束] 我方 异能结算: Haliya, Guided by Light
 [T12 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
@@ -263,7 +263,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T13 主1] 敌方 结算进场: Leaf-Crowned Visionary
 [T13 主1] 我方 异能结算: Soul Warden
 [T13 主1] 生命变化: 我方 57 -> 58 (+1) [来自 Soul Warden]
-[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 我方 异能结算: Way of the Mentor
 [T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
 [T13 主1] 敌方 异能结算: Marwyn, the Nurturer
 [T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
@@ -271,7 +271,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T13 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 3/3] [来自 Elvish Warmaster]
 [T13 主1] 我方 异能结算: Soul Warden
 [T13 主1] 生命变化: 我方 58 -> 59 (+1) [来自 Soul Warden]
-[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 我方 异能结算: Way of the Mentor
 [T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
 [T13 主1] 敌方 异能结算: Marwyn, the Nurturer
 [T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
@@ -289,7 +289,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T13 主1] 敌方 结算进场: Priest of Titania
 [T13 主1] 我方 异能结算: Soul Warden
 [T13 主1] 生命变化: 我方 59 -> 60 (+1) [来自 Soul Warden]
-[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 我方 异能结算: Way of the Mentor
 [T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
 [T13 主1] 敌方 异能结算: Marwyn, the Nurturer
 [T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
@@ -299,7 +299,7 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T13 主1] 敌方 结算进场: Elvish Clancaller
 [T13 主1] 我方 异能结算: Soul Warden
 [T13 主1] 生命变化: 我方 60 -> 61 (+1) [来自 Soul Warden]
-[T13 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T13 主1] 我方 异能结算: Way of the Mentor
 [T13 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
 [T13 主1] 敌方 异能结算: Marwyn, the Nurturer
 [T13 主1] 指示物: Marwyn, the Nurturer +1 指示物#1
@@ -319,15 +319,15 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T14 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
 [T14 主1] 我方 异能结算: Haliya, Guided by Light
 [T14 主1] 生命变化: 我方 61 -> 62 (+1) [来自 Haliya, Guided by Light]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
 [T14 主1] 我方 异能结算: Soul Warden
 [T14 主1] 生命变化: 我方 62 -> 63 (+1) [来自 Soul Warden]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
 [T14 主1] 我方 异能结算: Haliya, Guided by Light
 [T14 主1] 生命变化: 我方 63 -> 64 (+1) [来自 Haliya, Guided by Light]
-[T14 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
 [T14 主1] 我方 异能结算: Political Triumph
 [T14 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
@@ -346,37 +346,37 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T14 结束] 我方 施放选项: 模式选择 (ability#58847)
 [T14 结束] 我方 异能结算: Gala Greeters
 [T14 结束] 生命变化: 我方 64 -> 66 (+2) [来自 Gala Greeters]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚18] +1 忠诚
 [T14 结束] 我方 异能结算: Gala Greeters
 [T14 结束] 指示物: Gala Greeters +1 指示物#1
 [T14 结束] 我方 异能结算: Soul Warden
 [T14 结束] 生命变化: 我方 66 -> 67 (+1) [来自 Soul Warden]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚19] +1 忠诚
 [T14 结束] 我方 异能结算: Soul Warden
 [T14 结束] 生命变化: 我方 67 -> 68 (+1) [来自 Soul Warden]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚20] +1 忠诚
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 生命变化: 我方 68 -> 69 (+1) [来自 Haliya, Guided by Light]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚21] +1 忠诚
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 生命变化: 我方 69 -> 70 (+1) [来自 Haliya, Guided by Light]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚22] +1 忠诚
 [T14 结束] 我方 异能结算: Soul Warden
 [T14 结束] 生命变化: 我方 70 -> 71 (+1) [来自 Soul Warden]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚23] +1 忠诚
 [T14 结束] 我方 异能结算: Soul Warden
 [T14 结束] 生命变化: 我方 71 -> 72 (+1) [来自 Soul Warden]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚24] +1 忠诚
 [T14 结束] 我方 异能结算: Haliya, Guided by Light
 [T14 结束] 生命变化: 我方 72 -> 73 (+1) [来自 Haliya, Guided by Light]
-[T14 结束] 我方 异能结算: Unknown#106453 [W, 结界]
+[T14 结束] 我方 异能结算: Way of the Mentor
 [T14 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚25] +1 忠诚
 [T14 结束] 我方 异能结算: Political Triumph
 [T14 结束] 我方 占卜: 放牌库顶 1 张, 放牌库底 0 张 [来自 Political Triumph]
@@ -394,11 +394,11 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T15 主1] 敌方 结算进场: Craterhoof Behemoth
 [T15 主1] 我方 异能结算: Soul Warden
 [T15 主1] 生命变化: 我方 73 -> 74 (+1) [来自 Soul Warden]
-[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 我方 异能结算: Way of the Mentor
 [T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚26] +1 忠诚
 [T15 主1] 我方 异能结算: Soul Warden
 [T15 主1] 生命变化: 我方 74 -> 75 (+1) [来自 Soul Warden]
-[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 我方 异能结算: Way of the Mentor
 [T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚27] +1 忠诚
 [T15 主1] 敌方 异能结算: Craterhoof Behemoth
 [T15 主1] 敌方 施放: Craterhoof Behemoth
@@ -406,11 +406,11 @@ Match ID : 03d4c320-3cf3-444f-b025-d940c203d158
 [T15 主1] 敌方 结算进场: Craterhoof Behemoth
 [T15 主1] 我方 异能结算: Soul Warden
 [T15 主1] 生命变化: 我方 75 -> 76 (+1) [来自 Soul Warden]
-[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 我方 异能结算: Way of the Mentor
 [T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚28] +1 忠诚
 [T15 主1] 我方 异能结算: Soul Warden
 [T15 主1] 生命变化: 我方 76 -> 77 (+1) [来自 Soul Warden]
-[T15 主1] 我方 异能结算: Unknown#106453 [W, 结界]
+[T15 主1] 我方 异能结算: Way of the Mentor
 [T15 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚29] +1 忠诚
 [T15 主1] 敌方 异能结算: Craterhoof Behemoth
 [T15 宣告攻击] 我方 施放: Duty Beyond Death

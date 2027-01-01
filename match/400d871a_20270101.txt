@@ -6,8 +6,8 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 对阵双方 : 我方 cureall  vs  敌方 カタッツ
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=5, 敌方=7 -> 敌方先手 | 我方调度次数: 1
-我方起手 : Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Razorverge Thicket, Thraben Charm, Forest, Patriar's Humiliation, Patriar's Humiliation, Altar of the Brood
-我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方起手 : Ajani Resolute, Razorverge Thicket, Thraben Charm, Forest, Patriar's Humiliation, Patriar's Humiliation, Altar of the Brood
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 3x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌
@@ -48,15 +48,15 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T6 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
 [T6 主1] 我方 施放: Altar of the Brood
 [T6 主1] 我方 结算进场: Altar of the Brood
-[T6 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T6 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T6 主1] 我方 施放: Ajani Resolute
+[T6 主1] 我方 结算进场: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +2 忠诚
 [T6 主1] 我方 异能结算: Altar of the Brood
 [T6 主1] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
-[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T6 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Ajani Resolute]
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 7 [敌方 カタッツ] ---
 [T7 战斗伤害] 伤害: Sandcloud Harbinger 对 Voice of Resurgence 造成 2 点伤害
@@ -81,7 +81,7 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T7 主2] 生命变化: 我方 19 -> 18 (-1) [来自 Bristling Backwoods]
 [T7 主2] 敌方 施放: Get Lost
 [T7 主2] 生命变化: 敌方 23 -> 22 (-1) [来自 Shefet Dunes]
-[T7 主2] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 被消灭进坟场 [来自 Get Lost]
+[T7 主2] 我方 的 Ajani Resolute 被消灭进坟场 [来自 Get Lost]
 [T7 主2] 敌方 结算进坟场: Get Lost
 [T7 主2] 我方 派出衍生物: Token [神器, Map] [来自 Get Lost]
 [T7 主2] 我方 异能结算: Altar of the Brood
@@ -93,7 +93,7 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T8 抓牌] 我方 抓牌: Skrelv, Defector Mite
 [T8 主1] 我方 下地: Forest
 [T8 主1] 我方 异能结算: Altar of the Brood
-[T8 主1] 敌方 磨牌: Unknown#106762 [G, 法术] [来自 Altar of the Brood]
+[T8 主1] 敌方 磨牌: Branching Timeline [来自 Altar of the Brood]
 [T8 主1] 我方 施放: Skrelv, Defector Mite
 [T8 主1] 我方 结算进场: Skrelv, Defector Mite
 [T8 主1] 我方 异能结算: Altar of the Brood

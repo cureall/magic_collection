@@ -7,7 +7,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=17, 敌方=11 -> 我方先手 | 我方调度次数: 1
 我方起手 : Plains, Soul Warden, Plains, Sheltered by Ghosts, Duty Beyond Death, Plains, Boseiju, Who Endures
-我方牌表 : (60张) 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 1x Belladonna Took, 1x Boseiju, Who Endures, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 2x Gala Greeters, 3x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 1x Overgrown Farmland, 2x Patriar's Humiliation, 10x Plains, 1x Political Triumph, 3x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌
@@ -82,15 +82,15 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T6 结束] 敌方 的 Dreadhorde Arcanist 致命伤害死亡进坟场
 
 --- Turn 7 [我方 cureall] ---
-[T7 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T7 抓牌] 我方 抓牌: Ajani Resolute
 [T7 主1] 我方 下地: Plains
-[T7 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T7 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
-[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T7 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T7 主1] 我方 施放: Ajani Resolute
+[T7 主1] 我方 结算进场: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +2 忠诚
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Ajani Resolute]
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +1 忠诚
 [T7 结束] 我方 异能结算: Ocelot Pride
 [T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T7 结束] 我方 异能结算: Ocelot Pride
@@ -110,7 +110,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T9 主1] 我方 异能结算: Mirrex
 [T9 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
 [T9 主1] 敌方 异能结算: Roiling Vortex
-[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T9 主1] 我方 异能结算: Ajani Resolute
 
 --- Turn 10 [敌方 J3romee] ---
 [T10 维持] 敌方 异能结算: Roiling Vortex
@@ -127,7 +127,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T11 主1] 我方 施放: Gala Greeters
 [T11 主1] 我方 结算进场: Gala Greeters
 [T11 主1] 敌方 异能结算: Roiling Vortex
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T11 主1] 我方 异能结算: Ajani Resolute
 
 --- Turn 12 [敌方 J3romee] ---
 [T12 维持] 敌方 异能结算: Roiling Vortex
@@ -146,7 +146,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T13 主1] 我方 异能结算: Gala Greeters
 [T13 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
 [T13 主1] 敌方 异能结算: Roiling Vortex
-[T13 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T13 主1] 我方 异能结算: Ajani Resolute
 [T13 结束] 敌方 施放: Magma Jet
 [T13 结束] 伤害: Magma Jet 对 我方 cureall 造成 3 点伤害
 [T13 结束] 生命变化: 我方 14 -> 11 (-3) [来自 Magma Jet]
@@ -186,14 +186,14 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T17 维持] 伤害: Roiling Vortex 对 我方 cureall 造成 2 点伤害
 [T17 维持] 生命变化: 我方 9 -> 7 (-2) [来自 Roiling Vortex]
 [T17 维持] 敌方 异能结算: Chandra's Pyreling
-[T17 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T17 抓牌] 我方 抓牌: Ajani Resolute
 [T17 主1] 我方 异能结算: Mirrex
 [T17 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
 [T17 主1] 我方 施放选项: 模式选择 (ability#58847)
 [T17 主1] 敌方 异能结算: Roiling Vortex
 [T17 主1] 我方 异能结算: Gala Greeters
 [T17 主1] 敌方 异能结算: Roiling Vortex
-[T17 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
+[T17 主1] 我方 异能结算: Ajani Resolute
 [T17 结束] 敌方 施放: Unknown#84177 [R, 瞬间]
 [T17 结束] 伤害: Unknown#84177 [R, 瞬间] 对 我方 cureall 造成 3 点伤害
 [T17 结束] 敌方 结算进坟场: Unknown#84177 [R, 瞬间]

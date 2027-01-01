@@ -32,7 +32,7 @@ Match ID : e1e5201b-05a4-494c-9eca-9cd93a3fa346
 [T4 主1] 我方 结算进场: Deep-Cavern Bat
 [T4 主1] 我方 异能结算: Deep-Cavern Bat
 [T4 主1] 敌方 的 Teferi, Time Raveler 从手牌被放逐 [来自 Deep-Cavern Bat]
-[T4 主1] 展示卡牌 (敌方): [Oath of Nissa, Interplanar Beacon, Tasha, Unholy Archmage, Unknown#106461 [U, 鹏洛客, Jace, 忠诚5]]
+[T4 主1] 展示卡牌 (敌方): [Oath of Nissa, Interplanar Beacon, Tasha, Unholy Archmage, Jace, Reality Sculptor]
 
 --- Turn 5 [敌方 KOH] ---
 [T5 主1] 敌方 施放: Oath of Nissa
@@ -126,14 +126,14 @@ Match ID : e1e5201b-05a4-494c-9eca-9cd93a3fa346
 [T13 主1] 敌方 异能结算: Teferi, Time Raveler
 [T13 主1] 敌方 下地: Glacial Fortress
 [T13 主1] 展示卡牌 (敌方): [Yorion, Sky Nomad]
-[T13 主1] 敌方 施放: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3]
+[T13 主1] 敌方 施放: Chandra, Chill of Compliance
 [T13 主1] 敌方 异能结算: Interplanar Beacon
 [T13 主1] 生命变化: 敌方 22 -> 23 (+1) [来自 Interplanar Beacon]
-[T13 主1] 敌方 结算进场: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3]
-[T13 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚3] +3 忠诚
-[T13 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4] +1 忠诚
-[T13 主1] 敌方 异能结算: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4]
-[T13 主1] 敌方 刺探置入坟场: Teferi, Hero of Dominaria [来自 Unknown#106457 [U, 鹏洛客, Chandra, 忠诚4]]
+[T13 主1] 敌方 结算进场: Chandra, Chill of Compliance
+[T13 主1] 指示物: Chandra, Chill of Compliance +3 忠诚
+[T13 主1] 指示物: Chandra, Chill of Compliance +1 忠诚
+[T13 主1] 敌方 异能结算: Chandra, Chill of Compliance
+[T13 主1] 敌方 刺探置入坟场: Teferi, Hero of Dominaria [来自 Chandra, Chill of Compliance]
 [T13 主1] 展示卡牌 (敌方): [Teferi, Hero of Dominaria]
 [T13 结束] 我方 异能结算: Mirrex
 [T13 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
@@ -149,8 +149,8 @@ Match ID : e1e5201b-05a4-494c-9eca-9cd93a3fa346
 [T14 战斗伤害] 指示物: Tasha, Unholy Archmage -1 忠诚
 
 --- Turn 15 [敌方 KOH] ---
-[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚5] +1 忠诚
-[T15 主1] 敌方 异能结算: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚5]
+[T15 主1] 指示物: Chandra, Chill of Compliance +1 忠诚
+[T15 主1] 敌方 异能结算: Chandra, Chill of Compliance
 [T15 主1] 敌方 施放: Karn, the Great Creator
 [T15 主1] 敌方 异能结算: Interplanar Beacon
 [T15 主1] 生命变化: 敌方 23 -> 24 (+1) [来自 Interplanar Beacon]
@@ -166,14 +166,14 @@ Match ID : e1e5201b-05a4-494c-9eca-9cd93a3fa346
 [T15 主1] 指示物: Outland Liberator // Frenzied Trapbreaker +1 指示物#2
 [T15 主1] 指示物: Narset, Parter of Veils +1 忠诚
 [T15 主1] 指示物: Teferi, Time Raveler +1 忠诚
-[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚6] +1 忠诚
+[T15 主1] 指示物: Chandra, Chill of Compliance +1 忠诚
 [T15 主1] 指示物: Karn, the Great Creator +1 忠诚
 [T15 主1] 我方 的 Outland Liberator // Frenzied Trapbreaker 防御力归零进坟场
 [T15 主1] 敌方 异能结算: Tasha, Unholy Archmage
 [T15 主1] 指示物: Tasha, Unholy Archmage +1 忠诚
 [T15 主1] 指示物: Narset, Parter of Veils +1 忠诚
 [T15 主1] 指示物: Teferi, Time Raveler +1 忠诚
-[T15 主1] 指示物: Unknown#106457 [U, 鹏洛客, Chandra, 忠诚7] +1 忠诚
+[T15 主1] 指示物: Chandra, Chill of Compliance +1 忠诚
 [T15 主1] 指示物: Karn, the Great Creator +1 忠诚
 [T15 主1] 指示物: Teferi, Time Raveler -3 忠诚
 [T15 主1] 敌方 异能结算: Teferi, Time Raveler

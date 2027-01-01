@@ -7,7 +7,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=8, 敌方=3 -> 我方先手 | 我方调度次数: 0
 我方起手 : Ocelot Pride, Plains, Boseiju, Who Endures, Haliya, Guided by Light, Altar of the Brood, Delney, Streetwise Lookout, Ocelot Pride
-我方牌表 : (60张) 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 4x Unknown#106440, 2x Unknown#106453, 2x Voice of Resurgence
+我方牌表 : (60张) 4x Ajani Resolute, 2x Altar of the Brood, 1x Belladonna Took, 1x Boseiju, Who Endures, 1x Branchloft Pathway // Boulderloft Pathway, 4x Brushland, 1x Delney, Streetwise Lookout, 2x Duty Beyond Death, 1x Enduring Innocence, 1x Erode, 2x Essence Channeler, 1x Forest, 2x Gala Greeters, 2x Haliya, Guided by Light, 1x Hushwood Verge, 2x Mirrex, 4x Ocelot Pride, 2x Patriar's Humiliation, 6x Plains, 2x Prismatic Vista, 4x Razorverge Thicket, 2x Reprieve, 1x Sheltered by Ghosts, 2x Skrelv, Defector Mite, 4x Soul Warden, 1x Thraben Charm, 2x Voice of Resurgence, 2x Way of the Mentor
 ============================================================
 [开局] 我方 决定保留手牌
 
@@ -22,7 +22,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T2 主1] 敌方 结算进场: Authority of the Consuls
 
 --- Turn 3 [我方 cureall] ---
-[T3 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T3 抓牌] 我方 抓牌: Ajani Resolute
 [T3 主1] 我方 下地: Boseiju, Who Endures
 [T3 主1] 我方 施放: Altar of the Brood
 [T3 主1] 我方 结算进场: Altar of the Brood
@@ -57,20 +57,20 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 
 --- Turn 5 [我方 cureall] ---
 [T5 抓牌] 我方 抓牌: Ocelot Pride
-[T5 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T5 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T5 主1] 我方 施放: Ajani Resolute
+[T5 主1] 我方 结算进场: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +2 忠诚
 [T5 主1] 我方 异能结算: Altar of the Brood
 [T5 主1] 敌方 磨牌: Plains [来自 Altar of the Brood]
-[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T5 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T5 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T5 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T5 主1] 我方 异能结算: Ajani Resolute
+[T5 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Ajani Resolute]
+[T5 主1] 我方 异能结算: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +1 忠诚
 [T5 先攻伤害] 伤害: Ocelot Pride 对 敌方 koty 造成 1 点伤害
 [T5 先攻伤害] 生命变化: 我方 24 -> 25 (+1) [来自 Ocelot Pride]
 [T5 先攻伤害] 生命变化: 敌方 21 -> 20 (-1) [来自 Ocelot Pride]
-[T5 先攻伤害] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T5 先攻伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T5 先攻伤害] 我方 异能结算: Ajani Resolute
+[T5 先攻伤害] 指示物: Ajani Resolute +1 忠诚
 [T5 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 koty 造成 1 点伤害
 [T5 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Token [W, 生物, Cat, 1/1]]
 [T5 结束] 我方 异能结算: Ocelot Pride
@@ -78,7 +78,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T5 结束] 敌方 异能结算: Authority of the Consuls
 [T5 结束] 生命变化: 敌方 19 -> 20 (+1) [来自 Authority of the Consuls]
 [T5 结束] 我方 异能结算: Altar of the Brood
-[T5 结束] 敌方 磨牌: Unknown#106616 [W, 法术] [来自 Altar of the Brood]
+[T5 结束] 敌方 磨牌: Test of Conviction [来自 Altar of the Brood]
 
 --- Turn 6 [敌方 koty] ---
 [T6 主1] 敌方 施放: Ghostly Prison
@@ -97,19 +97,19 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T7 主1] 敌方 磨牌: Floodfarm Verge [来自 Altar of the Brood]
 [T7 主1] 我方 异能结算: Haliya, Guided by Light
 [T7 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Haliya, Guided by Light]
-[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
-[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -4 忠诚
-[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]
-[T7 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]]
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +1 忠诚
+[T7 主1] 指示物: Ajani Resolute -4 忠诚
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T7 主1] 敌方 异能结算: Authority of the Consuls
 [T7 主1] 生命变化: 敌方 21 -> 22 (+1) [来自 Authority of the Consuls]
 [T7 主1] 我方 异能结算: Altar of the Brood
 [T7 主1] 敌方 磨牌: Pearl Medallion [来自 Altar of the Brood]
 [T7 主1] 我方 异能结算: Haliya, Guided by Light
 [T7 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Haliya, Guided by Light]
-[T7 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T7 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T7 主1] 我方 异能结算: Ajani Resolute
+[T7 主1] 指示物: Ajani Resolute +1 忠诚
 [T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T7 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T7 结束] 我方 异能结算: Ocelot Pride
@@ -130,24 +130,24 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T7 结束] 敌方 磨牌: Smothering Tithe [来自 Altar of the Brood]
 [T7 结束] 我方 异能结算: Haliya, Guided by Light
 [T7 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Haliya, Guided by Light]
-[T7 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T7 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T7 结束] 我方 异能结算: Ajani Resolute
+[T7 结束] 指示物: Ajani Resolute +1 忠诚
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T7 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T7 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T7 结束] 我方 异能结算: Haliya, Guided by Light
 [T7 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Haliya, Guided by Light]
-[T7 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T7 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T7 结束] 我方 异能结算: Ajani Resolute
+[T7 结束] 指示物: Ajani Resolute +1 忠诚
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T7 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T7 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T7 结束] 我方 异能结算: Haliya, Guided by Light
 [T7 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Haliya, Guided by Light]
-[T7 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T7 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T7 结束] 我方 异能结算: Ajani Resolute
+[T7 结束] 指示物: Ajani Resolute +1 忠诚
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T7 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T7 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
@@ -161,17 +161,17 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 
 --- Turn 9 [我方 cureall] ---
 [T9 抓牌] 我方 抓牌: Soul Warden
-[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -4 忠诚
-[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]
-[T9 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]]
+[T9 主1] 指示物: Ajani Resolute -4 忠诚
+[T9 主1] 我方 异能结算: Ajani Resolute
+[T9 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T9 主1] 敌方 异能结算: Authority of the Consuls
 [T9 主1] 生命变化: 敌方 25 -> 26 (+1) [来自 Authority of the Consuls]
 [T9 主1] 我方 异能结算: Altar of the Brood
 [T9 主1] 敌方 磨牌: Island [来自 Altar of the Brood]
 [T9 主1] 我方 异能结算: Haliya, Guided by Light
 [T9 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Haliya, Guided by Light]
-[T9 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T9 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T9 主1] 我方 异能结算: Ajani Resolute
+[T9 主1] 指示物: Ajani Resolute +1 忠诚
 [T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T9 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
@@ -188,8 +188,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T9 先攻伤害] 伤害: Ocelot Pride 对 敌方 koty 造成 1 点伤害
 [T9 先攻伤害] 生命变化: 我方 31 -> 32 (+1) [来自 Ocelot Pride]
 [T9 先攻伤害] 生命变化: 敌方 26 -> 25 (-1) [来自 Ocelot Pride]
-[T9 先攻伤害] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T9 先攻伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T9 先攻伤害] 我方 异能结算: Ajani Resolute
+[T9 先攻伤害] 指示物: Ajani Resolute +1 忠诚
 [T9 先攻伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T9 先攻伤害] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T9 先攻伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
@@ -205,8 +205,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T9 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 koty 造成 1 点伤害
 [T9 战斗伤害] 生命变化: 我方 32 -> 41 (+9) [来自 Token [W, 生物, Cat Soldier, 9/8]]
 [T9 战斗伤害] 生命变化: 敌方 25 -> 2 (-23) [来自 Token [W, 生物, Cat Soldier, 9/8]]
-[T9 战斗伤害] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T9 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T9 战斗伤害] 我方 异能结算: Ajani Resolute
+[T9 战斗伤害] 指示物: Ajani Resolute +1 忠诚
 [T9 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T9 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T9 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
@@ -231,8 +231,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T9 结束] 敌方 磨牌: Smothering Tithe [来自 Altar of the Brood]
 [T9 结束] 我方 异能结算: Haliya, Guided by Light
 [T9 结束] 生命变化: 我方 41 -> 42 (+1) [来自 Haliya, Guided by Light]
-[T9 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T9 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T9 结束] 我方 异能结算: Ajani Resolute
+[T9 结束] 指示物: Ajani Resolute +1 忠诚
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T9 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
@@ -243,8 +243,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T9 结束] 指示物: Token [W, 生物, Cat Soldier, 11/10] +1 指示物#1
 [T9 结束] 我方 异能结算: Haliya, Guided by Light
 [T9 结束] 生命变化: 我方 42 -> 43 (+1) [来自 Haliya, Guided by Light]
-[T9 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
-[T9 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T9 结束] 我方 异能结算: Ajani Resolute
+[T9 结束] 指示物: Ajani Resolute +1 忠诚
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
 [T9 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
@@ -255,8 +255,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T9 结束] 指示物: Token [W, 生物, Cat Soldier, 12/11] +1 指示物#1
 [T9 结束] 我方 异能结算: Haliya, Guided by Light
 [T9 结束] 生命变化: 我方 43 -> 44 (+1) [来自 Haliya, Guided by Light]
-[T9 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T9 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T9 结束] 我方 异能结算: Ajani Resolute
+[T9 结束] 指示物: Ajani Resolute +1 忠诚
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T9 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
 [T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
@@ -298,17 +298,17 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T11 主1] 生命变化: 敌方 3 -> 4 (+1) [来自 Authority of the Consuls]
 [T11 主1] 我方 异能结算: Altar of the Brood
 [T11 主1] 敌方 磨牌: Smothering Tithe [来自 Altar of the Brood]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] -4 忠诚
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T11 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
+[T11 主1] 指示物: Ajani Resolute -4 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T11 主1] 敌方 异能结算: Authority of the Consuls
 [T11 主1] 生命变化: 敌方 4 -> 5 (+1) [来自 Authority of the Consuls]
 [T11 主1] 我方 异能结算: Altar of the Brood
 [T11 主1] 敌方 磨牌: Adarkar Wastes [来自 Altar of the Brood]
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 44 -> 45 (+1) [来自 Soul Warden]
-[T11 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T11 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
 [T11 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T11 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T11 主1] 我方 下地: Razorverge Thicket
@@ -335,10 +335,10 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T13 主1] 生命变化: 敌方 6 -> 7 (+1) [来自 Authority of the Consuls]
 [T13 主1] 我方 异能结算: Altar of the Brood
 [T13 主1] 敌方 磨牌: Emergency Powers [来自 Altar of the Brood]
-[T13 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T13 主1] 生命变化: 我方 45 -> 46 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]]
-[T13 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T13 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T13 主1] 我方 异能结算: Ajani Resolute
+[T13 主1] 生命变化: 我方 45 -> 46 (+1) [来自 Ajani Resolute]
+[T13 主1] 我方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
 [T13 结束] 我方 异能结算: Ocelot Pride
 [T13 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
 [T13 结束] 敌方 异能结算: Authority of the Consuls
@@ -348,7 +348,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T13 结束] 我方 异能结算: Altar of the Brood
 [T13 结束] 敌方 磨牌: Gleaming Splendor [来自 Altar of the Brood]
 [T13 结束] 我方 异能结算: Altar of the Brood
-[T13 结束] 敌方 磨牌: Unknown#106616 [W, 法术] [来自 Altar of the Brood]
+[T13 结束] 敌方 磨牌: Test of Conviction [来自 Altar of the Brood]
 
 --- Turn 14 [敌方 koty] ---
 [T14 主1] 敌方 施放: Unknown#97614 [W, 法术]
@@ -374,9 +374,9 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T15 主1] 生命变化: 敌方 9 -> 10 (+1) [来自 Authority of the Consuls]
 [T15 主1] 我方 异能结算: Altar of the Brood
 [T15 主1] 敌方 磨牌: Hengegate Pathway // Mistgate Pathway [来自 Altar of the Brood]
-[T15 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -4 忠诚
-[T15 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]
-[T15 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]]
+[T15 主1] 指示物: Ajani Resolute -4 忠诚
+[T15 主1] 我方 异能结算: Ajani Resolute
+[T15 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T15 主1] 我方 施放选项: 模式选择 (ability#149495)
 [T15 主1] 敌方 异能结算: Authority of the Consuls
 [T15 主1] 生命变化: 敌方 10 -> 11 (+1) [来自 Authority of the Consuls]
@@ -398,7 +398,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T16 主1] 敌方 下地: Hengegate Pathway // Mistgate Pathway
 [T16 主1] 敌方 施放: Unknown#97614 [W, 法术]
 [T16 主1] 敌方 牺牲: Token [神器, Treasure]
-[T16 主1] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Unknown#97614 [W, 法术]]
+[T16 主1] 我方 抓牌: Ajani Resolute [来自 Unknown#97614 [W, 法术]]
 [T16 主1] 我方 抓牌: Essence Channeler [来自 Unknown#97614 [W, 法术]]
 [T16 主1] 我方 抓牌: Erode [来自 Unknown#97614 [W, 法术]]
 [T16 主1] 敌方 结算进坟场: Unknown#97614 [W, 法术]
@@ -479,8 +479,8 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T17 主1] 敌方 磨牌: Hengegate Pathway // Mistgate Pathway [来自 Altar of the Brood]
 [T17 主1] 我方 异能结算: Gala Greeters
 [T17 主1] 生命变化: 我方 46 -> 48 (+2) [来自 Gala Greeters]
-[T17 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T17 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T17 主1] 我方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
 [T17 主1] 我方 异能结算: Essence Channeler
 [T17 主1] 指示物: Essence Channeler +1 指示物#1
 [T17 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
@@ -498,16 +498,16 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T17 主1] 指示物: Gala Greeters +1 指示物#1
 [T17 主1] 我方 异能结算: Soul Warden
 [T17 主1] 生命变化: 我方 48 -> 49 (+1) [来自 Soul Warden]
-[T17 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T17 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T17 主1] 我方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
 [T17 主1] 我方 异能结算: Essence Channeler
 [T17 主1] 指示物: Essence Channeler +1 指示物#1
 [T17 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
 [T17 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
-[T17 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T17 主1] 生命变化: 我方 49 -> 50 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
-[T17 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T17 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T17 主1] 我方 异能结算: Ajani Resolute
+[T17 主1] 生命变化: 我方 49 -> 50 (+1) [来自 Ajani Resolute]
+[T17 主1] 我方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
 [T17 主1] 我方 异能结算: Essence Channeler
 [T17 主1] 指示物: Essence Channeler +1 指示物#1
 [T17 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
@@ -521,7 +521,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T17 结束] 敌方 异能结算: Authority of the Consuls
 [T17 结束] 生命变化: 敌方 15 -> 16 (+1) [来自 Authority of the Consuls]
 [T17 结束] 我方 异能结算: Altar of the Brood
-[T17 结束] 敌方 磨牌: Unknown#106616 [W, 法术] [来自 Altar of the Brood]
+[T17 结束] 敌方 磨牌: Test of Conviction [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Altar of the Brood
 [T17 结束] 敌方 磨牌: Floodfarm Verge [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Altar of the Brood
@@ -529,21 +529,21 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T17 结束] 我方 异能结算: Altar of the Brood
 [T17 结束] 敌方 磨牌: Wrath of God [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Altar of the Brood
-[T17 结束] 敌方 磨牌: Unknown#106616 [W, 法术] [来自 Altar of the Brood]
+[T17 结束] 敌方 磨牌: Test of Conviction [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Altar of the Brood
 [T17 结束] 敌方 磨牌: Hengegate Pathway // Mistgate Pathway [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
 [T17 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 51 -> 52 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚6] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
@@ -588,32 +588,32 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T17 结束] 敌方 磨牌: Smothering Tithe [来自 Altar of the Brood]
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 52 -> 53 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚7] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
 [T17 结束] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 53 -> 54 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚8] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
 [T17 结束] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 54 -> 55 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚9] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
 [T17 结束] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
 [T17 结束] 我方 异能结算: Soul Warden
 [T17 结束] 生命变化: 我方 55 -> 56 (+1) [来自 Soul Warden]
-[T17 结束] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10]
-[T17 结束] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚10] +1 忠诚
+[T17 结束] 我方 异能结算: Ajani Resolute
+[T17 结束] 指示物: Ajani Resolute +1 忠诚
 [T17 结束] 我方 异能结算: Essence Channeler
 [T17 结束] 指示物: Essence Channeler +1 指示物#1
 [T17 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
@@ -679,7 +679,7 @@ Match ID : 3f2bbf4e-4c52-4e90-b359-fdee2632cf43
 [T18 主1] 敌方 牺牲: Token [神器, Treasure]
 [T18 主1] 敌方 牺牲: Token [神器, Treasure]
 [T18 主1] 敌方 异能结算: Gleaming Splendor
-[T18 主1] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] [来自 Gleaming Splendor]
+[T18 主1] 我方 抓牌: Ajani Resolute [来自 Gleaming Splendor]
 
 ============================================================
 === 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 18 ===

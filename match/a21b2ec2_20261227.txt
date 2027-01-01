@@ -6,7 +6,7 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 对阵双方 : 我方 cureall  vs  敌方 klon113
 我的套牌 : 2-token his VF
 掷骰先后 : 我方=16, 敌方=19 -> 敌方先手 | 我方调度次数: 1
-我方起手 : Haliya, Guided by Light, Duty Beyond Death, Plains, Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2], Brushland, Mirrex, Plains
+我方起手 : Haliya, Guided by Light, Duty Beyond Death, Plains, Ajani Resolute, Brushland, Mirrex, Plains
 ============================================================
 [开局] 我方 决定调度 (重抓)
 [开局] 我方 决定保留手牌
@@ -15,7 +15,7 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 [T1 主1] 敌方 下地: Overgrown Tomb
 
 --- Turn 2 [我方 cureall] ---
-[T2 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T2 抓牌] 我方 抓牌: Ajani Resolute
 [T2 主1] 我方 下地: Plains
 
 --- Turn 3 [敌方 klon113] ---
@@ -24,13 +24,13 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 --- Turn 4 [我方 cureall] ---
 [T4 抓牌] 我方 抓牌: Mirrex
 [T4 主1] 我方 下地: Boseiju, Who Endures
-[T4 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T4 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T4 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
-[T4 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T4 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]]
-[T4 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T4 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
+[T4 主1] 我方 施放: Ajani Resolute
+[T4 主1] 我方 结算进场: Ajani Resolute
+[T4 主1] 指示物: Ajani Resolute +2 忠诚
+[T4 主1] 我方 异能结算: Ajani Resolute
+[T4 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Ajani Resolute]
+[T4 主1] 我方 异能结算: Ajani Resolute
+[T4 主1] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 5 [敌方 klon113] ---
 [T5 主1] 敌方 下地: Wastewood Verge
@@ -38,24 +38,24 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 [T5 主1] 敌方 结算进场: Awaken the Honored Dead
 [T5 主1] 指示物: Awaken the Honored Dead +1 指示物#108
 [T5 主1] 敌方 异能结算: Awaken the Honored Dead
-[T5 主1] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 被消灭进坟场 [来自 Awaken the Honored Dead]
+[T5 主1] 我方 的 Ajani Resolute 被消灭进坟场 [来自 Awaken the Honored Dead]
 
 --- Turn 6 [我方 cureall] ---
-[T6 抓牌] 我方 抓牌: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
+[T6 抓牌] 我方 抓牌: Ajani Resolute
 [T6 主1] 我方 下地: Mirrex
-[T6 主1] 我方 施放: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T6 主1] 我方 结算进场: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +2 忠诚
+[T6 主1] 我方 施放: Ajani Resolute
+[T6 主1] 我方 结算进场: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +2 忠诚
 [T6 主1] 我方 施放: Haliya, Guided by Light
 [T6 主1] 我方 结算进场: Haliya, Guided by Light
 [T6 主1] 我方 异能结算: Haliya, Guided by Light
 [T6 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
-[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
-[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
-[T6 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T6 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +1 忠诚
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Ajani Resolute]
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +1 忠诚
 [T6 结束] 我方 异能结算: Haliya, Guided by Light
 [T6 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
 
@@ -79,15 +79,15 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 [T8 主1] 我方 结算进场: Haliya, Guided by Light
 [T8 主1] 我方 异能结算: Haliya, Guided by Light
 [T8 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
-[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5]
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚5] +1 忠诚
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1] -4 忠诚
-[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]
-[T8 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚1]]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 主1] 指示物: Ajani Resolute -4 忠诚
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
 [T8 主1] 我方 异能结算: Haliya, Guided by Light
 [T8 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Haliya, Guided by Light]
-[T8 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2]
-[T8 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] +1 忠诚
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
 [T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
 [T8 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
 [T8 结束] 我方 异能结算: Haliya, Guided by Light
@@ -127,12 +127,12 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 [T10 主1] 我方 结算进场: Haliya, Guided by Light
 [T10 主1] 我方 异能结算: Haliya, Guided by Light
 [T10 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Haliya, Guided by Light]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3] +1 忠诚
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]
-[T10 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚3]]
-[T10 主1] 我方 异能结算: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4]
-[T10 主1] 指示物: Unknown#106440 [W, 鹏洛客, Ajani, 忠诚4] +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
 [T10 结束] 我方 异能结算: Haliya, Guided by Light
 
 --- Turn 11 [敌方 klon113] ---
@@ -147,9 +147,9 @@ Match ID : a21b2ec2-0837-4ac6-9247-0d9c43ed18ae
 [T11 主1] 敌方 磨牌: Watery Grave [来自 Overlord of the Balemurk]
 [T11 主1] 敌方 的 Kiora, the Rising Tide 从坟场回到手牌 [来自 Overlord of the Balemurk]
 [T11 主1] 展示卡牌 (敌方): [Kiora, the Rising Tide]
-[T11 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 Unknown#106440 [W, 鹏洛客, Ajani] 造成 8 点伤害
-[T11 战斗伤害] 指示物: Unknown#106440 [W, 鹏洛客, Ajani] -4 忠诚
-[T11 战斗伤害] 我方 的 Unknown#106440 [W, 鹏洛客, Ajani, 忠诚2] 忠诚归零进坟场
+[T11 战斗伤害] 伤害: Token [U, 生物, Octopus, 8/8] 对 Ajani Resolute 造成 8 点伤害
+[T11 战斗伤害] 指示物: Ajani Resolute -4 忠诚
+[T11 战斗伤害] 我方 的 Ajani Resolute 忠诚归零进坟场
 
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Brushland
