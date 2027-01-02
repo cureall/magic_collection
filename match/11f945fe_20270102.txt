@@ -1,0 +1,66 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 11f945fe-1b68-44b0-9cda-e6f3d0959b9a
+开始时间 : 2027-1-2T15:55:47
+结束时间 : 2027-1-2T15:57:46
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 敌方 Rockmansama  vs  我方 cureall
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 敌方=13, 我方=8 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Erode, Teyo, Lightshield Expert, Unflinching Hortimancer, Enduring Innocence, Plains, Plains, Sheltered by Ghosts
+我方牌表 : (60张) 1x Abandoned Air Temple, 3x Ajani Resolute, 2x Ajani's Pridemate, 2x Authority of the Consuls, 2x Enduring Innocence, 2x Enlightened Confidant, 2x Erode, 2x Essence Channeler, 1x Exemplar of Light, 3x Haliya, Guided by Light, 4x Hinterland Sanctifier, 1x Parting Gust, 21x Plains, 1x Political Triumph, 2x Restoration Magic, 2x Ruin-Lurker Bat, 2x Sheltered by Ghosts, 1x Stroke of Midnight, 1x Sun-Blessed Healer, 1x Teyo, Lightshield Expert, 2x Unflinching Hortimancer, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Rockmansama] ---
+[T1 主1] 敌方 下地: Sacred Foundry
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 Rockmansama] ---
+[T3 主1] 敌方 下地: Mountain
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Unflinching Hortimancer
+[T4 主1] 我方 结算进场: Unflinching Hortimancer
+
+--- Turn 5 [敌方 Rockmansama] ---
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Enduring Innocence
+[T6 主1] 我方 结算进场: Enduring Innocence
+[T6 战斗伤害] 伤害: Unflinching Hortimancer 对 敌方 Rockmansama 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Unflinching Hortimancer]
+
+--- Turn 7 [敌方 Rockmansama] ---
+[T7 主1] 敌方 施放: Lightning Helix
+[T7 主1] 伤害: Lightning Helix 对 Enduring Innocence 造成 3 点伤害
+[T7 主1] 敌方 结算进坟场: Lightning Helix
+[T7 主1] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T7 主1] 生命变化: 敌方 18 -> 21 (+3) [来自 Lightning Helix]
+[T7 主1] 我方 异能结算: Enduring Innocence
+[T7 主1] 我方 的 Enduring Innocence 从坟场回到战场
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 异能结算: Unflinching Hortimancer
+[T8 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T8 战斗伤害] 伤害: Unflinching Hortimancer 对 敌方 Rockmansama 造成 3 点伤害
+[T8 战斗伤害] 生命变化: 敌方 21 -> 18 (-3) [来自 Unflinching Hortimancer]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 9 [敌方 Rockmansama] ---
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 9 ===

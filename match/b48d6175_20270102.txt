@@ -1,0 +1,156 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : b48d6175-3c22-49eb-8127-5812c463280a
+开始时间 : 2027-1-2T15:08:27
+结束时间 : 2027-1-2T15:12:52
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 敌方 nligob  vs  我方 cureall
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 敌方=17, 我方=2 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Stroke of Midnight, Unflinching Hortimancer, Essence Channeler, Plains, Sun-Blessed Healer, Plains, Political Triumph
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 nligob] ---
+[T1 主1] 敌方 下地: Forest
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Political Triumph
+[T2 主1] 我方 结算进场: Political Triumph
+
+--- Turn 3 [敌方 nligob] ---
+[T3 主1] 敌方 下地: Forest
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Essence Channeler
+[T4 主1] 我方 结算进场: Essence Channeler
+[T4 主1] 我方 异能结算: Political Triumph
+[T4 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T4 主1] 指示物: Political Triumph +1 指示物#211
+
+--- Turn 5 [敌方 nligob] ---
+[T5 主1] 敌方 下地: Ba Sing Se
+[T5 主1] 敌方 施放: Mossborn Hydra
+[T5 主1] 敌方 结算进场: Mossborn Hydra
+[T5 主1] 指示物: Mossborn Hydra +1 指示物#1
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Way of the Mentor
+[T6 主1] 我方 下地: Plains
+[T6 战斗伤害] 伤害: Essence Channeler 对 敌方 nligob 造成 2 点伤害
+[T6 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Essence Channeler]
+
+--- Turn 7 [敌方 nligob] ---
+[T7 主1] 敌方 施放: Mossborn Hydra
+[T7 主1] 敌方 结算进场: Mossborn Hydra
+[T7 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T7 主1] 敌方 下地: Fabled Passage
+[T7 主1] 敌方 异能结算: Mossborn Hydra
+[T7 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T7 主1] 敌方 异能结算: Mossborn Hydra
+[T7 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T7 主1] 敌方 牺牲: Fabled Passage
+[T7 主1] 敌方 异能结算: Fabled Passage
+[T7 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T7 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T7 主1] 敌方 异能结算: Mossborn Hydra
+[T7 主1] 指示物: Mossborn Hydra +2 指示物#1
+[T7 主1] 敌方 异能结算: Mossborn Hydra
+[T7 主1] 指示物: Mossborn Hydra +2 指示物#1
+[T7 主1] 敌方 施放: Meltstrider's Resolve
+[T7 主1] 敌方 结算进场: Meltstrider's Resolve
+[T7 主1] 贴附: Meltstrider's Resolve -> Mossborn Hydra
+[T7 主1] 我方 施放: Stroke of Midnight
+[T7 主1] 敌方 的 Mossborn Hydra 被消灭进坟场 [来自 Stroke of Midnight]
+[T7 主1] 我方 结算进坟场: Stroke of Midnight
+[T7 主1] 敌方 的灵气 Meltstrider's Resolve 脱落进坟场
+[T7 主1] 敌方 派出衍生物: Human [来自 Stroke of Midnight]
+[T7 主1] 敌方 异能结算: Meltstrider's Resolve
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Ajani's Pridemate
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Way of the Mentor
+[T8 主1] 我方 结算进场: Way of the Mentor
+[T8 主1] 我方 异能结算: Way of the Mentor
+[T8 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T8 主1] 指示物: Jace +5 忠诚
+[T8 主1] 指示物: Jace -3 忠诚
+[T8 主1] 我方 异能结算: Jace
+[T8 主1] 我方 抓牌: Hinterland Sanctifier [来自 Jace]
+[T8 主1] 我方 施放: Hinterland Sanctifier
+[T8 主1] 我方 结算进场: Hinterland Sanctifier
+[T8 主1] 我方 异能结算: Political Triumph
+[T8 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T8 主1] 指示物: Political Triumph +1 指示物#211
+
+--- Turn 9 [敌方 nligob] ---
+[T9 主1] 敌方 下地: Fabled Passage
+[T9 主1] 敌方 异能结算: Mossborn Hydra
+[T9 主1] 指示物: Mossborn Hydra +4 指示物#1
+[T9 主1] 敌方 牺牲: Fabled Passage
+[T9 主1] 敌方 异能结算: Fabled Passage
+[T9 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T9 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T9 主1] 敌方 异能结算: Mossborn Hydra
+[T9 主1] 指示物: Mossborn Hydra +8 指示物#1
+[T9 主1] 敌方 异能结算: Ba Sing Se
+[T9 主1] 指示物: Forest +2 指示物#1
+[T9 战斗伤害] 伤害: Human 对 Hinterland Sanctifier 造成 1 点伤害
+[T9 战斗伤害] 伤害: Forest 对 Essence Channeler 造成 2 点伤害
+[T9 战斗伤害] 伤害: Essence Channeler 对 Forest 造成 2 点伤害
+[T9 战斗伤害] 伤害: Hinterland Sanctifier 对 Human 造成 1 点伤害
+[T9 战斗伤害] 伤害: Mossborn Hydra 对 我方 cureall 造成 16 点伤害
+[T9 战斗伤害] 我方 的 Essence Channeler 致命伤害死亡进坟场
+[T9 战斗伤害] 敌方 的 Human 致命伤害死亡进坟场
+[T9 战斗伤害] 敌方 的 Forest 致命伤害死亡进坟场
+[T9 战斗伤害] 生命变化: 我方 20 -> 4 (-16) [来自 Mossborn Hydra]
+[T9 战斗伤害] 我方 异能结算: Essence Channeler
+[T9 战斗伤害] 敌方 异能结算: 触发源(Unknown#385)
+[T9 战斗伤害] 敌方 的 Forest 从坟场回到战场 [来自 触发源(Unknown#385)]
+[T9 战斗伤害] 敌方 异能结算: Mossborn Hydra
+[T9 战斗伤害] 指示物: Mossborn Hydra +16 指示物#1
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Plains
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 施放: Ajani's Pridemate
+[T10 主1] 我方 结算进场: Ajani's Pridemate
+[T10 主1] 我方 异能结算: Hinterland Sanctifier
+[T10 主1] 生命变化: 我方 4 -> 5 (+1) [来自 Hinterland Sanctifier]
+[T10 主1] 我方 异能结算: Ajani's Pridemate
+[T10 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T10 主1] 我方 异能结算: Way of the Mentor
+[T10 主1] 指示物: Jace +1 忠诚
+[T10 主1] 我方 异能结算: Political Triumph
+[T10 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T10 主1] 指示物: Political Triumph +1 指示物#211
+[T10 主1] 我方 施放: Unflinching Hortimancer
+[T10 主1] 我方 结算进场: Unflinching Hortimancer
+[T10 主1] 我方 异能结算: Hinterland Sanctifier
+[T10 主1] 生命变化: 我方 5 -> 6 (+1) [来自 Hinterland Sanctifier]
+[T10 主1] 我方 异能结算: Unflinching Hortimancer
+[T10 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T10 主1] 我方 异能结算: Ajani's Pridemate
+[T10 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T10 主1] 我方 异能结算: Way of the Mentor
+[T10 主1] 指示物: Jace +1 忠诚
+[T10 主1] 我方 异能结算: Political Triumph
+[T10 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T10 主1] 指示物: Political Triumph +1 指示物#211
+[T10 主1] 我方 异能结算: Political Triumph
+[T10 主1] 我方 牺牲: Political Triumph
+[T10 主1] 我方 抓牌: Way of the Mentor [来自 Political Triumph]
+[T10 主1] 指示物: Hinterland Sanctifier +1 指示物#1
+[T10 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T10 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T10 主1] 指示物: Jace -3 忠诚
+[T10 主1] 我方 异能结算: Jace
+[T10 主1] 我方 抓牌: Abandoned Air Temple [来自 Jace]
+[T10 宣告攻击] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 nligob 获胜 (Concede) | 总回合(半回合): 10 ===

@@ -1,0 +1,412 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 139bdef6-60d0-4758-9d92-b92cb91c94a8
+开始时间 : 2027-1-2T15:38:37
+结束时间 : 2027-1-2T15:55:46
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 我方 cureall  vs  敌方 Tato
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 我方=15, 敌方=19 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Restoration Magic, Restoration Magic, Ruin-Lurker Bat, Ruin-Lurker Bat, Plains, Haliya, Guided by Light
+我方牌表 : (60张) 1x Abandoned Air Temple, 3x Ajani Resolute, 2x Ajani's Pridemate, 2x Authority of the Consuls, 2x Enduring Innocence, 2x Enlightened Confidant, 2x Erode, 2x Essence Channeler, 1x Exemplar of Light, 3x Haliya, Guided by Light, 4x Hinterland Sanctifier, 1x Parting Gust, 21x Plains, 1x Political Triumph, 2x Restoration Magic, 2x Ruin-Lurker Bat, 2x Sheltered by Ghosts, 1x Stroke of Midnight, 1x Sun-Blessed Healer, 1x Teyo, Lightshield Expert, 2x Unflinching Hortimancer, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 Tato] ---
+[T1 主1] 敌方 下地: Escape Tunnel
+[T1 主1] 敌方 牺牲: Escape Tunnel
+[T1 主1] 敌方 异能结算: Escape Tunnel
+[T1 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Escape Tunnel]
+[T1 主1] 敌方 洗牌库 [来自 Escape Tunnel]
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Parting Gust
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Ruin-Lurker Bat
+[T2 主1] 我方 结算进场: Ruin-Lurker Bat
+
+--- Turn 3 [敌方 Tato] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Bristly Bill, Spine Sower
+[T3 主1] 敌方 结算进场: Bristly Bill, Spine Sower
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Haliya, Guided by Light
+[T4 主1] 我方 结算进场: Haliya, Guided by Light
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Haliya, Guided by Light]
+[T4 主1] 我方 施放: Ruin-Lurker Bat
+[T4 主1] 我方 结算进场: Ruin-Lurker Bat
+[T4 主1] 我方 异能结算: Haliya, Guided by Light
+[T4 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T4 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T4 战斗伤害] 生命变化: 我方 22 -> 23 (+1) [来自 Ruin-Lurker Bat]
+[T4 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ruin-Lurker Bat]
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 抓牌: Enduring Innocence [来自 Haliya, Guided by Light]
+[T4 结束] 我方 异能结算: Haliya, Guided by Light
+[T4 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 5 [敌方 Tato] ---
+[T5 主1] 敌方 下地: Elven Passage
+[T5 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T5 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T5 主1] 敌方 牺牲: Elven Passage
+[T5 主1] 生命变化: 敌方 19 -> 18 (-1) [来自 Elven Passage]
+[T5 主1] 敌方 异能结算: Elven Passage
+[T5 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Elven Passage]
+[T5 主1] 敌方 洗牌库 [来自 Elven Passage]
+[T5 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T5 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T5 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 我方 cureall 造成 4 点伤害
+[T5 战斗伤害] 生命变化: 我方 23 -> 19 (-4) [来自 Bristly Bill, Spine Sower]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Enduring Innocence
+[T6 主1] 我方 结算进场: Enduring Innocence
+[T6 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T6 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T6 战斗伤害] 生命变化: 我方 19 -> 21 (+2) [来自 Ruin-Lurker Bat]
+[T6 战斗伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Ruin-Lurker Bat]
+
+--- Turn 7 [敌方 Tato] ---
+[T7 主1] 敌方 施放: Traveling Chocobo
+[T7 主1] 敌方 结算进场: Traveling Chocobo
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T7 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T7 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T7 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T7 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 我方 cureall 造成 5 点伤害
+[T7 战斗伤害] 生命变化: 我方 21 -> 16 (-5) [来自 Bristly Bill, Spine Sower]
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Unflinching Hortimancer
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 16 -> 17 (+1) [来自 Haliya, Guided by Light]
+[T8 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T8 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T8 战斗伤害] 生命变化: 我方 17 -> 19 (+2) [来自 Ruin-Lurker Bat]
+[T8 战斗伤害] 生命变化: 敌方 16 -> 14 (-2) [来自 Ruin-Lurker Bat]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 抓牌: Hinterland Sanctifier [来自 Haliya, Guided by Light]
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 9 [敌方 Tato] ---
+[T9 主1] 敌方 施放: Icetill Explorer
+[T9 主1] 敌方 结算进场: Icetill Explorer
+[T9 主1] 敌方 下地: Forest
+[T9 主1] 我方 施放: Parting Gust
+[T9 主1] 我方 施放选项: AdditionalCost
+[T9 主1] 敌方 施放: Royal Treatment
+[T9 主1] 贴附: Royal -> Icetill Explorer
+[T9 主1] 敌方 结算进坟场: Royal Treatment
+[T9 主1] 敌方 派出衍生物: Royal [来自 Royal Treatment]
+[T9 主1] 我方 Parting Gust: 堆叠 -> 坟场 (nil)
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Icetill Explorer +1 指示物#1
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Llanowar Elves [来自 Icetill Explorer]
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Earthbender Ascension [来自 Icetill Explorer]
+[T9 主1] 敌方 下地: Escape Tunnel
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Swiftfoot Boots [来自 Icetill Explorer]
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Fabled Passage [来自 Icetill Explorer]
+[T9 主1] 敌方 牺牲: Escape Tunnel
+[T9 主1] 敌方 异能结算: Escape Tunnel
+[T9 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Escape Tunnel]
+[T9 主1] 敌方 洗牌库 [来自 Escape Tunnel]
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T9 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T9 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Ba Sing Se [来自 Icetill Explorer]
+[T9 主1] 敌方 异能结算: Icetill Explorer
+[T9 主1] 敌方 磨牌: Bristly Bill, Spine Sower [来自 Icetill Explorer]
+[T9 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 Enduring Innocence 造成 7 点伤害
+[T9 战斗伤害] 伤害: Enduring Innocence 对 Bristly Bill, Spine Sower 造成 2 点伤害
+[T9 战斗伤害] 伤害: Traveling Chocobo 对 我方 cureall 造成 7 点伤害
+[T9 战斗伤害] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T9 战斗伤害] 生命变化: 我方 19 -> 14 (-5) [来自 Enduring Innocence]
+[T9 战斗伤害] 我方 异能结算: Enduring Innocence
+[T9 战斗伤害] 我方 的 Enduring Innocence 从坟场回到战场
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Plains
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 施放: Unflinching Hortimancer
+[T10 主1] 我方 结算进场: Unflinching Hortimancer
+[T10 主1] 我方 异能结算: Enduring Innocence
+[T10 主1] 我方 抓牌: Enlightened Confidant [来自 Enduring Innocence]
+[T10 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T10 战斗伤害] 生命变化: 我方 14 -> 15 (+1) [来自 Ruin-Lurker Bat]
+[T10 战斗伤害] 生命变化: 敌方 14 -> 13 (-1) [来自 Ruin-Lurker Bat]
+[T10 战斗伤害] 我方 异能结算: Unflinching Hortimancer
+[T10 战斗伤害] 指示物: Unflinching Hortimancer +1 指示物#1
+
+--- Turn 11 [敌方 Tato] ---
+[T11 主1] 敌方 下地: Fabled Passage
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Icetill Explorer +1 指示物#1
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Ba Sing Se [来自 Icetill Explorer]
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Elven Passage [来自 Icetill Explorer]
+[T11 主1] 敌方 下地: Fabled Passage
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Icetill Explorer +1 指示物#1
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Temporal Anomaly [来自 Icetill Explorer]
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Earthbender Ascension [来自 Icetill Explorer]
+[T11 主1] 敌方 牺牲: Fabled Passage
+[T11 主1] 敌方 异能结算: Fabled Passage
+[T11 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T11 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Icetill Explorer +1 指示物#1
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Icetill Explorer +1 指示物#1
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Inspiring Call [来自 Icetill Explorer]
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Fabled Passage [来自 Icetill Explorer]
+[T11 主1] 敌方 牺牲: Fabled Passage
+[T11 主1] 敌方 异能结算: Fabled Passage
+[T11 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T11 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Icetill Explorer +1 指示物#1
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Mossborn Hydra [来自 Icetill Explorer]
+[T11 主1] 敌方 异能结算: Icetill Explorer
+[T11 主1] 敌方 磨牌: Volatile Fault [来自 Icetill Explorer]
+[T11 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T11 主1] 指示物: Bristly Bill, Spine Sower +6 指示物#1
+[T11 主1] 指示物: Traveling Chocobo +6 指示物#1
+[T11 主1] 指示物: Icetill Explorer +6 指示物#1
+[T11 宣告攻击] 我方 施放: Restoration Magic
+[T11 宣告攻击] 我方 施放选项: 模式选择 (ability#189093)
+[T11 宣告攻击] 我方 结算进坟场: Restoration Magic
+[T11 宣告攻击] 生命变化: 我方 15 -> 18 (+3) [来自 Restoration Magic]
+[T11 宣告攻击] 我方 异能结算: Unflinching Hortimancer
+[T11 宣告攻击] 指示物: Unflinching Hortimancer +1 指示物#1
+[T11 战斗伤害] 伤害: Icetill Explorer 对 Unflinching Hortimancer 造成 15 点伤害
+[T11 战斗伤害] 伤害: Traveling Chocobo 对 Ruin-Lurker Bat 造成 15 点伤害
+[T11 战斗伤害] 伤害: Ruin-Lurker Bat 对 Traveling Chocobo 造成 1 点伤害
+[T11 战斗伤害] 伤害: Unflinching Hortimancer 对 Icetill Explorer 造成 4 点伤害
+[T11 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 我方 cureall 造成 14 点伤害
+[T11 战斗伤害] 我方 的 Ruin-Lurker Bat 致命伤害死亡进坟场
+[T11 战斗伤害] 生命变化: 我方 18 -> 5 (-13) [来自 Ruin-Lurker Bat]
+[T11 战斗伤害] 我方 异能结算: Unflinching Hortimancer
+[T11 战斗伤害] 指示物: Unflinching Hortimancer +1 指示物#1
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Plains
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 施放: Haliya, Guided by Light
+[T12 主1] 我方 结算进场: Haliya, Guided by Light
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 5 -> 6 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unflinching Hortimancer
+[T12 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T12 主1] 我方 施放: Hinterland Sanctifier
+[T12 主1] 我方 结算进场: Hinterland Sanctifier
+[T12 主1] 我方 异能结算: Haliya, Guided by Light
+[T12 主1] 生命变化: 我方 6 -> 7 (+1) [来自 Haliya, Guided by Light]
+[T12 主1] 我方 异能结算: Unflinching Hortimancer
+[T12 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T12 主1] 我方 异能结算: Enduring Innocence
+[T12 主1] 我方 抓牌: Hinterland Sanctifier [来自 Enduring Innocence]
+[T12 战斗伤害] 伤害: Ruin-Lurker Bat 对 敌方 Tato 造成 1 点伤害
+[T12 战斗伤害] 生命变化: 我方 7 -> 8 (+1) [来自 Ruin-Lurker Bat]
+[T12 战斗伤害] 生命变化: 敌方 13 -> 12 (-1) [来自 Ruin-Lurker Bat]
+[T12 战斗伤害] 我方 异能结算: Unflinching Hortimancer
+[T12 战斗伤害] 指示物: Unflinching Hortimancer +1 指示物#1
+[T12 结束] 我方 异能结算: Haliya, Guided by Light
+[T12 结束] 我方 抓牌: Plains [来自 Haliya, Guided by Light]
+
+--- Turn 13 [敌方 Tato] ---
+[T13 主1] 敌方 下地: Temporal Anomaly
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Llanowar Elves [来自 Icetill Explorer]
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Elven Passage [来自 Icetill Explorer]
+[T13 主1] 敌方 牺牲: Temporal Anomaly
+[T13 主1] 敌方 异能结算: Temporal Anomaly
+[T13 主1] 敌方 磨牌: Sazh's Chocobo [来自 Temporal Anomaly]
+[T13 主1] 敌方 磨牌: Elven Passage [来自 Temporal Anomaly]
+[T13 主1] 敌方 磨牌: Bristly Bill, Spine Sower [来自 Temporal Anomaly]
+[T13 主1] 敌方 磨牌: Llanowar Elves [来自 Temporal Anomaly]
+[T13 主1] 展示卡牌 (敌方): [Sazh's Chocobo]
+[T13 主1] 敌方 派出衍生物: New Planet [来自 Temporal Anomaly]
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Icetill Explorer
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Sazh's Chocobo [来自 Icetill Explorer]
+[T13 主1] 敌方 施放: Sazh's Chocobo
+[T13 主1] 敌方 结算进场: Sazh's Chocobo
+[T13 主1] 敌方 下地: Fabled Passage
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Icetill Explorer +1 指示物#1
+[T13 主1] 敌方 异能结算: Sazh's Chocobo
+[T13 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Bristly Bill, Spine Sower +1 指示物#1
+[T13 主1] 敌方 异能结算: Sazh's Chocobo
+[T13 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Royal Treatment [来自 Icetill Explorer]
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Traveling Chocobo [来自 Icetill Explorer]
+[T13 主1] 敌方 牺牲: Fabled Passage
+[T13 主1] 敌方 异能结算: Fabled Passage
+[T13 主1] 敌方 Forest: 牌库 -> 战场 (Put) [来自 Fabled Passage]
+[T13 主1] 敌方 洗牌库 [来自 Fabled Passage]
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Traveling Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Sazh's Chocobo
+[T13 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T13 主1] 指示物: Icetill Explorer +1 指示物#1
+[T13 主1] 敌方 异能结算: Sazh's Chocobo
+[T13 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Mossborn Hydra [来自 Icetill Explorer]
+[T13 主1] 敌方 异能结算: Icetill Explorer
+[T13 主1] 敌方 磨牌: Bristly Bill, Spine Sower [来自 Icetill Explorer]
+[T13 宣告攻击] 我方 施放: Restoration Magic
+[T13 宣告攻击] 我方 施放选项: 模式选择 (ability#189092)
+[T13 宣告攻击] 我方 结算进坟场: Restoration Magic
+[T13 战斗伤害] 伤害: Icetill Explorer 对 Hinterland Sanctifier 造成 17 点伤害
+[T13 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 Unflinching Hortimancer 造成 17 点伤害
+[T13 战斗伤害] 伤害: Traveling Chocobo 对 Haliya, Guided by Light 造成 18 点伤害
+[T13 战斗伤害] 伤害: Unflinching Hortimancer 对 Bristly Bill, Spine Sower 造成 8 点伤害
+[T13 战斗伤害] 伤害: Haliya, Guided by Light 对 Traveling Chocobo 造成 3 点伤害
+[T13 战斗伤害] 伤害: Hinterland Sanctifier 对 Icetill Explorer 造成 1 点伤害
+[T13 战斗伤害] 我方 的 Unflinching Hortimancer 致命伤害死亡进坟场
+[T13 战斗伤害] 我方 的 Hinterland Sanctifier 致命伤害死亡进坟场
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Plains
+[T14 主1] 我方 下地: Plains
+[T14 主1] 我方 施放: Hinterland Sanctifier
+[T14 主1] 我方 结算进场: Hinterland Sanctifier
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 8 -> 9 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Enduring Innocence
+[T14 主1] 我方 抓牌: Enduring Innocence
+[T14 主1] 我方 施放: Enlightened Confidant
+[T14 主1] 我方 结算进场: Enlightened Confidant
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 9 -> 10 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Hinterland Sanctifier
+[T14 主1] 生命变化: 我方 10 -> 11 (+1) [来自 Hinterland Sanctifier]
+[T14 主1] 我方 施放: Enduring Innocence
+[T14 主1] 我方 结算进场: Enduring Innocence
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 11 -> 12 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Hinterland Sanctifier
+[T14 主1] 生命变化: 我方 12 -> 13 (+1) [来自 Hinterland Sanctifier]
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+[T14 结束] 我方 抓牌: Ajani Resolute [来自 Haliya, Guided by Light]
+[T14 结束] 我方 异能结算: Enlightened Confidant
+[T14 结束] 我方 刺探置入坟场: Plains [来自 Enlightened Confidant]
+
+--- Turn 15 [敌方 Tato] ---
+[T15 主1] 敌方 施放: Mossborn Hydra
+[T15 主1] 敌方 结算进场: Mossborn Hydra
+[T15 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T15 主1] 敌方 下地: Ba Sing Se
+[T15 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T15 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T15 主1] 敌方 异能结算: Sazh's Chocobo
+[T15 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T15 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T15 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T15 主1] 敌方 异能结算: Sazh's Chocobo
+[T15 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T15 主1] 敌方 异能结算: Icetill Explorer
+[T15 主1] 敌方 磨牌: Royal Treatment [来自 Icetill Explorer]
+[T15 主1] 敌方 异能结算: Icetill Explorer
+[T15 主1] 敌方 磨牌: Icetill Explorer
+[T15 主1] 敌方 异能结算: Mossborn Hydra
+[T15 主1] 指示物: Mossborn Hydra +3 指示物#1
+[T15 主1] 敌方 异能结算: Mossborn Hydra
+[T15 主1] 指示物: Mossborn Hydra +6 指示物#1
+[T15 主1] 敌方 下地: Ba Sing Se
+[T15 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T15 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T15 主1] 敌方 异能结算: Sazh's Chocobo
+[T15 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T15 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T15 主1] 指示物: Mossborn Hydra +1 指示物#1
+[T15 主1] 敌方 异能结算: Sazh's Chocobo
+[T15 主1] 指示物: Sazh's Chocobo +1 指示物#1
+[T15 主1] 敌方 异能结算: Icetill Explorer
+[T15 主1] 敌方 磨牌: Icetill Explorer
+[T15 主1] 敌方 异能结算: Icetill Explorer
+[T15 主1] 敌方 磨牌: Hard-Hitting Question [来自 Icetill Explorer]
+[T15 主1] 敌方 异能结算: Mossborn Hydra
+[T15 主1] 指示物: Mossborn Hydra +14 指示物#1
+[T15 主1] 敌方 异能结算: Mossborn Hydra
+[T15 主1] 指示物: Mossborn Hydra +28 指示物#1
+[T15 主1] 敌方 异能结算: Bristly Bill, Spine Sower
+[T15 主1] 指示物: Bristly Bill, Spine Sower +15 指示物#1
+[T15 主1] 指示物: Traveling Chocobo +15 指示物#1
+[T15 主1] 指示物: Icetill Explorer +14 指示物#1
+[T15 主1] 指示物: Sazh's Chocobo +8 指示物#1
+[T15 主1] 指示物: Mossborn Hydra +56 指示物#1
+[T15 战斗伤害] 伤害: Icetill Explorer 对 Enlightened Confidant 造成 31 点伤害
+[T15 战斗伤害] 伤害: Bristly Bill, Spine Sower 对 Ruin-Lurker Bat 造成 32 点伤害
+[T15 战斗伤害] 伤害: Traveling Chocobo 对 Hinterland Sanctifier 造成 33 点伤害
+[T15 战斗伤害] 伤害: Sazh's Chocobo 对 Enduring Innocence 造成 16 点伤害
+[T15 战斗伤害] 伤害: Enlightened Confidant 对 Icetill Explorer 造成 2 点伤害
+[T15 战斗伤害] 伤害: Ruin-Lurker Bat 对 Bristly Bill, Spine Sower 造成 1 点伤害
+[T15 战斗伤害] 伤害: Enduring Innocence 对 Sazh's Chocobo 造成 2 点伤害
+[T15 战斗伤害] 伤害: Hinterland Sanctifier 对 Traveling Chocobo 造成 1 点伤害
+[T15 战斗伤害] 我方 的 Ruin-Lurker Bat 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Hinterland Sanctifier 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Enlightened Confidant 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T15 战斗伤害] 生命变化: 我方 13 -> 18 (+5) [来自 Enduring Innocence]
+[T15 战斗伤害] 我方 异能结算: Enduring Innocence
+[T15 战斗伤害] 我方 的 Enduring Innocence 从坟场回到战场
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Authority of the Consuls
+[T16 主1] 我方 下地: Plains
+[T16 主1] 我方 施放: Authority of the Consuls
+[T16 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 Tato 获胜 (Concede) | 总回合(半回合): 16 ===

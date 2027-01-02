@@ -1,0 +1,227 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : b359f426-43a3-49da-a4a4-cbf85cb119a7
+开始时间 : 2027-1-2T15:22:36
+结束时间 : 2027-1-2T15:31:36
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 敌方 K@Z  vs  我方 cureall
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 敌方=10, 我方=6 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Plains, Ajani Resolute, Authority of the Consuls, Restoration Magic, Plains, Plains, Unflinching Hortimancer
+我方牌表 : (60张) 1x Abandoned Air Temple, 3x Ajani Resolute, 2x Ajani's Pridemate, 2x Authority of the Consuls, 2x Enduring Innocence, 2x Enlightened Confidant, 2x Erode, 2x Essence Channeler, 1x Exemplar of Light, 3x Haliya, Guided by Light, 4x Hinterland Sanctifier, 1x Parting Gust, 21x Plains, 1x Political Triumph, 2x Restoration Magic, 2x Ruin-Lurker Bat, 2x Sheltered by Ghosts, 1x Stroke of Midnight, 1x Sun-Blessed Healer, 1x Teyo, Lightshield Expert, 2x Unflinching Hortimancer, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 K@Z] ---
+[T1 主1] 敌方 下地: Multiversal Passage
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Authority of the Consuls
+[T2 主1] 我方 结算进场: Authority of the Consuls
+
+--- Turn 3 [敌方 K@Z] ---
+[T3 主1] 敌方 下地: Gleaming Bastion
+[T3 主1] 敌方 施放: Builder's Talent
+[T3 主1] 敌方 结算进场: Builder's Talent
+[T3 主1] 敌方 异能结算: Builder's Talent
+[T3 主1] 敌方 派出衍生物: Wall [来自 Builder's Talent]
+[T3 主1] 我方 异能结算: Authority of the Consuls
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Authority of the Consuls]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Abandoned Air Temple
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Unflinching Hortimancer
+[T4 主1] 我方 结算进场: Unflinching Hortimancer
+
+--- Turn 5 [敌方 K@Z] ---
+[T5 主1] 敌方 下地: Island
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Stroke of Midnight
+[T6 主1] 我方 下地: Abandoned Air Temple
+[T6 主1] 我方 施放: Ajani Resolute
+[T6 主1] 我方 结算进场: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +2 忠诚
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Ajani Resolute]
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +1 忠诚
+[T6 主1] 我方 异能结算: Unflinching Hortimancer
+[T6 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T6 战斗伤害] 伤害: Unflinching Hortimancer 对 Wall 造成 3 点伤害
+[T6 结束] 敌方 施放: Thirst for Knowledge
+[T6 结束] 敌方 弃牌: Picklock Prankster // Free the Fae [来自 Thirst for Knowledge]
+[T6 结束] 敌方 弃牌: Marang River Regent // Coil and Catch [来自 Thirst for Knowledge]
+[T6 结束] 敌方 结算进坟场: Thirst for Knowledge
+
+--- Turn 7 [敌方 K@Z] ---
+[T7 主1] 敌方 下地: Plains
+[T7 主1] 敌方 施放: Malfunctioning Holodeck
+[T7 主1] 敌方 结算进场: Malfunctioning Holodeck
+[T7 主1] 我方 施放: Restoration Magic
+[T7 主1] 我方 施放选项: 模式选择 (ability#189092)
+[T7 主1] 我方 结算进坟场: Restoration Magic
+[T7 主1] 敌方 异能结算: Builder's Talent
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Enduring Innocence
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Enduring Innocence
+[T8 主1] 我方 结算进场: Enduring Innocence
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Ajani Resolute]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 主1] 我方 异能结算: Unflinching Hortimancer
+[T8 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T8 战斗伤害] 伤害: Unflinching Hortimancer 对 敌方 K@Z 造成 4 点伤害
+[T8 战斗伤害] 生命变化: 敌方 20 -> 16 (-4) [来自 Unflinching Hortimancer]
+
+--- Turn 9 [敌方 K@Z] ---
+[T9 主1] 敌方 下地: Multiversal Passage
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Ajani Resolute
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Unflinching Hortimancer
+[T10 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T10 战斗伤害] 伤害: Unflinching Hortimancer 对 Wall 造成 5 点伤害
+[T10 战斗伤害] 敌方 的 Wall 致命伤害死亡进坟场
+[T10 结束] 敌方 施放: Coil and Catch
+[T10 结束] 敌方 弃牌: Deep Space 9 [来自 Coil and Catch]
+[T10 结束] 敌方 结算进入牌库: Coil and Catch
+[T10 结束] 敌方 洗牌库 [来自 Coil and Catch]
+
+--- Turn 11 [敌方 K@Z] ---
+[T11 主1] 敌方 下地: Mistrise Village
+[T11 主1] 敌方 异能结算: Builder's Talent
+[T11 主1] 敌方 的 Deep Space 9 从坟场回到战场 [来自 Builder's Talent]
+[T11 主1] 我方 施放: Stroke of Midnight
+[T11 主1] 敌方 的 Deep Space 9 被消灭进坟场 [来自 Stroke of Midnight]
+[T11 主1] 我方 结算进坟场: Stroke of Midnight
+[T11 主1] 敌方 派出衍生物: Human [来自 Stroke of Midnight]
+[T11 主1] 我方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Authority of the Consuls]
+[T11 主1] 我方 异能结算: Ajani Resolute
+[T11 主1] 指示物: Ajani Resolute +1 忠诚
+[T11 主1] 我方 异能结算: Unflinching Hortimancer
+[T11 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T11 主1] 敌方 异能结算: Deep Space 9
+[T11 主1] 敌方 的 Gleaming Bastion 从牌库被放逐 [来自 Deep Space 9]
+[T11 主1] 敌方 的 Tune Up 从牌库被放逐 [来自 Deep Space 9]
+[T11 主1] 敌方 的 Extinguisher Battleship 从牌库被放逐 [来自 Deep Space 9]
+[T11 主1] 敌方 的 Waxen Shapethief 从牌库被放逐 [来自 Deep Space 9]
+[T11 主1] 敌方 Extinguisher Battleship: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T11 主1] 敌方 Gleaming Bastion: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T11 主1] 敌方 Waxen Shapethief: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T11 主1] 敌方 异能结算: Builder's Talent
+[T11 主1] 指示物: Human +1 指示物#1
+[T11 主1] 敌方 异能结算: Extinguisher Battleship
+[T11 主1] 我方 的 Abandoned Air Temple 被消灭进坟场 [来自 Extinguisher Battleship]
+[T11 主1] 伤害: Extinguisher Battleship 对 Unflinching Hortimancer 造成 4 点伤害
+[T11 主1] 伤害: Extinguisher Battleship 对 Enduring Innocence 造成 4 点伤害
+[T11 主1] 伤害: Extinguisher Battleship 对 Human 造成 4 点伤害
+[T11 主1] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T11 主1] 敌方 的 Human 致命伤害死亡进坟场
+[T11 主1] 我方 异能结算: Enduring Innocence
+[T11 主1] 我方 的 Enduring Innocence 从坟场回到战场
+[T11 主1] 敌方 异能结算: Waxen Shapethief
+[T11 主1] 我方 的 Ajani Resolute 从战场被放逐 [来自 Waxen Shapethief]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Political Triumph
+[T12 主1] 我方 施放: Political Triumph
+[T12 主1] 我方 结算进场: Political Triumph
+[T12 主1] 我方 施放: Ajani Resolute
+[T12 主1] 我方 结算进场: Ajani Resolute
+[T12 主1] 指示物: Ajani Resolute +2 忠诚
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Ajani Resolute]
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 指示物: Ajani Resolute +1 忠诚
+[T12 主1] 我方 异能结算: Unflinching Hortimancer
+[T12 主1] 指示物: Unflinching Hortimancer +1 指示物#1
+[T12 战斗伤害] 伤害: Unflinching Hortimancer 对 敌方 K@Z 造成 7 点伤害
+[T12 战斗伤害] 生命变化: 敌方 16 -> 9 (-7) [来自 Unflinching Hortimancer]
+
+--- Turn 13 [敌方 K@Z] ---
+[T13 主1] 敌方 下地: Deserted Beach
+[T13 主1] 敌方 施放: Day of Judgment
+[T13 主1] 我方 的 Unflinching Hortimancer 被消灭进坟场 [来自 Day of Judgment]
+[T13 主1] 敌方 结算进坟场: Day of Judgment
+[T13 主1] 敌方 施放: Tune Up
+[T13 主1] 敌方 的 Deep Space 9 从坟场回到战场 [来自 Tune Up]
+[T13 主1] 敌方 结算进坟场: Tune Up
+[T13 主1] 敌方 异能结算: Deep Space 9
+[T13 主1] 敌方 的 Island 从牌库被放逐 [来自 Deep Space 9]
+[T13 主1] 敌方 的 Malfunctioning Holodeck 从牌库被放逐 [来自 Deep Space 9]
+[T13 主1] 敌方 的 Chart a Course 从牌库被放逐 [来自 Deep Space 9]
+[T13 主1] 敌方 的 Chart a Course 从牌库被放逐 [来自 Deep Space 9]
+[T13 主1] 敌方 Malfunctioning Holodeck: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T13 主1] 敌方 Island: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T13 主1] 敌方 异能结算: Malfunctioning Holodeck
+[T13 主1] 我方 的 Ajani Resolute 从战场被放逐 [来自 Malfunctioning Holodeck]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Plains
+
+--- Turn 15 [敌方 K@Z] ---
+[T15 维持] 敌方 异能结算: Deep Space 9
+[T15 维持] 敌方 的 Deep Space 9 从牌库被放逐
+[T15 维持] 敌方 的 Mistrise Village 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Starting Town 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Thirst for Knowledge 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 Deep Space 9: 放逐区 -> 战场 (Put)
+[T15 维持] 敌方 Mistrise Village: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 Starting Town: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 的 Deep Space 9 传奇规则进坟场
+[T15 维持] 敌方 异能结算: Deep Space 9
+[T15 维持] 敌方 的 Deserted Beach 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Deep Space 9 从牌库被放逐
+[T15 维持] 敌方 的 Seasoned Cryomancer 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Marang River Regent // Coil and Catch 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 Deep Space 9: 放逐区 -> 战场 (Put)
+[T15 维持] 敌方 Deserted Beach: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 Marang River Regent // Coil and Catch: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 Seasoned Cryomancer: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 的 Deep Space 9 传奇规则进坟场
+[T15 维持] 我方 异能结算: Authority of the Consuls
+[T15 维持] 生命变化: 我方 26 -> 27 (+1) [来自 Authority of the Consuls]
+[T15 维持] 我方 异能结算: Authority of the Consuls
+[T15 维持] 生命变化: 我方 27 -> 28 (+1) [来自 Authority of the Consuls]
+[T15 维持] 敌方 异能结算: Builder's Talent
+[T15 维持] 指示物: Marang River Regent // Coil and Catch +1 指示物#1
+[T15 维持] 敌方 异能结算: Marang River Regent // Coil and Catch
+[T15 维持] 敌方 的 Builder's Talent 从战场回到手牌 [来自 Marang River Regent // Coil and Catch]
+[T15 维持] 我方 的 Authority of the Consuls 从战场回到手牌 [来自 Marang River Regent // Coil and Catch]
+[T15 维持] 展示卡牌 (敌方): [Builder's Talent]
+[T15 维持] 敌方 异能结算: Deep Space 9
+[T15 维持] 敌方 的 Island 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Starting Town 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Malfunctioning Holodeck 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 的 Spectacular Pileup 从牌库被放逐 [来自 Deep Space 9]
+[T15 维持] 敌方 Starting Town: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 Island: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 Malfunctioning Holodeck: 放逐区 -> 战场 (Put) [来自 Deep Space 9]
+[T15 维持] 敌方 异能结算: Malfunctioning Holodeck
+[T15 维持] 我方 的 Enduring Innocence 从战场被放逐 [来自 Malfunctioning Holodeck]
+[T15 维持] 敌方 异能结算: Seasoned Cryomancer
+[T15 维持] 敌方 弃牌: Omniscience [来自 Seasoned Cryomancer]
+[T15 维持] 敌方 弃牌: Plains [来自 Seasoned Cryomancer]
+[T15 维持] 敌方 异能结算: Seasoned Cryomancer
+[T15 主1] 敌方 施放: Builder's Talent
+[T15 主1] 敌方 结算进场: Builder's Talent
+[T15 主1] 敌方 异能结算: Builder's Talent
+[T15 主1] 敌方 派出衍生物: Wall [来自 Builder's Talent]
+[T15 主1] 敌方 异能结算: Builder's Talent
+[T15 主1] 敌方 的 Omniscience 从坟场回到战场 [来自 Builder's Talent]
+[T15 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 K@Z 获胜 (Concede) | 总回合(半回合): 15 ===

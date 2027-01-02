@@ -1,0 +1,134 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 85b799ff-9d82-42fe-a2be-cc717b51eb9e
+开始时间 : 2027-1-2T15:31:36
+结束时间 : 2027-1-2T15:38:36
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 敌方 bebbe  vs  我方 cureall
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 敌方=9, 我方=1 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Enduring Innocence, Abandoned Air Temple, Enlightened Confidant, Restoration Magic, Way of the Mentor, Plains, Sheltered by Ghosts
+我方牌表 : (60张) 1x Abandoned Air Temple, 3x Ajani Resolute, 2x Ajani's Pridemate, 2x Authority of the Consuls, 2x Enduring Innocence, 2x Enlightened Confidant, 2x Erode, 2x Essence Channeler, 1x Exemplar of Light, 3x Haliya, Guided by Light, 4x Hinterland Sanctifier, 1x Parting Gust, 21x Plains, 1x Political Triumph, 2x Restoration Magic, 2x Ruin-Lurker Bat, 2x Sheltered by Ghosts, 1x Stroke of Midnight, 1x Sun-Blessed Healer, 1x Teyo, Lightshield Expert, 2x Unflinching Hortimancer, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 bebbe] ---
+[T1 主1] 敌方 下地: Island
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+
+--- Turn 3 [敌方 bebbe] ---
+[T3 主1] 敌方 下地: Secluded Courtyard
+[T3 主1] 敌方 施放: Flamebraider
+[T3 主1] 敌方 结算进场: Flamebraider
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Plains
+[T4 主1] 我方 下地: Abandoned Air Temple
+[T4 主1] 我方 施放: Enlightened Confidant
+[T4 主1] 我方 结算进场: Enlightened Confidant
+
+--- Turn 5 [敌方 bebbe] ---
+[T5 主1] 敌方 下地: Eclipsed Realms
+[T5 主1] 敌方 施放: Flamebraider
+[T5 主1] 敌方 结算进场: Flamebraider
+[T5 主1] 敌方 施放: Ashling, Rekindled // Ashling, Rimebound
+[T5 主1] 敌方 结算进场: Ashling, Rekindled // Ashling, Rimebound
+[T5 主1] 敌方 异能结算: Ashling, Rekindled // Ashling, Rimebound
+[T5 主1] 敌方 弃牌: Island [来自 Ashling, Rekindled // Ashling, Rimebound]
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Ruin-Lurker Bat
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Enduring Innocence
+[T6 主1] 我方 结算进场: Enduring Innocence
+
+--- Turn 7 [敌方 bebbe] ---
+[T7 主1] 敌方 异能结算: Ashling, Rekindled // Ashling, Rimebound
+[T7 主1] 敌方 异能结算: Ashling, Rimebound
+[T7 主1] 敌方 下地: Mountain
+[T7 主1] 敌方 施放: Roaming Throne
+[T7 主1] 敌方 结算进场: Roaming Throne
+[T7 主1] 敌方 施放: Beza, the Bounding Spring
+[T7 主1] 敌方 结算进场: Beza, the Bounding Spring
+[T7 主1] 敌方 异能结算: Beza, the Bounding Spring
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Ajani Resolute
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Ajani Resolute
+[T8 主1] 我方 结算进场: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +2 忠诚
+[T8 主1] 我方 施放: Ruin-Lurker Bat
+[T8 主1] 我方 结算进场: Ruin-Lurker Bat
+[T8 主1] 我方 异能结算: Enduring Innocence
+[T8 主1] 我方 抓牌: Plains [来自 Enduring Innocence]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Ajani Resolute]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 结束] 我方 异能结算: Enlightened Confidant
+[T8 结束] 我方 刺探置入坟场: Restoration Magic [来自 Enlightened Confidant]
+
+--- Turn 9 [敌方 bebbe] ---
+[T9 主1] 敌方 异能结算: Ashling, Rimebound
+[T9 主1] 敌方 施放: Ashling's Command
+[T9 主1] 我方 施放: Restoration Magic
+[T9 主1] 我方 施放选项: 模式选择 (ability#189092)
+[T9 主1] 我方 结算进坟场: Restoration Magic
+[T9 主1] 伤害: Ashling's Command 对 Enlightened Confidant 造成 2 点伤害
+[T9 主1] 伤害: Ashling's Command 对 Enduring Innocence 造成 2 点伤害
+[T9 主1] 伤害: Ashling's Command 对 Ruin-Lurker Bat 造成 2 点伤害
+[T9 主1] 敌方 结算进坟场: Ashling's Command
+[T9 主1] 我方 的 Enduring Innocence 致命伤害死亡进坟场
+[T9 主1] 我方 的 Ruin-Lurker Bat 致命伤害死亡进坟场
+[T9 主1] 我方 异能结算: Enduring Innocence
+[T9 主1] 我方 的 Enduring Innocence 从坟场回到战场
+[T9 主1] 敌方 施放: Wistfulness
+[T9 主1] 敌方 结算进场: Wistfulness
+[T9 主1] 敌方 异能结算: Wistfulness
+[T9 主1] 我方 的 Enduring Innocence 从战场被放逐 [来自 Wistfulness]
+[T9 主1] 敌方 异能结算: Wistfulness
+[T9 主1] 敌方 弃牌: Wistfulness
+[T9 主1] 敌方 异能结算: Wistfulness
+[T9 主1] 敌方 弃牌: Starting Town [来自 Wistfulness]
+[T9 主1] 敌方 异能结算: Wistfulness
+[T9 主1] 敌方 弃牌: Ashling, Rekindled // Ashling, Rimebound [来自 Wistfulness]
+[T9 主1] 敌方 下地: Cavern of Souls
+[T9 战斗伤害] 伤害: Beza, the Bounding Spring 对 Enlightened Confidant 造成 4 点伤害
+[T9 战斗伤害] 伤害: Roaming Throne 对 Ajani Resolute 造成 4 点伤害
+[T9 战斗伤害] 伤害: Enlightened Confidant 对 Beza, the Bounding Spring 造成 2 点伤害
+[T9 战斗伤害] 指示物: Ajani Resolute -3 忠诚
+[T9 战斗伤害] 我方 的 Ajani Resolute 忠诚归零进坟场
+[T9 战斗伤害] 生命变化: 我方 21 -> 23 (+2) [来自 Enlightened Confidant]
+[T9 战斗伤害] 我方 异能结算: Ajani Resolute
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Plains
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 施放: Way of the Mentor
+[T10 主1] 我方 结算进场: Way of the Mentor
+[T10 主1] 我方 异能结算: Way of the Mentor
+[T10 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T10 主1] 指示物: Jace +5 忠诚
+[T10 主1] 指示物: Jace -3 忠诚
+[T10 主1] 我方 异能结算: Jace
+[T10 主1] 我方 抓牌: Plains [来自 Jace]
+[T10 主1] 我方 施放: Sheltered by Ghosts
+[T10 主1] 我方 结算进场: Sheltered by Ghosts
+[T10 主1] 贴附: Sheltered by Ghosts -> Enlightened Confidant
+[T10 主1] 我方 异能结算: Sheltered by Ghosts
+[T10 主1] 敌方 的 Ashling, Rekindled // Ashling, Rimebound 从战场被放逐 [来自 Sheltered by Ghosts]
+
+--- Turn 11 [敌方 bebbe] ---
+[T11 主1] 敌方 施放: Ashling's Command
+[T11 主1] 伤害: Ashling's Command 对 Enlightened Confidant 造成 2 点伤害
+[T11 主1] 敌方 结算进坟场: Ashling's Command
+[T11 主1] 我方 的 Enlightened Confidant 致命伤害死亡进坟场
+[T11 主1] 我方 的灵气 Sheltered by Ghosts 脱落进坟场
+[T11 主1] 敌方 的 Ashling, Rekindled // Ashling, Rimebound 从放逐区回到战场 [来自 Sheltered by Ghosts]
+[T11 主1] 我方 主动投降
+
+============================================================
+=== 对局结束: 敌方 bebbe 获胜 (Concede) | 总回合(半回合): 11 ===

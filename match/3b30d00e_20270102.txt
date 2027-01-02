@@ -1,0 +1,171 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 3b30d00e-bf4d-43f3-9d11-19ab8db6594c
+开始时间 : 2027-1-2T15:57:47
+结束时间 : 2027-1-2T16:06:46
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 我方 cureall  vs  敌方 LedCursar
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 我方=1, 敌方=20 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Hinterland Sanctifier, Ajani's Pridemate, Plains, Plains, Plains, Ajani Resolute, Sheltered by Ghosts
+我方牌表 : (60张) 1x Abandoned Air Temple, 3x Ajani Resolute, 2x Ajani's Pridemate, 2x Authority of the Consuls, 2x Enduring Innocence, 2x Enlightened Confidant, 2x Erode, 2x Essence Channeler, 1x Exemplar of Light, 2x Haliya, Guided by Light, 4x Hinterland Sanctifier, 1x Parting Gust, 21x Plains, 1x Political Triumph, 2x Restoration Magic, 2x Ruin-Lurker Bat, 2x Sheltered by Ghosts, 2x Sudden Strike, 1x Sun-Blessed Healer, 1x Teyo, Lightshield Expert, 2x Unflinching Hortimancer, 2x Way of the Mentor
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 LedCursar] ---
+[T1 主1] 敌方 下地: Blooming Marsh
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Hinterland Sanctifier
+[T2 主1] 我方 结算进场: Hinterland Sanctifier
+
+--- Turn 3 [敌方 LedCursar] ---
+[T3 主1] 敌方 下地: Forest
+[T3 主1] 敌方 施放: Nowhere to Run
+[T3 主1] 敌方 结算进场: Nowhere to Run
+[T3 主1] 敌方 异能结算: Nowhere to Run
+[T3 主1] 我方 的 Hinterland Sanctifier 防御力归零进坟场
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Hinterland Sanctifier
+[T4 主1] 我方 下地: Plains
+[T4 主1] 我方 施放: Ajani's Pridemate
+[T4 主1] 我方 结算进场: Ajani's Pridemate
+
+--- Turn 5 [敌方 LedCursar] ---
+[T5 主1] 敌方 施放: Nowhere to Run
+[T5 主1] 敌方 结算进场: Nowhere to Run
+[T5 主1] 敌方 异能结算: Nowhere to Run
+[T5 主1] 我方 的 Ajani's Pridemate 防御力归零进坟场
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Plains
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Hinterland Sanctifier
+[T6 主1] 我方 结算进场: Hinterland Sanctifier
+[T6 主1] 我方 施放: Ajani Resolute
+[T6 主1] 我方 结算进场: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +2 忠诚
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Ajani Resolute]
+[T6 主1] 我方 异能结算: Ajani Resolute
+[T6 主1] 指示物: Ajani Resolute +1 忠诚
+
+--- Turn 7 [敌方 LedCursar] ---
+[T7 主1] 敌方 下地: Forest
+[T7 主1] 敌方 施放: Chief Warg's Company
+[T7 主1] 敌方 结算进场: Chief Warg's Company
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Plains
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Sheltered by Ghosts
+[T8 主1] 我方 结算进场: Sheltered by Ghosts
+[T8 主1] 贴附: Sheltered by Ghosts -> Hinterland Sanctifier
+[T8 主1] 我方 异能结算: Sheltered by Ghosts
+[T8 主1] 敌方 的 Chief Warg's Company 从战场被放逐 [来自 Sheltered by Ghosts]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Ajani Resolute]
+[T8 主1] 我方 异能结算: Ajani Resolute
+[T8 主1] 指示物: Ajani Resolute +1 忠诚
+[T8 战斗伤害] 伤害: Hinterland Sanctifier 对 敌方 LedCursar 造成 2 点伤害
+[T8 战斗伤害] 生命变化: 我方 22 -> 24 (+2) [来自 Hinterland Sanctifier]
+[T8 战斗伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Hinterland Sanctifier]
+[T8 战斗伤害] 我方 异能结算: Ajani Resolute
+[T8 战斗伤害] 指示物: Ajani Resolute +1 忠诚
+
+--- Turn 9 [敌方 LedCursar] ---
+[T9 主1] 敌方 下地: Swamp
+[T9 主1] 敌方 施放: Bejeweled Warg
+[T9 主1] 敌方 结算进场: Bejeweled Warg
+[T9 主1] 敌方 施放: Bejeweled Warg
+[T9 主1] 敌方 结算进场: Bejeweled Warg
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Authority of the Consuls
+[T10 主1] 我方 下地: Plains
+[T10 主1] 我方 施放: Authority of the Consuls
+[T10 主1] 我方 结算进场: Authority of the Consuls
+[T10 主1] 指示物: Ajani Resolute -4 忠诚
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T10 主1] 我方 异能结算: Hinterland Sanctifier
+[T10 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Hinterland Sanctifier]
+[T10 主1] 我方 异能结算: Ajani Resolute
+[T10 主1] 指示物: Ajani Resolute +1 忠诚
+[T10 主1] 我方 异能结算: Ajani's Pridemate
+[T10 主1] 指示物: Ajani's Pridemate +1 指示物#1
+
+--- Turn 11 [敌方 LedCursar] ---
+[T11 宣告阻挡] 敌方 施放: Head of the Hunt
+[T11 宣告阻挡] 敌方 结算进场: Head of the Hunt
+[T11 宣告阻挡] 我方 异能结算: Authority of the Consuls
+[T11 宣告阻挡] 生命变化: 我方 25 -> 26 (+1) [来自 Authority of the Consuls]
+[T11 宣告阻挡] 我方 异能结算: Ajani Resolute
+[T11 宣告阻挡] 指示物: Ajani Resolute +1 忠诚
+[T11 宣告阻挡] 我方 异能结算: Ajani's Pridemate
+[T11 宣告阻挡] 指示物: Ajani's Pridemate +1 指示物#1
+[T11 战斗伤害] 伤害: Bejeweled Warg 对 Ajani's Pridemate 造成 3 点伤害
+[T11 战斗伤害] 伤害: Ajani's Pridemate 对 Bejeweled Warg 造成 4 点伤害
+[T11 战斗伤害] 伤害: Bejeweled Warg 对 我方 cureall 造成 3 点伤害
+[T11 战斗伤害] 敌方 的 Bejeweled Warg 致命伤害死亡进坟场
+[T11 战斗伤害] 生命变化: 我方 26 -> 23 (-3) [来自 Bejeweled Warg]
+[T11 战斗伤害] 敌方 异能结算: Bejeweled Warg
+[T11 战斗伤害] 指示物: Head of the Hunt +1 指示物#1
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Restoration Magic
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Ajani Resolute]
+[T12 主1] 我方 异能结算: Ajani Resolute
+[T12 主1] 指示物: Ajani Resolute +1 忠诚
+[T12 主1] 我方 异能结算: Ajani's Pridemate
+[T12 主1] 指示物: Ajani's Pridemate +1 指示物#1
+
+--- Turn 13 [敌方 LedCursar] ---
+[T13 主1] 敌方 施放: Desolation Prowler
+[T13 主1] 敌方 结算进场: Desolation Prowler
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 我方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Parting Gust
+[T14 主1] 指示物: Ajani Resolute -4 忠诚
+[T14 主1] 我方 异能结算: Ajani Resolute
+[T14 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T14 主1] 我方 异能结算: Hinterland Sanctifier
+[T14 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Hinterland Sanctifier]
+[T14 主1] 我方 异能结算: Ajani Resolute
+[T14 主1] 指示物: Ajani Resolute +1 忠诚
+[T14 主1] 我方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T14 主1] 我方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
+
+--- Turn 15 [敌方 LedCursar] ---
+[T15 主1] 敌方 施放: The Chief Warg
+[T15 主1] 敌方 结算进场: The Chief Warg
+[T15 主1] 我方 施放: Parting Gust
+[T15 主1] 我方 施放选项: AdditionalCost
+[T15 主1] 敌方 的 The Chief Warg 从战场被放逐 [来自 Parting Gust]
+[T15 主1] 我方 结算进坟场: Parting Gust
+[T15 主1] 敌方 派出衍生物: Fish [来自 Parting Gust]
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Authority of the Consuls]
+[T15 主1] 我方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 我方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 我方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Authority of the Consuls]
+
+============================================================
+=== 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 15 ===

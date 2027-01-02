@@ -1,0 +1,1075 @@
+=== MTGA 对局流水账 (逐行事实版) ===
+Match ID : 7f56e288-9631-4a1e-8141-851d4dcf68fa
+开始时间 : 2027-1-2T16:06:46
+结束时间 : 2027-1-2T16:33:09
+赛制模式 : Ranked/BO1 (Event: Ladder)
+对阵双方 : 敌方 8460  vs  我方 cureall
+我的套牌 : 3-lifegain std VE
+掷骰先后 : 敌方=13, 我方=4 -> 敌方先手 | 我方调度次数: 0
+我方起手 : Teyo, Lightshield Expert, Authority of the Consuls, Enduring Innocence, Plains, Plains, Plains, Erode
+============================================================
+[开局] 我方 决定保留手牌
+
+--- Turn 1 [敌方 8460] ---
+[T1 主1] 敌方 下地: Temple Garden
+[T1 主1] 生命变化: 敌方 20 -> 18 (-2)
+[T1 主1] 敌方 施放: Authority of the Consuls
+[T1 主1] 敌方 结算进场: Authority of the Consuls
+
+--- Turn 2 [我方 cureall] ---
+[T2 抓牌] 我方 抓牌: Plains
+[T2 主1] 我方 下地: Plains
+[T2 主1] 我方 施放: Authority of the Consuls
+[T2 主1] 我方 结算进场: Authority of the Consuls
+
+--- Turn 3 [敌方 8460] ---
+[T3 主1] 敌方 下地: Overgrown Farmland
+[T3 主1] 敌方 施放: Virulent Emissary
+[T3 主1] 敌方 结算进场: Virulent Emissary
+[T3 主1] 我方 异能结算: Authority of the Consuls
+[T3 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Authority of the Consuls]
+
+--- Turn 4 [我方 cureall] ---
+[T4 抓牌] 我方 抓牌: Authority of the Consuls
+[T4 主1] 我方 下地: Plains
+
+--- Turn 5 [敌方 8460] ---
+[T5 主1] 敌方 下地: Forest
+[T5 主1] 敌方 施放: Ajani Resolute
+[T5 主1] 敌方 结算进场: Ajani Resolute
+[T5 主1] 指示物: Ajani Resolute +2 忠诚
+[T5 主1] 敌方 施放: Haliya, Guided by Light
+[T5 主1] 我方 施放: Erode
+[T5 主1] 敌方 的 Ajani Resolute 被消灭进坟场 [来自 Erode]
+[T5 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Erode]
+[T5 主1] 敌方 洗牌库 [来自 Erode]
+[T5 主1] 我方 结算进坟场: Erode
+[T5 主1] 敌方 结算进场: Haliya, Guided by Light
+[T5 主1] 我方 异能结算: Authority of the Consuls
+[T5 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Authority of the Consuls]
+[T5 主1] 敌方 异能结算: Virulent Emissary
+[T5 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Virulent Emissary]
+[T5 主1] 敌方 异能结算: Haliya, Guided by Light
+[T5 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Haliya, Guided by Light]
+[T5 战斗伤害] 伤害: Virulent Emissary 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 生命变化: 我方 22 -> 21 (-1) [来自 Virulent Emissary]
+[T5 结束] 敌方 异能结算: Haliya, Guided by Light
+[T5 结束] 敌方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 6 [我方 cureall] ---
+[T6 抓牌] 我方 抓牌: Haliya, Guided by Light
+[T6 主1] 我方 下地: Plains
+[T6 主1] 我方 施放: Enduring Innocence
+[T6 主1] 我方 结算进场: Enduring Innocence
+[T6 主1] 敌方 异能结算: Authority of the Consuls
+[T6 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Authority of the Consuls]
+
+--- Turn 7 [敌方 8460] ---
+[T7 主1] 敌方 施放: Professor Dellian Fel
+[T7 主1] 敌方 结算进场: Professor Dellian Fel
+[T7 主1] 指示物: Professor Dellian Fel +5 忠诚
+[T7 主1] 敌方 异能结算: Professor Dellian Fel
+[T7 主1] 生命变化: 敌方 21 -> 20 (-1) [来自 Professor Dellian Fel]
+[T7 主1] 敌方 下地: Godless Shrine
+[T7 主1] 生命变化: 敌方 20 -> 18 (-2)
+
+--- Turn 8 [我方 cureall] ---
+[T8 抓牌] 我方 抓牌: Sun-Blessed Healer
+[T8 主1] 我方 下地: Plains
+[T8 主1] 我方 施放: Haliya, Guided by Light
+[T8 主1] 我方 结算进场: Haliya, Guided by Light
+[T8 主1] 敌方 异能结算: Authority of the Consuls
+[T8 主1] 生命变化: 敌方 18 -> 19 (+1) [来自 Authority of the Consuls]
+[T8 主1] 我方 异能结算: Haliya, Guided by Light
+[T8 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Haliya, Guided by Light]
+[T8 主1] 我方 施放: Authority of the Consuls
+[T8 主1] 我方 结算进场: Authority of the Consuls
+[T8 结束] 我方 异能结算: Haliya, Guided by Light
+[T8 结束] 我方 跃迁放逐(Warp): Haliya, Guided by Light
+
+--- Turn 9 [敌方 8460] ---
+[T9 主1] 敌方 施放: Way of the Paradox
+[T9 主1] 敌方 结算进场: Way of the Paradox
+[T9 主1] 敌方 异能结算: Way of the Paradox
+[T9 主1] 敌方 派出衍生物: Jace [来自 Way of the Paradox]
+[T9 主1] 指示物: Jace +5 忠诚
+[T9 主1] 敌方 施放: Enlightened Confidant
+[T9 主1] 敌方 结算进场: Enlightened Confidant
+[T9 主1] 我方 异能结算: Authority of the Consuls
+[T9 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Authority of the Consuls]
+[T9 主1] 我方 异能结算: Authority of the Consuls
+[T9 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Authority of the Consuls]
+[T9 主1] 敌方 异能结算: Virulent Emissary
+[T9 主1] 生命变化: 敌方 19 -> 20 (+1) [来自 Virulent Emissary]
+[T9 主1] 指示物: Professor Dellian Fel +2 忠诚
+[T9 主1] 敌方 异能结算: Way of the Paradox
+[T9 主1] 生命变化: 敌方 20 -> 21 (+1) [来自 Way of the Paradox]
+[T9 主1] 敌方 异能结算: Professor Dellian Fel
+[T9 主1] 生命变化: 敌方 21 -> 24 (+3) [来自 Professor Dellian Fel]
+[T9 主1] 指示物: Jace -3 忠诚
+[T9 主1] 敌方 异能结算: Way of the Paradox
+[T9 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 Way of the Paradox]
+[T9 主1] 敌方 异能结算: Jace
+[T9 结束] 敌方 异能结算: Enlightened Confidant
+[T9 结束] 敌方 刺探置入坟场: Virulent Emissary [来自 Enlightened Confidant]
+[T9 结束] 展示卡牌 (敌方): [Virulent Emissary]
+[T9 结束] 我方 施放: Teyo, Lightshield Expert
+[T9 结束] 我方 结算进场: Teyo, Lightshield Expert
+[T9 结束] 我方 异能结算: Teyo, Lightshield Expert
+[T9 结束] 指示物: Enduring Innocence +1 指示物#1
+[T9 结束] 我方 异能结算: Enduring Innocence
+[T9 结束] 我方 抓牌: Sudden Strike [来自 Enduring Innocence]
+[T9 结束] 敌方 异能结算: Authority of the Consuls
+[T9 结束] 生命变化: 敌方 25 -> 26 (+1) [来自 Authority of the Consuls]
+
+--- Turn 10 [我方 cureall] ---
+[T10 抓牌] 我方 抓牌: Political Triumph
+[T10 战斗伤害] 伤害: Enduring Innocence 对 Virulent Emissary 造成 3 点伤害
+[T10 战斗伤害] 伤害: Teyo, Lightshield Expert 对 Professor Dellian Fel 造成 1 点伤害
+[T10 战斗伤害] 伤害: Virulent Emissary 对 Enduring Innocence 造成 1 点伤害
+[T10 战斗伤害] 指示物: Professor Dellian Fel -1 忠诚
+[T10 战斗伤害] 敌方 的 Virulent Emissary 致命伤害死亡进坟场
+[T10 战斗伤害] 我方 的 Enduring Innocence 死触死亡进坟场
+[T10 战斗伤害] 生命变化: 我方 24 -> 27 (+3) [来自 Enduring Innocence]
+[T10 战斗伤害] 我方 异能结算: Enduring Innocence
+[T10 战斗伤害] 我方 的 Enduring Innocence 从坟场回到战场
+[T10 主2] 我方 施放: Sun-Blessed Healer
+[T10 主2] 我方 施放选项: Done
+[T10 主2] 我方 结算进场: Sun-Blessed Healer
+[T10 主2] 敌方 异能结算: Authority of the Consuls
+[T10 主2] 生命变化: 敌方 26 -> 27 (+1) [来自 Authority of the Consuls]
+
+--- Turn 11 [敌方 8460] ---
+[T11 主1] 敌方 施放: Elspeth, Storm Slayer
+[T11 主1] 敌方 结算进场: Elspeth, Storm Slayer
+[T11 主1] 指示物: Elspeth, Storm Slayer +5 忠诚
+[T11 主1] 指示物: Professor Dellian Fel +2 忠诚
+[T11 主1] 敌方 异能结算: Way of the Paradox
+[T11 主1] 生命变化: 敌方 27 -> 28 (+1) [来自 Way of the Paradox]
+[T11 主1] 敌方 异能结算: Professor Dellian Fel
+[T11 主1] 生命变化: 敌方 28 -> 31 (+3) [来自 Professor Dellian Fel]
+[T11 主1] 指示物: Elspeth, Storm Slayer +1 忠诚
+[T11 主1] 敌方 异能结算: Way of the Paradox
+[T11 主1] 生命变化: 敌方 31 -> 32 (+1) [来自 Way of the Paradox]
+[T11 主1] 敌方 异能结算: Elspeth, Storm Slayer
+[T11 主1] 敌方 派出衍生物: Soldier [来自 Elspeth, Storm Slayer]
+[T11 主1] 我方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Authority of the Consuls]
+[T11 主1] 我方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Authority of the Consuls]
+[T11 主1] 我方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Authority of the Consuls]
+[T11 主1] 我方 异能结算: Authority of the Consuls
+[T11 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Authority of the Consuls]
+[T11 主1] 指示物: Jace -1 忠诚
+[T11 主1] 敌方 异能结算: Way of the Paradox
+[T11 主1] 生命变化: 敌方 32 -> 33 (+1) [来自 Way of the Paradox]
+[T11 主1] 敌方 异能结算: Jace
+[T11 结束] 敌方 异能结算: Enlightened Confidant
+[T11 结束] 敌方 刺探置入坟场: Ajani Resolute [来自 Enlightened Confidant]
+[T11 结束] 展示卡牌 (敌方): [Ajani Resolute]
+
+--- Turn 12 [我方 cureall] ---
+[T12 抓牌] 我方 抓牌: Essence Channeler
+[T12 主1] 我方 施放: Essence Channeler
+[T12 主1] 我方 结算进场: Essence Channeler
+[T12 主1] 敌方 异能结算: Authority of the Consuls
+[T12 主1] 生命变化: 敌方 33 -> 34 (+1) [来自 Authority of the Consuls]
+[T12 主1] 我方 异能结算: Enduring Innocence
+[T12 主1] 我方 抓牌: Plains [来自 Enduring Innocence]
+[T12 主1] 我方 下地: Plains
+[T12 主1] 我方 施放: Political Triumph
+[T12 主1] 我方 结算进场: Political Triumph
+[T12 战斗伤害] 伤害: Teyo, Lightshield Expert 对 Jace 造成 1 点伤害
+[T12 战斗伤害] 伤害: Sun-Blessed Healer 对 Jace 造成 3 点伤害
+[T12 战斗伤害] 指示物: Jace -1 忠诚
+[T12 战斗伤害] 敌方 的 Jace 忠诚归零进坟场
+[T12 战斗伤害] 生命变化: 我方 31 -> 34 (+3) [来自 Sun-Blessed Healer]
+[T12 战斗伤害] 我方 异能结算: Essence Channeler
+[T12 战斗伤害] 指示物: Essence Channeler +1 指示物#1
+
+--- Turn 13 [敌方 8460] ---
+[T13 主1] 敌方 施放: Ajani Resolute
+[T13 主1] 敌方 结算进场: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +2 忠诚
+[T13 主1] 指示物: Professor Dellian Fel -6 忠诚
+[T13 主1] 敌方 异能结算: Way of the Paradox
+[T13 主1] 生命变化: 敌方 34 -> 35 (+1) [来自 Way of the Paradox]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: Professor Dellian Fel
+[T13 主1] 敌方 施放: Haliya, Guided by Light
+[T13 主1] 敌方 结算进场: Haliya, Guided by Light
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 34 -> 35 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 35 -> 36 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 敌方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 敌方 35 -> 36 (+1) [来自 Haliya, Guided by Light]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 36 -> 35 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 指示物: Elspeth, Storm Slayer +1 忠诚
+[T13 主1] 敌方 异能结算: Way of the Paradox
+[T13 主1] 生命变化: 敌方 36 -> 37 (+1) [来自 Way of the Paradox]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 35 -> 34 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 敌方 异能结算: Elspeth, Storm Slayer
+[T13 主1] 敌方 派出衍生物: Soldier [来自 Elspeth, Storm Slayer]
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 34 -> 35 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 35 -> 36 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 敌方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 敌方 37 -> 38 (+1) [来自 Haliya, Guided by Light]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 38 -> 37 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 敌方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 敌方 38 -> 39 (+1) [来自 Haliya, Guided by Light]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 37 -> 36 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 指示物: Ajani Resolute -4 忠诚
+[T13 主1] 敌方 异能结算: Way of the Paradox
+[T13 主1] 生命变化: 敌方 39 -> 40 (+1) [来自 Way of the Paradox]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 36 -> 35 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 敌方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 35 -> 36 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 我方 异能结算: Authority of the Consuls
+[T13 主1] 生命变化: 我方 38 -> 39 (+1) [来自 Authority of the Consuls]
+[T13 主1] 我方 异能结算: Essence Channeler
+[T13 主1] 指示物: Essence Channeler +1 指示物#1
+[T13 主1] 敌方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 敌方 40 -> 41 (+1) [来自 Haliya, Guided by Light]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T13 主1] 敌方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 39 -> 38 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 主1] 敌方 异能结算: Haliya, Guided by Light
+[T13 主1] 生命变化: 敌方 41 -> 42 (+1) [来自 Haliya, Guided by Light]
+[T13 主1] 敌方 异能结算: Ajani Resolute
+[T13 主1] 指示物: Ajani Resolute +1 忠诚
+[T13 主1] 敌方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T13 主1] 敌方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T13 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T13 主1] 生命变化: 我方 38 -> 37 (-1) [来自 徽记(Professor Dellian Fel)]
+[T13 结束] 敌方 异能结算: Haliya, Guided by Light
+[T13 结束] 敌方 异能结算: Enlightened Confidant
+[T13 结束] 敌方 刺探置入坟场: Multiversal Passage [来自 Enlightened Confidant]
+[T13 结束] 展示卡牌 (敌方): [Multiversal Passage]
+
+--- Turn 14 [我方 cureall] ---
+[T14 抓牌] 我方 抓牌: Sudden Strike
+[T14 主1] 我方 施放: Haliya, Guided by Light
+[T14 主1] 我方 结算进场: Haliya, Guided by Light
+[T14 主1] 敌方 异能结算: Authority of the Consuls
+[T14 主1] 生命变化: 敌方 42 -> 43 (+1) [来自 Authority of the Consuls]
+[T14 主1] 敌方 异能结算: Ajani Resolute
+[T14 主1] 指示物: Ajani Resolute +1 忠诚
+[T14 主1] 敌方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T14 主1] 敌方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T14 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T14 主1] 生命变化: 我方 37 -> 36 (-1) [来自 徽记(Professor Dellian Fel)]
+[T14 主1] 我方 异能结算: Haliya, Guided by Light
+[T14 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Haliya, Guided by Light]
+[T14 主1] 我方 异能结算: Essence Channeler
+[T14 主1] 指示物: Essence Channeler +1 指示物#1
+[T14 主1] 我方 异能结算: Political Triumph
+[T14 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T14 主1] 指示物: Political Triumph +1 指示物#211
+[T14 战斗伤害] 伤害: Essence Channeler 对 Elspeth, Storm Slayer 造成 14 点伤害
+[T14 战斗伤害] 指示物: Elspeth, Storm Slayer -7 忠诚
+[T14 战斗伤害] 敌方 的 Elspeth, Storm Slayer 忠诚归零进坟场
+[T14 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 15 [敌方 8460] ---
+[T15 主1] 敌方 下地: Multiversal Passage
+[T15 主1] 生命变化: 敌方 43 -> 41 (-2)
+[T15 主1] 敌方 施放: Pinnacle Starcage
+[T15 主1] 敌方 结算进场: Pinnacle Starcage
+[T15 主1] 敌方 异能结算: Pinnacle Starcage
+[T15 主1] 敌方 的 Enlightened Confidant 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 我方 的 Teyo, Lightshield Expert 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 我方 的 Sun-Blessed Healer 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Soldier 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Soldier 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 我方 的 Essence Channeler 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Soldier 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Soldier 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Ajani's Pridemate 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 的 Ajani's Pridemate 从战场被放逐 [来自 Pinnacle Starcage]
+[T15 主1] 敌方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 敌方 41 -> 42 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 37 -> 36 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 施放: Virulent Emissary
+[T15 主1] 敌方 结算进场: Virulent Emissary
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Authority of the Consuls]
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Authority of the Consuls]
+[T15 主1] 敌方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 敌方 42 -> 43 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 38 -> 37 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 指示物: Ajani Resolute -4 忠诚
+[T15 主1] 敌方 异能结算: Way of the Paradox
+[T15 主1] 生命变化: 敌方 43 -> 44 (+1) [来自 Way of the Paradox]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 37 -> 36 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 敌方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 36 -> 37 (+1) [来自 Authority of the Consuls]
+[T15 主1] 我方 异能结算: Authority of the Consuls
+[T15 主1] 生命变化: 我方 37 -> 38 (+1) [来自 Authority of the Consuls]
+[T15 主1] 敌方 异能结算: Virulent Emissary
+[T15 主1] 生命变化: 敌方 44 -> 45 (+1) [来自 Virulent Emissary]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 38 -> 37 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 敌方 45 -> 46 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 37 -> 36 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 施放: Cryogen Relic
+[T15 主1] 敌方 结算进场: Cryogen Relic
+[T15 主1] 敌方 异能结算: Haliya, Guided by Light
+[T15 主1] 生命变化: 敌方 46 -> 47 (+1) [来自 Haliya, Guided by Light]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 36 -> 35 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 异能结算: Cryogen Relic
+[T15 主1] 敌方 下地: Godless Shrine
+[T15 主1] 指示物: Professor Dellian Fel +2 忠诚
+[T15 主1] 敌方 异能结算: Way of the Paradox
+[T15 主1] 生命变化: 敌方 47 -> 48 (+1) [来自 Way of the Paradox]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 35 -> 34 (-1) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 异能结算: Professor Dellian Fel
+[T15 主1] 生命变化: 敌方 48 -> 51 (+3) [来自 Professor Dellian Fel]
+[T15 主1] 敌方 异能结算: Ajani Resolute
+[T15 主1] 指示物: Ajani Resolute +1 忠诚
+[T15 主1] 敌方 异能结算: Ajani's Pridemate
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T15 主1] 生命变化: 我方 34 -> 31 (-3) [来自 徽记(Professor Dellian Fel)]
+[T15 主1] 敌方 下地: Plains
+[T15 结束] 敌方 异能结算: Haliya, Guided by Light
+
+--- Turn 16 [我方 cureall] ---
+[T16 抓牌] 我方 抓牌: Hinterland Sanctifier
+[T16 主1] 我方 施放: Hinterland Sanctifier
+[T16 主1] 我方 结算进场: Hinterland Sanctifier
+[T16 主1] 敌方 异能结算: Authority of the Consuls
+[T16 主1] 生命变化: 敌方 51 -> 52 (+1) [来自 Authority of the Consuls]
+[T16 主1] 敌方 异能结算: Ajani Resolute
+[T16 主1] 指示物: Ajani Resolute +1 忠诚
+[T16 主1] 敌方 异能结算: Ajani's Pridemate
+[T16 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T16 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T16 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T16 主1] 我方 异能结算: Haliya, Guided by Light
+[T16 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Haliya, Guided by Light]
+[T16 主1] 我方 异能结算: Political Triumph
+[T16 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T16 主1] 指示物: Political Triumph +1 指示物#211
+[T16 主1] 我方 异能结算: Enduring Innocence
+[T16 主1] 我方 抓牌: Way of the Mentor [来自 Enduring Innocence]
+[T16 主1] 我方 施放: Way of the Mentor
+[T16 主1] 我方 结算进场: Way of the Mentor
+[T16 主1] 我方 异能结算: Way of the Mentor
+[T16 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T16 主1] 指示物: Jace +5 忠诚
+[T16 主1] 指示物: Jace -3 忠诚
+[T16 主1] 我方 异能结算: Jace
+[T16 主1] 我方 抓牌: Restoration Magic [来自 Jace]
+[T16 宣告阻挡] 我方 施放: Restoration Magic
+[T16 宣告阻挡] 我方 施放选项: 模式选择 (ability#189092)
+[T16 宣告阻挡] 我方 结算进坟场: Restoration Magic
+[T16 战斗伤害] 伤害: Haliya, Guided by Light 对 Haliya, Guided by Light 造成 3 点伤害
+[T16 战斗伤害] 伤害: Haliya, Guided by Light 对 Haliya, Guided by Light 造成 3 点伤害
+[T16 战斗伤害] 敌方 的 Haliya, Guided by Light 致命伤害死亡进坟场
+[T16 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 17 [敌方 8460] ---
+[T17 主1] 敌方 施放: Cryogen Relic
+[T17 主1] 敌方 结算进场: Cryogen Relic
+[T17 主1] 敌方 异能结算: Cryogen Relic
+[T17 主1] 敌方 下地: Starting Town
+[T17 主1] 敌方 施放: The Echoverse Fulcrum
+[T17 主1] 敌方 结算进场: The Echoverse Fulcrum
+[T17 主1] 敌方 异能结算: The Echoverse Fulcrum
+[T17 主1] 敌方 弃牌: Starting Town [来自 The Echoverse Fulcrum]
+[T17 主1] 敌方 施放: Virulent Emissary
+[T17 主1] 敌方 结算进场: Virulent Emissary
+[T17 主1] 我方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Authority of the Consuls]
+[T17 主1] 我方 异能结算: Way of the Mentor
+[T17 主1] 指示物: Jace +1 忠诚
+[T17 主1] 我方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Authority of the Consuls]
+[T17 主1] 我方 异能结算: Way of the Mentor
+[T17 主1] 指示物: Jace +1 忠诚
+[T17 主1] 敌方 异能结算: Virulent Emissary
+[T17 主1] 生命变化: 敌方 52 -> 53 (+1) [来自 Virulent Emissary]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T17 主1] 生命变化: 我方 33 -> 32 (-1) [来自 徽记(Professor Dellian Fel)]
+[T17 主1] 指示物: Ajani Resolute -4 忠诚
+[T17 主1] 敌方 异能结算: Way of the Paradox
+[T17 主1] 生命变化: 敌方 53 -> 54 (+1) [来自 Way of the Paradox]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T17 主1] 生命变化: 我方 32 -> 31 (-1) [来自 徽记(Professor Dellian Fel)]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 敌方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T17 主1] 我方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Authority of the Consuls]
+[T17 主1] 我方 异能结算: Way of the Mentor
+[T17 主1] 指示物: Jace +1 忠诚
+[T17 主1] 我方 异能结算: Authority of the Consuls
+[T17 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Authority of the Consuls]
+[T17 主1] 我方 异能结算: Way of the Mentor
+[T17 主1] 指示物: Jace +1 忠诚
+[T17 主1] 敌方 异能结算: Virulent Emissary
+[T17 主1] 生命变化: 敌方 54 -> 55 (+1) [来自 Virulent Emissary]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T17 主1] 生命变化: 我方 33 -> 32 (-1) [来自 徽记(Professor Dellian Fel)]
+[T17 主1] 敌方 异能结算: Virulent Emissary
+[T17 主1] 生命变化: 敌方 55 -> 56 (+1) [来自 Virulent Emissary]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T17 主1] 生命变化: 我方 32 -> 31 (-1) [来自 徽记(Professor Dellian Fel)]
+[T17 主1] 敌方 异能结算: Way of the Paradox
+[T17 主1] 生命变化: 敌方 56 -> 57 (+1) [来自 Way of the Paradox]
+[T17 主1] 敌方 异能结算: Ajani Resolute
+[T17 主1] 指示物: Ajani Resolute +1 忠诚
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T17 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T17 主1] 敌方 异能结算: Professor Dellian Fel
+[T17 主1] 生命变化: 敌方 57 -> 56 (-1) [来自 Professor Dellian Fel]
+[T17 主1] 敌方 下地: Starting Town
+
+--- Turn 18 [我方 cureall] ---
+[T18 抓牌] 我方 抓牌: Enlightened Confidant
+[T18 主1] 指示物: Jace -3 忠诚
+[T18 主1] 我方 异能结算: Jace
+[T18 主1] 我方 抓牌: Exemplar of Light [来自 Jace]
+[T18 主1] 我方 施放: Exemplar of Light
+[T18 主1] 我方 结算进场: Exemplar of Light
+[T18 主1] 敌方 异能结算: Authority of the Consuls
+[T18 主1] 生命变化: 敌方 56 -> 57 (+1) [来自 Authority of the Consuls]
+[T18 主1] 敌方 异能结算: Ajani Resolute
+[T18 主1] 指示物: Ajani Resolute +1 忠诚
+[T18 主1] 敌方 异能结算: Ajani's Pridemate
+[T18 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T18 主1] 敌方 异能结算: Ajani's Pridemate
+[T18 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T18 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T18 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T18 主1] 我方 异能结算: Hinterland Sanctifier
+[T18 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Hinterland Sanctifier]
+[T18 主1] 我方 异能结算: Exemplar of Light
+[T18 主1] 指示物: Exemplar of Light +1 指示物#1
+[T18 主1] 我方 异能结算: Exemplar of Light
+[T18 主1] 我方 抓牌: Plains [来自 Exemplar of Light]
+[T18 主1] 我方 异能结算: Way of the Mentor
+[T18 主1] 指示物: Jace +1 忠诚
+[T18 主1] 我方 异能结算: Haliya, Guided by Light
+[T18 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Haliya, Guided by Light]
+[T18 主1] 我方 异能结算: Exemplar of Light
+[T18 主1] 指示物: Exemplar of Light +1 指示物#1
+[T18 主1] 我方 异能结算: Way of the Mentor
+[T18 主1] 指示物: Jace +1 忠诚
+[T18 主1] 我方 异能结算: Political Triumph
+[T18 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T18 主1] 指示物: Political Triumph +1 指示物#211
+[T18 主1] 我方 下地: Plains
+[T18 宣告阻挡] 我方 施放: Sudden Strike
+[T18 宣告阻挡] 敌方 的 Ajani's Pridemate 被消灭进坟场 [来自 Sudden Strike]
+[T18 宣告阻挡] 我方 结算进坟场: Sudden Strike
+[T18 结束] 我方 异能结算: Haliya, Guided by Light
+
+--- Turn 19 [敌方 8460] ---
+[T19 主1] 指示物: Professor Dellian Fel -3 忠诚
+[T19 主1] 敌方 异能结算: Way of the Paradox
+[T19 主1] 生命变化: 敌方 57 -> 58 (+1) [来自 Way of the Paradox]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 主1] 敌方 异能结算: Professor Dellian Fel
+[T19 主1] 我方 的 Exemplar of Light 被消灭进坟场 [来自 Professor Dellian Fel]
+[T19 主1] 敌方 下地: Temple Garden
+[T19 主1] 指示物: Ajani Resolute -4 忠诚
+[T19 主1] 敌方 异能结算: Way of the Paradox
+[T19 主1] 生命变化: 敌方 58 -> 59 (+1) [来自 Way of the Paradox]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 敌方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
+[T19 主1] 我方 异能结算: Authority of the Consuls
+[T19 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Authority of the Consuls]
+[T19 主1] 我方 异能结算: Way of the Mentor
+[T19 主1] 指示物: Jace +1 忠诚
+[T19 主1] 我方 异能结算: Authority of the Consuls
+[T19 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Authority of the Consuls]
+[T19 主1] 我方 异能结算: Way of the Mentor
+[T19 主1] 指示物: Jace +1 忠诚
+[T19 主1] 敌方 异能结算: Virulent Emissary
+[T19 主1] 生命变化: 敌方 59 -> 60 (+1) [来自 Virulent Emissary]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 主1] 敌方 异能结算: Virulent Emissary
+[T19 主1] 生命变化: 敌方 60 -> 61 (+1) [来自 Virulent Emissary]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 主1] 敌方 牺牲: Cryogen Relic
+[T19 主1] 敌方 异能结算: Cryogen Relic
+[T19 主1] 指示物: Haliya, Guided by Light +1 指示物#172
+[T19 主1] 敌方 牺牲: Cryogen Relic
+[T19 主1] 生命变化: 敌方 61 -> 60 (-1) [来自 Starting Town]
+[T19 主1] 敌方 异能结算: Cryogen Relic
+[T19 主1] 指示物: Haliya, Guided by Light +1 指示物#172
+[T19 主1] 敌方 下地: Island
+[T19 主1] 敌方 施放: Liliana the Faultless
+[T19 主1] 敌方 结算进场: Liliana the Faultless
+[T19 主1] 我方 异能结算: Authority of the Consuls
+[T19 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Authority of the Consuls]
+[T19 主1] 我方 异能结算: Way of the Mentor
+[T19 主1] 指示物: Jace +1 忠诚
+[T19 主1] 我方 异能结算: Authority of the Consuls
+[T19 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Authority of the Consuls]
+[T19 主1] 我方 异能结算: Way of the Mentor
+[T19 主1] 指示物: Jace +1 忠诚
+[T19 主1] 敌方 异能结算: Virulent Emissary
+[T19 主1] 生命变化: 敌方 60 -> 61 (+1) [来自 Virulent Emissary]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 主1] 敌方 异能结算: Virulent Emissary
+[T19 主1] 生命变化: 敌方 61 -> 62 (+1) [来自 Virulent Emissary]
+[T19 主1] 敌方 异能结算: Ajani Resolute
+[T19 主1] 指示物: Ajani Resolute +1 忠诚
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: Ajani's Pridemate
+[T19 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T19 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T19 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T19 战斗伤害] 伤害: Virulent Emissary 对 我方 cureall 造成 1 点伤害
+[T19 战斗伤害] 生命变化: 我方 29 -> 28 (-1) [来自 Virulent Emissary]
+
+--- Turn 20 [我方 cureall] ---
+[T20 维持] 指示物: Haliya, Guided by Light -1 指示物#172
+[T20 抓牌] 我方 抓牌: Plains
+[T20 主1] 我方 下地: Plains
+[T20 主1] 指示物: Jace -3 忠诚
+[T20 主1] 我方 异能结算: Jace
+[T20 主1] 我方 抓牌: Restoration Magic [来自 Jace]
+[T20 主1] 我方 施放: Enlightened Confidant
+[T20 主1] 我方 结算进场: Enlightened Confidant
+[T20 主1] 敌方 异能结算: Authority of the Consuls
+[T20 主1] 生命变化: 敌方 62 -> 63 (+1) [来自 Authority of the Consuls]
+[T20 主1] 敌方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 敌方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 敌方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T20 主1] 生命变化: 我方 28 -> 27 (-1) [来自 徽记(Professor Dellian Fel)]
+[T20 主1] 我方 异能结算: Hinterland Sanctifier
+[T20 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Hinterland Sanctifier]
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Jace +1 忠诚
+[T20 主1] 我方 异能结算: Haliya, Guided by Light
+[T20 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Haliya, Guided by Light]
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Jace +1 忠诚
+[T20 主1] 我方 异能结算: Political Triumph
+[T20 主1] 我方 占卜: 放牌库顶 0 张, 放牌库底 1 张 [来自 Political Triumph]
+[T20 主1] 指示物: Political Triumph +1 指示物#211
+[T20 主1] 我方 异能结算: Political Triumph
+[T20 主1] 我方 牺牲: Political Triumph
+[T20 主1] 我方 抓牌: Parting Gust [来自 Political Triumph]
+[T20 主1] 指示物: Haliya, Guided by Light +1 指示物#1
+[T20 主1] 指示物: Hinterland Sanctifier +1 指示物#1
+[T20 主1] 指示物: Enlightened Confidant +1 指示物#1
+[T20 主1] 我方 异能结算: Enduring Innocence
+[T20 主1] 我方 抓牌: Ajani's Pridemate [来自 Enduring Innocence]
+[T20 主1] 我方 施放: Ajani's Pridemate
+[T20 主1] 我方 结算进场: Ajani's Pridemate
+[T20 主1] 敌方 异能结算: Authority of the Consuls
+[T20 主1] 生命变化: 敌方 63 -> 64 (+1) [来自 Authority of the Consuls]
+[T20 主1] 敌方 异能结算: Ajani Resolute
+[T20 主1] 指示物: Ajani Resolute +1 忠诚
+[T20 主1] 敌方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 敌方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T20 主1] 生命变化: 我方 29 -> 28 (-1) [来自 徽记(Professor Dellian Fel)]
+[T20 主1] 我方 异能结算: Hinterland Sanctifier
+[T20 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Hinterland Sanctifier]
+[T20 主1] 我方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Jace +1 忠诚
+[T20 主1] 我方 异能结算: Haliya, Guided by Light
+[T20 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Haliya, Guided by Light]
+[T20 主1] 我方 异能结算: Ajani's Pridemate
+[T20 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T20 主1] 我方 异能结算: Way of the Mentor
+[T20 主1] 指示物: Jace +1 忠诚
+[T20 结束] 我方 异能结算: Haliya, Guided by Light
+[T20 结束] 我方 抓牌: Sheltered by Ghosts [来自 Haliya, Guided by Light]
+[T20 结束] 我方 异能结算: Enlightened Confidant
+[T20 结束] 我方 刺探置入坟场: Haliya, Guided by Light [来自 Enlightened Confidant]
+
+--- Turn 21 [敌方 8460] ---
+[T21 主1] 指示物: Ajani Resolute -10 忠诚
+[T21 主1] 敌方 异能结算: Way of the Paradox
+[T21 主1] 生命变化: 敌方 64 -> 65 (+1) [来自 Way of the Paradox]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Professor Dellian Fel +2 忠诚
+[T21 主1] 敌方 异能结算: Way of the Paradox
+[T21 主1] 生命变化: 敌方 65 -> 66 (+1) [来自 Way of the Paradox]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 29 -> 28 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Professor Dellian Fel
+[T21 主1] 生命变化: 敌方 66 -> 69 (+3) [来自 Professor Dellian Fel]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 28 -> 25 (-3) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Pinnacle Starcage
+[T21 主1] 敌方 Enlightened Confidant: 放逐区 -> 坟场 (Put) [来自 Pinnacle Starcage]
+[T21 主1] 我方 Teyo, Lightshield Expert: 放逐区 -> 坟场 (Put) [来自 Pinnacle Starcage]
+[T21 主1] 我方 Sun-Blessed Healer: 放逐区 -> 坟场 (Put) [来自 Pinnacle Starcage]
+[T21 主1] 我方 Essence Channeler: 放逐区 -> 坟场 (Put) [来自 Pinnacle Starcage]
+[T21 主1] 敌方 牺牲: Pinnacle Starcage
+[T21 主1] 敌方 派出衍生物: Robot [来自 Pinnacle Starcage]
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 31 -> 32 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 我方 异能结算: Authority of the Consuls
+[T21 主1] 生命变化: 我方 32 -> 33 (+1) [来自 Authority of the Consuls]
+[T21 主1] 我方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 我方 异能结算: Way of the Mentor
+[T21 主1] 指示物: Jace +1 忠诚
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 69 -> 70 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 33 -> 32 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 70 -> 71 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 32 -> 31 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 71 -> 72 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 31 -> 30 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 72 -> 73 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 30 -> 29 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 73 -> 74 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 29 -> 28 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 74 -> 75 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 28 -> 27 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 75 -> 76 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 27 -> 26 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Virulent Emissary
+[T21 主1] 生命变化: 敌方 76 -> 77 (+1) [来自 Virulent Emissary]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 26 -> 25 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Liliana the Faultless
+[T21 主1] 生命变化: 敌方 77 -> 78 (+1) [来自 Liliana the Faultless]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 25 -> 24 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Liliana the Faultless
+[T21 主1] 生命变化: 敌方 78 -> 79 (+1) [来自 Liliana the Faultless]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 24 -> 23 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Liliana the Faultless
+[T21 主1] 生命变化: 敌方 79 -> 80 (+1) [来自 Liliana the Faultless]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 23 -> 22 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 主1] 敌方 异能结算: Liliana the Faultless
+[T21 主1] 生命变化: 敌方 80 -> 81 (+1) [来自 Liliana the Faultless]
+[T21 主1] 敌方 异能结算: Ajani Resolute
+[T21 主1] 指示物: Ajani Resolute +1 忠诚
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: Ajani's Pridemate
+[T21 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T21 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T21 主1] 生命变化: 我方 22 -> 21 (-1) [来自 徽记(Professor Dellian Fel)]
+[T21 宣告攻击] 我方 施放: Parting Gust
+[T21 宣告攻击] 我方 施放选项: AdditionalCost
+[T21 宣告攻击] 我方 施放: Parting Gust
+[T21 宣告攻击] 我方 施放选项: Done
+[T21 宣告攻击] 我方 施放: Sudden Strike
+[T21 宣告攻击] 敌方 的 Ajani's Pridemate 被消灭进坟场 [来自 Sudden Strike]
+[T21 宣告攻击] 我方 结算进坟场: Sudden Strike
+[T21 战斗伤害] 伤害: Ajani's Pridemate 对 Hinterland Sanctifier 造成 25 点伤害
+[T21 战斗伤害] 伤害: Hinterland Sanctifier 对 Ajani's Pridemate 造成 2 点伤害
+[T21 战斗伤害] 我方 的 Hinterland Sanctifier 致命伤害死亡进坟场
+
+--- Turn 22 [我方 cureall] ---
+[T22 维持] 指示物: Haliya, Guided by Light -1 指示物#172
+[T22 抓牌] 我方 抓牌: Essence Channeler
+[T22 主1] 指示物: Jace -3 忠诚
+[T22 主1] 我方 异能结算: Jace
+[T22 主1] 我方 抓牌: Plains [来自 Jace]
+[T22 主1] 我方 下地: Plains
+[T22 主1] 我方 施放: Sheltered by Ghosts
+[T22 主1] 我方 结算进场: Sheltered by Ghosts
+[T22 主1] 贴附: Sheltered by Ghosts -> Ajani's Pridemate
+[T22 主1] 我方 施放: Parting Gust
+[T22 主1] 敌方 弃牌: Ajani Resolute [来自 Liliana the Faultless]
+[T22 主1] 我方 施放: Parting Gust
+[T22 主1] 我方 施放选项: AdditionalCost
+[T22 主1] 敌方 的 Liliana the Faultless 从战场被放逐 [来自 Parting Gust]
+[T22 主1] 我方 结算进坟场: Parting Gust
+[T22 主1] 敌方 派出衍生物: Fish [来自 Parting Gust]
+[T22 主1] 敌方 异能结算: Virulent Emissary
+[T22 主1] 生命变化: 敌方 81 -> 82 (+1) [来自 Virulent Emissary]
+[T22 主1] 敌方 异能结算: Ajani Resolute
+[T22 主1] 指示物: Ajani Resolute +1 忠诚
+[T22 主1] 敌方 异能结算: Ajani's Pridemate
+[T22 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T22 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T22 主1] 生命变化: 我方 21 -> 20 (-1) [来自 徽记(Professor Dellian Fel)]
+[T22 主1] 敌方 异能结算: Virulent Emissary
+[T22 主1] 生命变化: 敌方 82 -> 83 (+1) [来自 Virulent Emissary]
+[T22 主1] 敌方 异能结算: Ajani Resolute
+[T22 主1] 指示物: Ajani Resolute +1 忠诚
+[T22 主1] 敌方 异能结算: Ajani's Pridemate
+[T22 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T22 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T22 主1] 生命变化: 我方 20 -> 19 (-1) [来自 徽记(Professor Dellian Fel)]
+[T22 主1] 敌方 异能结算: Liliana the Faultless
+[T22 主1] 生命变化: 敌方 83 -> 84 (+1) [来自 Liliana the Faultless]
+[T22 主1] 敌方 异能结算: Ajani Resolute
+[T22 主1] 指示物: Ajani Resolute +1 忠诚
+[T22 主1] 敌方 异能结算: Ajani's Pridemate
+[T22 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T22 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T22 主1] 生命变化: 我方 19 -> 18 (-1) [来自 徽记(Professor Dellian Fel)]
+[T22 主1] 我方 异能结算: Authority of the Consuls
+[T22 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Authority of the Consuls]
+[T22 主1] 我方 异能结算: Ajani's Pridemate
+[T22 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T22 主1] 我方 异能结算: Way of the Mentor
+[T22 主1] 指示物: Jace +1 忠诚
+[T22 主1] 我方 异能结算: Authority of the Consuls
+[T22 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Authority of the Consuls]
+[T22 主1] 我方 异能结算: Ajani's Pridemate
+[T22 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T22 主1] 我方 异能结算: Way of the Mentor
+[T22 主1] 指示物: Jace +1 忠诚
+[T22 主1] 敌方 异能结算: Liliana the Faultless
+[T22 结束] 我方 异能结算: Haliya, Guided by Light
+[T22 结束] 我方 异能结算: Enlightened Confidant
+[T22 结束] 我方 刺探置入坟场: Plains [来自 Enlightened Confidant]
+
+--- Turn 23 [敌方 8460] ---
+[T23 主1] 敌方 施放: The Theorist, Jace Beleren
+[T23 主1] 敌方 结算进场: The Theorist, Jace Beleren
+[T23 主1] 指示物: The Theorist, Jace Beleren +3 忠诚
+[T23 主1] 指示物: The Theorist, Jace Beleren -2 忠诚
+[T23 主1] 我方 异能结算: Ajani's Pridemate
+[T23 主1] 我方 施放: Restoration Magic
+[T23 主1] 我方 施放选项: 模式选择 (ability#189093)
+[T23 主1] 我方 结算进坟场: Restoration Magic
+[T23 主1] 生命变化: 我方 20 -> 23 (+3) [来自 Restoration Magic]
+[T23 主1] 我方 异能结算: Ajani's Pridemate
+[T23 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T23 主1] 我方 异能结算: Way of the Mentor
+[T23 主1] 指示物: Jace +1 忠诚
+[T23 主1] 敌方 异能结算: Way of the Paradox
+[T23 主1] 生命变化: 敌方 84 -> 85 (+1) [来自 Way of the Paradox]
+[T23 主1] 敌方 异能结算: Ajani Resolute
+[T23 主1] 指示物: Ajani Resolute +1 忠诚
+[T23 主1] 敌方 异能结算: Ajani's Pridemate
+[T23 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T23 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T23 主1] 生命变化: 我方 23 -> 22 (-1) [来自 徽记(Professor Dellian Fel)]
+[T23 主1] 指示物: Ajani Resolute -10 忠诚
+[T23 主1] 敌方 异能结算: Way of the Paradox
+[T23 主1] 生命变化: 敌方 85 -> 86 (+1) [来自 Way of the Paradox]
+[T23 主1] 敌方 异能结算: Ajani Resolute
+[T23 主1] 指示物: Ajani Resolute +1 忠诚
+[T23 主1] 敌方 异能结算: Ajani's Pridemate
+[T23 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T23 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T23 主1] 生命变化: 我方 22 -> 21 (-1) [来自 徽记(Professor Dellian Fel)]
+[T23 主1] 敌方 异能结算: Ajani Resolute
+[T23 主1] 指示物: Professor Dellian Fel -3 忠诚
+[T23 主1] 敌方 的 Professor Dellian Fel 忠诚归零进坟场
+[T23 主1] 敌方 异能结算: Way of the Paradox
+[T23 主1] 生命变化: 敌方 86 -> 87 (+1) [来自 Way of the Paradox]
+[T23 主1] 敌方 异能结算: Ajani Resolute
+[T23 主1] 指示物: Ajani Resolute +1 忠诚
+[T23 主1] 敌方 异能结算: Ajani's Pridemate
+[T23 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T23 主1] 敌方 异能结算: 徽记(Professor Dellian Fel)
+[T23 主1] 生命变化: 我方 21 -> 20 (-1) [来自 徽记(Professor Dellian Fel)]
+[T23 主1] 敌方 异能结算: Professor Dellian Fel
+[T23 主1] 我方 的 Enlightened Confidant 被消灭进坟场 [来自 Professor Dellian Fel]
+[T23 战斗伤害] 伤害: Ajani's Pridemate 对 Ajani's Pridemate 造成 33 点伤害
+[T23 战斗伤害] 伤害: Ajani's Pridemate 对 Ajani's Pridemate 造成 16 点伤害
+[T23 战斗伤害] 伤害: Robot 对 我方 cureall 造成 6 点伤害
+[T23 战斗伤害] 伤害: Fish 对 我方 cureall 造成 5 点伤害
+[T23 战斗伤害] 伤害: Virulent Emissary 对 我方 cureall 造成 5 点伤害
+[T23 战斗伤害] 伤害: Virulent Emissary 对 我方 cureall 造成 5 点伤害
+[T23 战斗伤害] 伤害: Robot 对 我方 cureall 造成 6 点伤害
+[T23 战斗伤害] 伤害: Robot 对 我方 cureall 造成 6 点伤害
+[T23 战斗伤害] 伤害: Robot 对 我方 cureall 造成 6 点伤害
+[T23 战斗伤害] 生命变化: 我方 20 -> -3 (-23) [来自 Ajani's Pridemate]
+
+============================================================
+=== 对局结束: 敌方 8460 获胜 (Game) | 总回合(半回合): 23 ===
