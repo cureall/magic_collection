@@ -16,10 +16,10 @@ Match ID : e6fed0f5-0813-4edd-a4b4-36de28af08cf
 --- Turn 2 [我方 cureall] ---
 [T2 抓牌] 我方 抓牌: Sheoldred's Edict
 [T2 主1] 我方 下地: Swamp
-[T2 结束] 敌方 施放: Unknown#43399 [U, 瞬间]
-[T2 结束] 我方 磨牌: Glissa Sunslayer [来自 Unknown#43399 [U, 瞬间]]
-[T2 结束] 我方 磨牌: Mirrex [来自 Unknown#43399 [U, 瞬间]]
-[T2 结束] 敌方 结算进坟场: Unknown#43399 [U, 瞬间]
+[T2 结束] 敌方 施放: Thought Scour
+[T2 结束] 我方 磨牌: Glissa Sunslayer [来自 Thought Scour]
+[T2 结束] 我方 磨牌: Mirrex [来自 Thought Scour]
+[T2 结束] 敌方 结算进坟场: Thought Scour
 
 --- Turn 3 [敌方 Dominionz] ---
 [T3 主1] 敌方 下地: Ipnu Rivulet
@@ -76,10 +76,10 @@ Match ID : e6fed0f5-0813-4edd-a4b4-36de28af08cf
 [T6 战斗伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Deep-Cavern Bat]
 
 --- Turn 7 [敌方 Dominionz] ---
-[T7 主1] 敌方 施放: Unknown#43399 [U, 瞬间]
-[T7 主1] 我方 磨牌: Go for the Throat [来自 Unknown#43399 [U, 瞬间]]
-[T7 主1] 我方 磨牌: Go for the Throat [来自 Unknown#43399 [U, 瞬间]]
-[T7 主1] 敌方 结算进坟场: Unknown#43399 [U, 瞬间]
+[T7 主1] 敌方 施放: Thought Scour
+[T7 主1] 我方 磨牌: Go for the Throat [来自 Thought Scour]
+[T7 主1] 我方 磨牌: Go for the Throat [来自 Thought Scour]
+[T7 主1] 敌方 结算进坟场: Thought Scour
 [T7 主1] 敌方 施放: Founding the Third Path
 [T7 主1] 敌方 结算进场: Founding the Third Path
 [T7 主1] 指示物: Founding the Third Path +2 指示物#108
@@ -146,14 +146,14 @@ Match ID : e6fed0f5-0813-4edd-a4b4-36de28af08cf
 [T12 主1] 我方 的 Aclazotz, Deepest Betrayal // Temple of the Dead 被消灭进坟场 [来自 Drown in the Loch]
 [T12 主1] 敌方 结算进坟场: Drown in the Loch
 [T12 主1] 我方 异能结算: Aclazotz, Deepest Betrayal // Temple of the Dead
-[T12 主1] 我方 的 Aclazotz, Deepest Betrayal // Temple of the Dead (背面) 从坟场回到战场 [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
+[T12 主1] 我方 的 Temple of the Dead 从坟场回到战场 [来自 Aclazotz, Deepest Betrayal // Temple of the Dead]
 [T12 主1] 我方 结算进坟场: Thoughtseize
 [T12 主1] 生命变化: 我方 22 -> 20 (-2) [来自 Thoughtseize]
 [T12 主1] 我方 施放: Glissa Sunslayer
 [T12 主1] 我方 结算进场: Glissa Sunslayer
-[T12 战斗伤害] 伤害: Outland Liberator // Frenzied Trapbreaker (背面) 对 敌方 Dominionz 造成 3 点伤害
+[T12 战斗伤害] 伤害: Frenzied Trapbreaker 对 敌方 Dominionz 造成 3 点伤害
 [T12 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Dominionz 造成 1 点伤害
-[T12 战斗伤害] 生命变化: 敌方 11 -> 7 (-4) [来自 Outland Liberator // Frenzied Trapbreaker (背面)]
+[T12 战斗伤害] 生命变化: 敌方 11 -> 7 (-4) [来自 Frenzied Trapbreaker]
 [T12 战斗伤害] 生命变化: 我方 20 -> 21 (+1) [来自 Deep-Cavern Bat]
 
 --- Turn 13 [敌方 Dominionz] ---

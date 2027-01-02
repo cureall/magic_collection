@@ -13,8 +13,8 @@ Match ID : 31618d9d-7bca-4a61-993a-49451970427d
 
 --- Turn 1 [敌方 Dichotomatic] ---
 [T1 主1] 敌方 下地: Forest
-[T1 主1] 敌方 施放: Unknown#99534 [G, 结界]
-[T1 主1] 敌方 结算进场: Unknown#99534 [G, 结界]
+[T1 主1] 敌方 施放: Exploration
+[T1 主1] 敌方 结算进场: Exploration
 [T1 主1] 敌方 下地: Forest
 [T1 主1] 敌方 施放: Sazh's Chocobo
 [T1 主1] 敌方 结算进场: Sazh's Chocobo

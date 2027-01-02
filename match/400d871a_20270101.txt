@@ -45,14 +45,14 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 
 --- Turn 6 [我方 cureall] ---
 [T6 抓牌] 我方 抓牌: Duty Beyond Death
-[T6 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T6 主1] 我方 下地: Boulderloft Pathway
 [T6 主1] 我方 施放: Altar of the Brood
 [T6 主1] 我方 结算进场: Altar of the Brood
 [T6 主1] 我方 施放: Ajani Resolute
 [T6 主1] 我方 结算进场: Ajani Resolute
 [T6 主1] 指示物: Ajani Resolute +2 忠诚
 [T6 主1] 我方 异能结算: Altar of the Brood
-[T6 主1] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+[T6 主1] 敌方 磨牌: Sunscorched Desert [来自 Altar of the Brood]
 [T6 主1] 我方 异能结算: Ajani Resolute
 [T6 主1] 生命变化: 我方 19 -> 20 (+1) [来自 Ajani Resolute]
 [T6 主1] 我方 异能结算: Ajani Resolute
@@ -63,9 +63,9 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T7 战斗伤害] 伤害: Voice of Resurgence 对 Sandcloud Harbinger 造成 2 点伤害
 [T7 战斗伤害] 我方 的 Voice of Resurgence 致命伤害死亡进坟场
 [T7 战斗伤害] 我方 异能结算: Voice of Resurgence
-[T7 战斗伤害] 我方 派出衍生物: Token [WG, 生物, Elemental, 1/1] [来自 Voice of Resurgence]
+[T7 战斗伤害] 我方 派出衍生物: Elemental [来自 Voice of Resurgence]
 [T7 战斗伤害] 我方 异能结算: Altar of the Brood
-[T7 战斗伤害] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+[T7 战斗伤害] 敌方 磨牌: Sunscorched Desert [来自 Altar of the Brood]
 [T7 主2] 敌方 下地: Creosote Heath
 [T7 主2] 敌方 异能结算: Creosote Heath
 [T7 主2] 伤害: Creosote Heath 对 我方 cureall 造成 1 点伤害
@@ -83,11 +83,11 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T7 主2] 生命变化: 敌方 23 -> 22 (-1) [来自 Shefet Dunes]
 [T7 主2] 我方 的 Ajani Resolute 被消灭进坟场 [来自 Get Lost]
 [T7 主2] 敌方 结算进坟场: Get Lost
-[T7 主2] 我方 派出衍生物: Token [神器, Map] [来自 Get Lost]
+[T7 主2] 我方 派出衍生物: Map [来自 Get Lost]
 [T7 主2] 我方 异能结算: Altar of the Brood
 [T7 主2] 敌方 磨牌: Shefet Dunes [来自 Altar of the Brood]
 [T7 主2] 我方 异能结算: Altar of the Brood
-[T7 主2] 敌方 磨牌: Unknown#95332 [地, Desert] [来自 Altar of the Brood]
+[T7 主2] 敌方 磨牌: Sunscorched Desert [来自 Altar of the Brood]
 
 --- Turn 8 [我方 cureall] ---
 [T8 抓牌] 我方 抓牌: Skrelv, Defector Mite
@@ -98,8 +98,8 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T8 主1] 我方 结算进场: Skrelv, Defector Mite
 [T8 主1] 我方 异能结算: Altar of the Brood
 [T8 主1] 敌方 磨牌: Icetill Explorer [来自 Altar of the Brood]
-[T8 主1] 我方 牺牲: Token [神器, Map]
-[T8 主1] 我方 异能结算: Token [神器, Map]
+[T8 主1] 我方 牺牲: Map
+[T8 主1] 我方 异能结算: Map
 
 --- Turn 9 [敌方 カタッツ] ---
 [T9 主1] 敌方 施放: Yuma, Proud Protector
@@ -107,7 +107,7 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T9 主1] 敌方 异能结算: Yuma, Proud Protector
 [T9 主1] 敌方 牺牲: Creosote Heath [来自 Yuma, Proud Protector]
 [T9 主1] 敌方 异能结算: Yuma, Proud Protector
-[T9 主1] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
+[T9 主1] 敌方 派出衍生物: Plant Warrior [来自 Yuma, Proud Protector]
 [T9 主1] 敌方 下地: Abraded Bluffs
 [T9 主1] 敌方 异能结算: Abraded Bluffs
 [T9 主1] 伤害: Abraded Bluffs 对 我方 cureall 造成 1 点伤害
@@ -125,18 +125,18 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T9 战斗伤害] 生命变化: 我方 17 -> 15 (-2) [来自 Sandcloud Harbinger]
 
 --- Turn 10 [我方 cureall] ---
-[T10 抓牌] 我方 抓牌: Unknown#95332 [地, Desert]
-[T10 主1] 我方 下地: Unknown#95332 [地, Desert]
+[T10 抓牌] 我方 抓牌: Sunscorched Desert
+[T10 主1] 我方 下地: Sunscorched Desert
 [T10 主1] 敌方 异能结算: Sandcloud Harbinger
 [T10 主1] 我方 抓牌: Duty Beyond Death [来自 Sandcloud Harbinger]
 [T10 主1] 生命变化: 敌方 24 -> 27 (+3) [来自 Sandcloud Harbinger]
-[T10 主1] 我方 异能结算: Unknown#95332 [地, Desert]
-[T10 主1] 伤害: Unknown#95332 [地, Desert] 对 敌方 カタッツ 造成 1 点伤害
-[T10 主1] 生命变化: 敌方 27 -> 26 (-1) [来自 Unknown#95332 [地, Desert]]
+[T10 主1] 我方 异能结算: Sunscorched Desert
+[T10 主1] 伤害: Sunscorched Desert 对 敌方 カタッツ 造成 1 点伤害
+[T10 主1] 生命变化: 敌方 27 -> 26 (-1) [来自 Sunscorched Desert]
 [T10 主1] 我方 异能结算: Altar of the Brood
-[T10 主1] 敌方 磨牌: Unknown#97070 [地, Desert] [来自 Altar of the Brood]
+[T10 主1] 敌方 磨牌: Desert Cenote [来自 Altar of the Brood]
 [T10 主1] 敌方 异能结算: Yuma, Proud Protector
-[T10 主1] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
+[T10 主1] 敌方 派出衍生物: Plant Warrior [来自 Yuma, Proud Protector]
 [T10 主1] 我方 施放: Delney, Streetwise Lookout
 [T10 主1] 我方 结算进场: Delney, Streetwise Lookout
 [T10 主1] 我方 异能结算: Altar of the Brood
@@ -157,19 +157,19 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 [T11 宣告攻击] 敌方 牺牲: Shefet Dunes [来自 Yuma, Proud Protector]
 [T11 宣告攻击] 我方 施放: Duty Beyond Death
 [T11 宣告攻击] 我方 牺牲: Skrelv, Defector Mite [来自 Duty Beyond Death]
-[T11 宣告攻击] 指示物: Token [WG, 生物, Elemental, 3/3] +1 指示物#1
+[T11 宣告攻击] 指示物: Elemental +1 指示物#1
 [T11 宣告攻击] 指示物: Delney, Streetwise Lookout +1 指示物#1
 [T11 宣告攻击] 我方 结算进坟场: Duty Beyond Death
 [T11 宣告攻击] 敌方 异能结算: Yuma, Proud Protector
-[T11 宣告攻击] 敌方 派出衍生物: Token [G, 生物, Plant Warrior, 4/2] [来自 Yuma, Proud Protector]
-[T11 战斗伤害] 伤害: Yuma, Proud Protector 对 Token [WG, 生物, Elemental, 3/3] 造成 3 点伤害
+[T11 宣告攻击] 敌方 派出衍生物: Plant Warrior [来自 Yuma, Proud Protector]
+[T11 战斗伤害] 伤害: Yuma, Proud Protector 对 Elemental 造成 3 点伤害
 [T11 战斗伤害] 伤害: Yuma, Proud Protector 对 Delney, Streetwise Lookout 造成 3 点伤害
-[T11 战斗伤害] 伤害: Token [WG, 生物, Elemental, 3/3] 对 Yuma, Proud Protector 造成 3 点伤害
+[T11 战斗伤害] 伤害: Elemental 对 Yuma, Proud Protector 造成 3 点伤害
 [T11 战斗伤害] 伤害: Delney, Streetwise Lookout 对 Yuma, Proud Protector 造成 3 点伤害
-[T11 战斗伤害] 伤害: Token [G, 生物, Plant Warrior, 4/2] 对 我方 cureall 造成 4 点伤害
-[T11 战斗伤害] 伤害: Token [G, 生物, Plant Warrior, 4/2] 对 我方 cureall 造成 4 点伤害
+[T11 战斗伤害] 伤害: Plant Warrior 对 我方 cureall 造成 4 点伤害
+[T11 战斗伤害] 伤害: Plant Warrior 对 我方 cureall 造成 4 点伤害
 [T11 战斗伤害] 敌方 的 Yuma, Proud Protector 致命伤害死亡进坟场
-[T11 战斗伤害] 生命变化: 我方 14 -> 6 (-8) [来自 Token [G, 生物, Plant Warrior, 4/2]]
+[T11 战斗伤害] 生命变化: 我方 14 -> 6 (-8) [来自 Plant Warrior]
 [T11 主2] 敌方 下地: Bristling Backwoods
 [T11 主2] 敌方 异能结算: Bristling Backwoods
 [T11 主2] 伤害: Bristling Backwoods 对 我方 cureall 造成 1 点伤害
@@ -182,19 +182,19 @@ Match ID : 400d871a-5a12-469a-9a11-1a1595eaea3a
 
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Brushland
-[T12 主1] 我方 下地: Unknown#95332 [地, Desert]
+[T12 主1] 我方 下地: Sunscorched Desert
 [T12 主1] 敌方 异能结算: Sandcloud Harbinger
 [T12 主1] 我方 抓牌: Brushland [来自 Sandcloud Harbinger]
 [T12 主1] 生命变化: 敌方 32 -> 35 (+3) [来自 Sandcloud Harbinger]
-[T12 主1] 我方 异能结算: Unknown#95332 [地, Desert]
-[T12 主1] 伤害: Unknown#95332 [地, Desert] 对 敌方 カタッツ 造成 1 点伤害
-[T12 主1] 生命变化: 敌方 35 -> 34 (-1) [来自 Unknown#95332 [地, Desert]]
+[T12 主1] 我方 异能结算: Sunscorched Desert
+[T12 主1] 伤害: Sunscorched Desert 对 敌方 カタッツ 造成 1 点伤害
+[T12 主1] 生命变化: 敌方 35 -> 34 (-1) [来自 Sunscorched Desert]
 [T12 主1] 我方 异能结算: Altar of the Brood
 [T12 主1] 敌方 磨牌: Abrade [来自 Altar of the Brood]
-[T12 主1] 我方 牺牲: Token [神器, Map]
-[T12 主1] 我方 异能结算: Token [神器, Map]
-[T12 主1] 指示物: Token [WG, 生物, Elemental, 4/4] +1 指示物#1
-[T12 主1] 我方 Soul Warden: 牌库 -> 坟场 (Put) [来自 Token [神器, Map]]
+[T12 主1] 我方 牺牲: Map
+[T12 主1] 我方 异能结算: Map
+[T12 主1] 指示物: Elemental +1 指示物#1
+[T12 主1] 我方 Soul Warden: 牌库 -> 坟场 (Put) [来自 Map]
 [T12 主1] 我方 主动投降
 
 ============================================================

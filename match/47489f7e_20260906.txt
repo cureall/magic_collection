@@ -32,14 +32,14 @@ Match ID : 47489f7e-a60b-40ea-a26d-52a76bba3fc0
 [T4 宣告攻击] 我方 施放: Resolute Reinforcements
 [T4 宣告攻击] 我方 结算进场: Resolute Reinforcements
 [T4 宣告攻击] 我方 异能结算: Resolute Reinforcements
-[T4 宣告攻击] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Resolute Reinforcements]
+[T4 宣告攻击] 我方 派出衍生物: Soldier [来自 Resolute Reinforcements]
 [T4 战斗伤害] 伤害: Emberheart Challenger 对 Resolute Reinforcements 造成 1 点伤害
-[T4 战斗伤害] 伤害: Emberheart Challenger 对 Token [W, 生物, Soldier, 1/1] 造成 1 点伤害
-[T4 战斗伤害] 伤害: Token [W, 生物, Soldier, 1/1] 对 Emberheart Challenger 造成 1 点伤害
+[T4 战斗伤害] 伤害: Emberheart Challenger 对 Soldier 造成 1 点伤害
+[T4 战斗伤害] 伤害: Soldier 对 Emberheart Challenger 造成 1 点伤害
 [T4 战斗伤害] 伤害: Resolute Reinforcements 对 Emberheart Challenger 造成 1 点伤害
 [T4 战斗伤害] 敌方 的 Emberheart Challenger 致命伤害死亡进坟场
 [T4 战斗伤害] 我方 的 Resolute Reinforcements 致命伤害死亡进坟场
-[T4 战斗伤害] 我方 的 Token [W, 生物, Soldier, 1/1] 致命伤害死亡进坟场
+[T4 战斗伤害] 我方 的 Soldier 致命伤害死亡进坟场
 
 --- Turn 5 [我方 cureall] ---
 [T5 抓牌] 我方 抓牌: Protect the Negotiators
@@ -48,12 +48,12 @@ Match ID : 47489f7e-a60b-40ea-a26d-52a76bba3fc0
 [T5 战斗伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Leonin Vanguard]
 
 --- Turn 6 [敌方 Javi Phoenix] ---
-[T6 主1] 敌方 施放: Unknown#96354 [R, 生物, Mouse Soldier]
+[T6 主1] 敌方 施放: A-Heartfire Hero
 [T6 主1] 我方 施放: Protect the Negotiators
 [T6 主1] 我方 施放选项: Kicker
-[T6 主1] 敌方 的 Unknown#96354 [R, 生物, Mouse Soldier] 被反击进坟场 [来自 Protect the Negotiators]
+[T6 主1] 敌方 的 A-Heartfire Hero 被反击进坟场 [来自 Protect the Negotiators]
 [T6 主1] 我方 结算进坟场: Protect the Negotiators
-[T6 主1] 我方 派出衍生物: Token [W, 生物, Soldier, 1/1] [来自 Protect the Negotiators]
+[T6 主1] 我方 派出衍生物: Soldier [来自 Protect the Negotiators]
 
 --- Turn 7 [我方 cureall] ---
 [T7 抓牌] 我方 抓牌: Yotian Frontliner
@@ -64,7 +64,7 @@ Match ID : 47489f7e-a60b-40ea-a26d-52a76bba3fc0
 [T7 战斗开始] 我方 异能结算: Leonin Vanguard
 [T7 战斗开始] 生命变化: 我方 20 -> 21 (+1) [来自 Leonin Vanguard]
 [T7 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 3 点伤害
-[T7 战斗伤害] 伤害: Token [W, 生物, Soldier, 2/2] 对 敌方 Javi Phoenix 造成 2 点伤害
+[T7 战斗伤害] 伤害: Soldier 对 敌方 Javi Phoenix 造成 2 点伤害
 [T7 战斗伤害] 生命变化: 敌方 18 -> 13 (-5) [来自 Leonin Vanguard]
 
 --- Turn 8 [敌方 Javi Phoenix] ---
@@ -80,7 +80,7 @@ Match ID : 47489f7e-a60b-40ea-a26d-52a76bba3fc0
 [T9 战斗开始] 生命变化: 我方 21 -> 22 (+1) [来自 Leonin Vanguard]
 [T9 宣告攻击] 我方 异能结算: Yotian Frontliner
 [T9 战斗伤害] 伤害: Leonin Vanguard 对 敌方 Javi Phoenix 造成 3 点伤害
-[T9 战斗伤害] 伤害: Token [W, 生物, Soldier, 2/2] 对 敌方 Javi Phoenix 造成 2 点伤害
+[T9 战斗伤害] 伤害: Soldier 对 敌方 Javi Phoenix 造成 2 点伤害
 [T9 战斗伤害] 伤害: Yotian Frontliner 对 敌方 Javi Phoenix 造成 2 点伤害
 [T9 战斗伤害] 伤害: Valiant Veteran 对 敌方 Javi Phoenix 造成 3 点伤害
 [T9 战斗伤害] 生命变化: 敌方 13 -> 3 (-10) [来自 Leonin Vanguard]

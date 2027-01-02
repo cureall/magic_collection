@@ -78,7 +78,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T8 主1] 敌方 施放: Sheoldred, the Apocalypse
 [T8 主1] 敌方 结算进场: Sheoldred, the Apocalypse
 [T8 结束] 我方 异能结算: Mirrex
-[T8 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T8 结束] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 
 --- Turn 9 [我方 cureall] ---
 [T9 抓牌] 我方 抓牌: Plains
@@ -89,13 +89,13 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 --- Turn 10 [敌方 Powermatrix74] ---
 [T10 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T10 抓牌] 生命变化: 敌方 15 -> 17 (+2) [来自 Sheoldred, the Apocalypse]
-[T10 主1] 敌方 施放: Unknown#7649 [B, 结界]
-[T10 主1] 敌方 结算进场: Unknown#7649 [B, 结界]
+[T10 主1] 敌方 施放: Necromancy
+[T10 主1] 敌方 结算进场: Necromancy
 [T10 主1] 我方 施放: Thraben Charm
 [T10 主1] 我方 施放选项: 模式选择 (ability#23606)
-[T10 主1] 敌方 的 Unknown#7649 [B, 结界] 被消灭进坟场 [来自 Thraben Charm]
+[T10 主1] 敌方 的 Necromancy 被消灭进坟场 [来自 Thraben Charm]
 [T10 主1] 我方 结算进坟场: Thraben Charm
-[T10 主1] 敌方 异能结算: Unknown#7649 [B, 结界]
+[T10 主1] 敌方 异能结算: Necromancy
 
 --- Turn 11 [我方 cureall] ---
 [T11 抓牌] 我方 抓牌: Duty Beyond Death
@@ -111,7 +111,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T12 主1] 敌方 结算进场: Vraska, Betrayal's Sting
 [T12 主1] 指示物: Vraska, Betrayal's Sting +4 忠诚
 [T12 主1] 我方 异能结算: Mirrex
-[T12 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T12 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T12 主1] 敌方 异能结算: Vraska, Betrayal's Sting
 [T12 主1] 生命变化: 敌方 17 -> 16 (-1) [来自 Vraska, Betrayal's Sting]
 [T12 主1] 指示物: Vraska, Betrayal's Sting +1 忠诚
@@ -125,7 +125,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T13 抓牌] 生命变化: 我方 19 -> 17 (-2) [来自 Sheoldred, the Apocalypse]
 [T13 主1] 我方 下地: Plains
 [T13 主1] 我方 异能结算: Mirrex
-[T13 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T13 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 
 --- Turn 14 [敌方 Powermatrix74] ---
 [T14 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
@@ -143,36 +143,36 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T15 抓牌] 生命变化: 我方 17 -> 15 (-2) [来自 Sheoldred, the Apocalypse]
 [T15 主1] 我方 施放: Soul Warden
 [T15 主1] 我方 结算进场: Soul Warden
-[T15 宣告攻击] 敌方 施放: Unknown#7649 [B, 结界]
+[T15 宣告攻击] 敌方 施放: Necromancy
 [T15 宣告攻击] 我方 异能结算: Voice of Resurgence
-[T15 宣告攻击] 我方 派出衍生物: Token [WG, 生物, Elemental, 6/6] [来自 Voice of Resurgence]
+[T15 宣告攻击] 我方 派出衍生物: Elemental [来自 Voice of Resurgence]
 [T15 宣告攻击] 我方 异能结算: Soul Warden
 [T15 宣告攻击] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
-[T15 宣告攻击] 敌方 结算进场: Unknown#7649 [B, 结界]
-[T15 宣告攻击] 敌方 异能结算: Unknown#7649 [B, 结界, Aura]
-[T15 宣告攻击] 敌方 的 Soul Warden 从坟场回到战场 [来自 Unknown#7649 [B, 结界, Aura]]
-[T15 宣告攻击] 贴附: Unknown#7649 [B, 结界, Aura] -> Soul Warden
+[T15 宣告攻击] 敌方 结算进场: Necromancy
+[T15 宣告攻击] 敌方 异能结算: Necromancy
+[T15 宣告攻击] 敌方 的 Soul Warden 从坟场回到战场 [来自 Necromancy]
+[T15 宣告攻击] 贴附: Necromancy -> Soul Warden
 [T15 宣告攻击] 我方 异能结算: Soul Warden
 [T15 宣告攻击] 生命变化: 我方 16 -> 17 (+1) [来自 Soul Warden]
-[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Sheoldred, the Apocalypse 造成 1 点伤害
-[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Soul Warden 造成 1 点伤害
-[T15 战斗伤害] 伤害: Soul Warden 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 1 点伤害
-[T15 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 4 点伤害
-[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
+[T15 战斗伤害] 伤害: Phyrexian Mite 对 Sheoldred, the Apocalypse 造成 1 点伤害
+[T15 战斗伤害] 伤害: Phyrexian Mite 对 Soul Warden 造成 1 点伤害
+[T15 战斗伤害] 伤害: Soul Warden 对 Phyrexian Mite 造成 1 点伤害
+[T15 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Phyrexian Mite 造成 4 点伤害
+[T15 战斗伤害] 伤害: Phyrexian Mite 对 敌方 Powermatrix74 造成 1 点伤害
 [T15 战斗伤害] 指示物: 敌方 Powermatrix74 +1 指示物#3
-[T15 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T15 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
 [T15 战斗伤害] 我方 的 Soul Warden 致命伤害死亡进坟场
-[T15 战斗伤害] 敌方 的灵气 Unknown#7649 [B, 结界] 脱落进坟场
-[T15 战斗伤害] 生命变化: 敌方 21 -> 20 (-1) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+[T15 战斗伤害] 敌方 的灵气 Necromancy 脱落进坟场
+[T15 战斗伤害] 生命变化: 敌方 21 -> 20 (-1) [来自 Phyrexian Mite]
 [T15 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T15 战斗伤害] 生命变化: 我方 17 -> 16 (-1) [来自 The Meathook Massacre]
 [T15 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T15 战斗伤害] 生命变化: 敌方 20 -> 21 (+1) [来自 The Meathook Massacre]
 [T15 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T15 战斗伤害] 生命变化: 敌方 21 -> 22 (+1) [来自 The Meathook Massacre]
-[T15 战斗伤害] 敌方 异能结算: Unknown#7649 [B, 结界, Aura]
-[T15 清除] 敌方 异能结算: Unknown#7649 [B, 结界, Aura]
+[T15 战斗伤害] 敌方 异能结算: Necromancy
+[T15 清除] 敌方 异能结算: Necromancy
 
 --- Turn 16 [敌方 Powermatrix74] ---
 [T16 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
@@ -182,18 +182,18 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T16 主1] 我方 施放: Duty Beyond Death
 [T16 主1] 我方 牺牲: Voice of Resurgence [来自 Duty Beyond Death]
 [T16 主1] 我方 异能结算: Voice of Resurgence
-[T16 主1] 我方 派出衍生物: Token [WG, 生物, Elemental, 4/4] [来自 Voice of Resurgence]
+[T16 主1] 我方 派出衍生物: Elemental [来自 Voice of Resurgence]
 [T16 主1] 我方 异能结算: Soul Warden
 [T16 主1] 生命变化: 我方 16 -> 17 (+1) [来自 Soul Warden]
 [T16 主1] 敌方 异能结算: The Meathook Massacre
 [T16 主1] 生命变化: 敌方 24 -> 25 (+1) [来自 The Meathook Massacre]
-[T16 主1] 指示物: Token [神器/生物, Phyrexian Mite, 2/2] +1 指示物#1
+[T16 主1] 指示物: Phyrexian Mite +1 指示物#1
 [T16 主1] 指示物: Soul Warden +1 指示物#1
-[T16 主1] 指示物: Token [WG, 生物, Elemental, 5/5] +1 指示物#1
-[T16 主1] 指示物: Token [WG, 生物, Elemental, 5/5] +1 指示物#1
+[T16 主1] 指示物: Elemental +1 指示物#1
+[T16 主1] 指示物: Elemental +1 指示物#1
 [T16 主1] 我方 结算进坟场: Duty Beyond Death
 [T16 主1] 敌方 施放: Sheoldred's Edict
-[T16 主1] 我方 牺牲: Token [神器/生物, Phyrexian Mite, 2/2] [来自 Sheoldred's Edict]
+[T16 主1] 我方 牺牲: Phyrexian Mite [来自 Sheoldred's Edict]
 [T16 主1] 敌方 结算进坟场: Sheoldred's Edict
 [T16 主1] 敌方 异能结算: The Meathook Massacre
 [T16 主1] 生命变化: 敌方 25 -> 26 (+1) [来自 The Meathook Massacre]
@@ -204,15 +204,15 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T17 抓牌] 生命变化: 我方 17 -> 15 (-2) [来自 Sheoldred, the Apocalypse]
 [T17 主1] 我方 下地: Razorverge Thicket
 [T17 主1] 我方 异能结算: Mirrex
-[T17 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T17 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T17 主1] 我方 异能结算: Soul Warden
 [T17 主1] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
-[T17 战斗伤害] 伤害: Token [WG, 生物, Elemental, 4/4] 对 Vraska, Betrayal's Sting 造成 5 点伤害
-[T17 战斗伤害] 伤害: Token [WG, 生物, Elemental, 5/5] 对 Sheoldred, the Apocalypse 造成 5 点伤害
-[T17 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [WG, 生物, Elemental, 5/5] 造成 4 点伤害
+[T17 战斗伤害] 伤害: Elemental 对 Vraska, Betrayal's Sting 造成 5 点伤害
+[T17 战斗伤害] 伤害: Elemental 对 Sheoldred, the Apocalypse 造成 5 点伤害
+[T17 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Elemental 造成 4 点伤害
 [T17 战斗伤害] 指示物: Vraska, Betrayal's Sting -4 忠诚
 [T17 战斗伤害] 敌方 的 Sheoldred, the Apocalypse 致命伤害死亡进坟场
-[T17 战斗伤害] 我方 的 Token [WG, 生物, Elemental, 5/5] 死触死亡进坟场
+[T17 战斗伤害] 我方 的 Elemental 死触死亡进坟场
 [T17 战斗伤害] 敌方 的 Vraska, Betrayal's Sting 忠诚归零进坟场
 [T17 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T17 战斗伤害] 生命变化: 我方 16 -> 15 (-1) [来自 The Meathook Massacre]
@@ -226,8 +226,8 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T18 主1] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
 [T18 主1] 敌方 施放: Nethergoyf
 [T18 主1] 敌方 的 Sheoldred, the Apocalypse 从坟场被放逐 [来自 Nethergoyf]
-[T18 主1] 敌方 的 Unknown#7649 [B, 结界] 从坟场被放逐 [来自 Nethergoyf]
-[T18 主1] 敌方 的 Unknown#7649 [B, 结界] 从坟场被放逐 [来自 Nethergoyf]
+[T18 主1] 敌方 的 Necromancy 从坟场被放逐 [来自 Nethergoyf]
+[T18 主1] 敌方 的 Necromancy 从坟场被放逐 [来自 Nethergoyf]
 [T18 主1] 敌方 的 Sheoldred's Edict 从坟场被放逐 [来自 Nethergoyf]
 [T18 主1] 敌方 的 Vraska, Betrayal's Sting 从坟场被放逐 [来自 Nethergoyf]
 [T18 主1] 敌方 结算进场: Nethergoyf
@@ -244,7 +244,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T20 抓牌] 生命变化: 敌方 27 -> 29 (+2) [来自 Sheoldred, the Apocalypse]
 [T20 主1] 敌方 下地: Swamp
 [T20 结束] 我方 异能结算: Mirrex
-[T20 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T20 结束] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T20 结束] 我方 异能结算: Soul Warden
 [T20 结束] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
 
@@ -257,21 +257,21 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T21 主1] 我方 异能结算: Soul Warden
 [T21 主1] 生命变化: 我方 14 -> 15 (+1) [来自 Soul Warden]
 [T21 主1] 我方 异能结算: Mirrex
-[T21 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T21 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T21 主1] 我方 异能结算: Soul Warden
 [T21 主1] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
-[T21 战斗伤害] 伤害: Token [WG, 生物, Elemental, 7/7] 对 Sheoldred, the Apocalypse 造成 7 点伤害
-[T21 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [WG, 生物, Elemental, 7/7] 造成 4 点伤害
+[T21 战斗伤害] 伤害: Elemental 对 Sheoldred, the Apocalypse 造成 7 点伤害
+[T21 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Elemental 造成 4 点伤害
 [T21 战斗伤害] 敌方 的 Sheoldred, the Apocalypse 致命伤害死亡进坟场
-[T21 战斗伤害] 我方 的 Token [WG, 生物, Elemental, 7/7] 死触死亡进坟场
+[T21 战斗伤害] 我方 的 Elemental 死触死亡进坟场
 [T21 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T21 战斗伤害] 生命变化: 我方 16 -> 15 (-1) [来自 The Meathook Massacre]
 [T21 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T21 战斗伤害] 生命变化: 敌方 29 -> 30 (+1) [来自 The Meathook Massacre]
 [T21 结束] 我方 异能结算: Ocelot Pride
-[T21 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
-[T21 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Ocelot Pride]
-[T21 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T21 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
+[T21 结束] 我方 派出衍生物: Phyrexian Mite [来自 Ocelot Pride]
+[T21 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T21 结束] 我方 异能结算: Soul Warden
 [T21 结束] 生命变化: 我方 15 -> 16 (+1) [来自 Soul Warden]
 [T21 结束] 我方 异能结算: Soul Warden
@@ -296,29 +296,29 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T23 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T23 抓牌] 生命变化: 我方 19 -> 17 (-2) [来自 Sheoldred, the Apocalypse]
 [T23 主1] 我方 异能结算: Mirrex
-[T23 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T23 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T23 主1] 我方 异能结算: Soul Warden
 [T23 主1] 生命变化: 我方 17 -> 18 (+1) [来自 Soul Warden]
-[T23 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Sheoldred, the Apocalypse 造成 1 点伤害
-[T23 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T23 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T23 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T23 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T23 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T23 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 4 点伤害
-[T23 战斗伤害] 伤害: Nethergoyf 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 2 点伤害
+[T23 战斗伤害] 伤害: Phyrexian Mite 对 Sheoldred, the Apocalypse 造成 1 点伤害
+[T23 战斗伤害] 伤害: Phyrexian Mite 对 Liliana of the Veil 造成 1 点伤害
+[T23 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T23 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T23 战斗伤害] 伤害: Phyrexian Mite 对 Nethergoyf 造成 1 点伤害
+[T23 战斗伤害] 伤害: Phyrexian Mite 对 Liliana of the Veil 造成 1 点伤害
+[T23 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Phyrexian Mite 造成 4 点伤害
+[T23 战斗伤害] 伤害: Nethergoyf 对 Phyrexian Mite 造成 2 点伤害
 [T23 战斗伤害] 指示物: Liliana of the Veil -4 忠诚
-[T23 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T23 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T23 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T23 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
 [T23 战斗伤害] 敌方 的 Liliana of the Veil 忠诚归零进坟场
 [T23 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T23 战斗伤害] 生命变化: 敌方 30 -> 31 (+1) [来自 The Meathook Massacre]
 [T23 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T23 战斗伤害] 生命变化: 敌方 31 -> 32 (+1) [来自 The Meathook Massacre]
 [T23 结束] 我方 异能结算: Ocelot Pride
-[T23 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
-[T23 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Ocelot Pride]
-[T23 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T23 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
+[T23 结束] 我方 派出衍生物: Phyrexian Mite [来自 Ocelot Pride]
+[T23 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T23 结束] 我方 异能结算: Soul Warden
 [T23 结束] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
 [T23 结束] 我方 异能结算: Soul Warden
@@ -330,7 +330,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T24 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T24 抓牌] 生命变化: 敌方 32 -> 34 (+2) [来自 Sheoldred, the Apocalypse]
 [T24 主1] 敌方 施放: Invoke Despair
-[T24 主1] 我方 牺牲: Token [W, 生物, Cat, 1/1] [来自 Invoke Despair]
+[T24 主1] 我方 牺牲: Cat [来自 Invoke Despair]
 [T24 主1] 敌方 结算进坟场: Invoke Despair
 [T24 主1] 生命变化: 我方 21 -> 17 (-4) [来自 Invoke Despair]
 [T24 主1] 敌方 异能结算: Sheoldred, the Apocalypse
@@ -353,26 +353,26 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T25 主1] 我方 异能结算: Soul Warden
 [T25 主1] 生命变化: 我方 16 -> 17 (+1) [来自 Soul Warden]
 [T25 主1] 我方 异能结算: Mirrex
-[T25 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T25 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T25 主1] 我方 异能结算: Soul Warden
 [T25 主1] 生命变化: 我方 17 -> 18 (+1) [来自 Soul Warden]
 [T25 主1] 我方 异能结算: Soul Warden
 [T25 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Soul Warden]
-[T25 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T25 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Sheoldred, the Apocalypse 造成 1 点伤害
-[T25 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T25 战斗伤害] 伤害: Nethergoyf 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 3 点伤害
-[T25 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 4 点伤害
-[T25 战斗伤害] 伤害: Nethergoyf 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 3 点伤害
-[T25 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
-[T25 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
-[T25 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
-[T25 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
+[T25 战斗伤害] 伤害: Phyrexian Mite 对 Nethergoyf 造成 1 点伤害
+[T25 战斗伤害] 伤害: Phyrexian Mite 对 Sheoldred, the Apocalypse 造成 1 点伤害
+[T25 战斗伤害] 伤害: Phyrexian Mite 对 Nethergoyf 造成 1 点伤害
+[T25 战斗伤害] 伤害: Nethergoyf 对 Phyrexian Mite 造成 3 点伤害
+[T25 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Phyrexian Mite 造成 4 点伤害
+[T25 战斗伤害] 伤害: Nethergoyf 对 Phyrexian Mite 造成 3 点伤害
+[T25 战斗伤害] 伤害: Phyrexian Mite 对 敌方 Powermatrix74 造成 1 点伤害
+[T25 战斗伤害] 伤害: Cat 对 敌方 Powermatrix74 造成 1 点伤害
+[T25 战斗伤害] 伤害: Cat 对 敌方 Powermatrix74 造成 1 点伤害
+[T25 战斗伤害] 伤害: Cat 对 敌方 Powermatrix74 造成 1 点伤害
 [T25 战斗伤害] 指示物: 敌方 Powermatrix74 +1 指示物#3
-[T25 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T25 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T25 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T25 战斗伤害] 生命变化: 敌方 39 -> 35 (-4) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+[T25 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T25 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T25 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T25 战斗伤害] 生命变化: 敌方 39 -> 35 (-4) [来自 Phyrexian Mite]
 [T25 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T25 战斗伤害] 生命变化: 敌方 35 -> 36 (+1) [来自 The Meathook Massacre]
 [T25 战斗伤害] 敌方 异能结算: The Meathook Massacre
@@ -380,9 +380,9 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T25 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T25 战斗伤害] 生命变化: 敌方 37 -> 38 (+1) [来自 The Meathook Massacre]
 [T25 结束] 我方 异能结算: Ocelot Pride
-[T25 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
-[T25 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Ocelot Pride]
-[T25 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T25 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
+[T25 结束] 我方 派出衍生物: Phyrexian Mite [来自 Ocelot Pride]
+[T25 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T25 结束] 我方 异能结算: Soul Warden
 [T25 结束] 生命变化: 我方 19 -> 20 (+1) [来自 Soul Warden]
 [T25 结束] 我方 异能结算: Soul Warden
@@ -422,11 +422,11 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T27 主1] 我方 施放: Way of the Mentor
 [T27 主1] 我方 结算进场: Way of the Mentor
 [T27 主1] 我方 异能结算: Way of the Mentor
-[T27 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
-[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
-[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
-[T27 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
-[T27 主1] 我方 抓牌: Essence Channeler [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T27 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T27 主1] 指示物: Jace +5 忠诚
+[T27 主1] 指示物: Jace -3 忠诚
+[T27 主1] 我方 异能结算: Jace
+[T27 主1] 我方 抓牌: Essence Channeler [来自 Jace]
 [T27 主1] 敌方 异能结算: Sheoldred, the Apocalypse
 [T27 主1] 生命变化: 我方 21 -> 19 (-2) [来自 Sheoldred, the Apocalypse]
 [T27 主1] 我方 施放: Essence Channeler
@@ -436,28 +436,28 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T27 主1] 我方 异能结算: Essence Channeler
 [T27 主1] 指示物: Essence Channeler +1 指示物#1
 [T27 主1] 我方 异能结算: Way of the Mentor
-[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T27 主1] 指示物: Jace +1 忠诚
 [T27 主1] 我方 异能结算: Soul Warden
 [T27 主1] 生命变化: 我方 20 -> 21 (+1) [来自 Soul Warden]
 [T27 主1] 我方 异能结算: Essence Channeler
 [T27 主1] 指示物: Essence Channeler +1 指示物#1
 [T27 主1] 我方 异能结算: Way of the Mentor
-[T27 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Liliana of the Veil 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T27 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Sheoldred, the Apocalypse 造成 1 点伤害
-[T27 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 4 点伤害
-[T27 战斗伤害] 伤害: Nethergoyf 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 3 点伤害
-[T27 战斗伤害] 伤害: Nethergoyf 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 3 点伤害
+[T27 主1] 指示物: Jace +1 忠诚
+[T27 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T27 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T27 战斗伤害] 伤害: Phyrexian Mite 对 Nethergoyf 造成 1 点伤害
+[T27 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T27 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T27 战斗伤害] 伤害: Cat 对 Liliana of the Veil 造成 1 点伤害
+[T27 战斗伤害] 伤害: Phyrexian Mite 对 Nethergoyf 造成 1 点伤害
+[T27 战斗伤害] 伤害: Phyrexian Mite 对 Sheoldred, the Apocalypse 造成 1 点伤害
+[T27 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Phyrexian Mite 造成 4 点伤害
+[T27 战斗伤害] 伤害: Nethergoyf 对 Phyrexian Mite 造成 3 点伤害
+[T27 战斗伤害] 伤害: Nethergoyf 对 Phyrexian Mite 造成 3 点伤害
 [T27 战斗伤害] 指示物: Liliana of the Veil -4 忠诚
-[T27 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T27 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T27 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T27 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T27 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T27 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
 [T27 战斗伤害] 敌方 的 Liliana of the Veil 忠诚归零进坟场
 [T27 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T27 战斗伤害] 生命变化: 敌方 40 -> 41 (+1) [来自 The Meathook Massacre]
@@ -466,32 +466,32 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T27 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T27 战斗伤害] 生命变化: 敌方 42 -> 43 (+1) [来自 The Meathook Massacre]
 [T27 结束] 我方 异能结算: Ocelot Pride
-[T27 结束] 我方 的 Token [U, 鹏洛客, Jace] 忠诚归零进坟场
-[T27 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T27 结束] 我方 的 Jace 忠诚归零进坟场
+[T27 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 21 -> 22 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
 [T27 结束] 我方 异能结算: Way of the Mentor
-[T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T27 结束] 指示物: Jace +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
 [T27 结束] 我方 异能结算: Way of the Mentor
-[T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T27 结束] 指示物: Jace +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
 [T27 结束] 我方 异能结算: Way of the Mentor
-[T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T27 结束] 指示物: Jace +1 忠诚
 [T27 结束] 我方 异能结算: Soul Warden
 [T27 结束] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T27 结束] 我方 异能结算: Essence Channeler
 [T27 结束] 指示物: Essence Channeler +1 指示物#1
 [T27 结束] 我方 异能结算: Way of the Mentor
-[T27 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
+[T27 结束] 指示物: Jace +1 忠诚
 
 --- Turn 28 [敌方 Powermatrix74] ---
 [T28 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
@@ -506,7 +506,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T29 主1] 我方 结算进场: Ajani Resolute
 [T29 主1] 指示物: Ajani Resolute +2 忠诚
 [T29 主1] 我方 异能结算: Mirrex
-[T29 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T29 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
 [T29 主1] 我方 异能结算: Ajani Resolute
@@ -514,7 +514,7 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
 [T29 主1] 我方 异能结算: Way of the Mentor
-[T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] +1 忠诚
+[T29 主1] 指示物: Jace +1 忠诚
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
@@ -523,50 +523,50 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
 [T29 主1] 我方 异能结算: Way of the Mentor
-[T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
+[T29 主1] 指示物: Jace +1 忠诚
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 指示物: Ajani Resolute -4 忠诚
 [T29 主1] 我方 异能结算: Ajani Resolute
-[T29 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T29 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
 [T29 主1] 我方 异能结算: Ajani Resolute
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
-[T29 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
-[T29 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T29 主1] 我方 异能结算: Ajani's Pridemate
+[T29 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
 [T29 主1] 我方 异能结算: Way of the Mentor
-[T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
+[T29 主1] 指示物: Jace +1 忠诚
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
 [T29 主1] 我方 异能结算: Soul Warden
 [T29 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
 [T29 主1] 我方 异能结算: Ajani Resolute
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
-[T29 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
-[T29 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T29 主1] 我方 异能结算: Ajani's Pridemate
+[T29 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 主1] 我方 异能结算: Essence Channeler
 [T29 主1] 指示物: Essence Channeler +1 指示物#1
 [T29 主1] 我方 异能结算: Way of the Mentor
-[T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
+[T29 主1] 指示物: Jace +1 忠诚
 [T29 主1] 指示物: Ajani Resolute +1 忠诚
-[T29 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] -3 忠诚
-[T29 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚9]
-[T29 主1] 我方 抓牌: Plains [来自 Token [U, 鹏洛客, Jace, 忠诚9]]
+[T29 主1] 指示物: Jace -3 忠诚
+[T29 主1] 我方 异能结算: Jace
+[T29 主1] 我方 抓牌: Plains [来自 Jace]
 [T29 主1] 敌方 异能结算: Sheoldred, the Apocalypse
 [T29 主1] 生命变化: 我方 27 -> 25 (-2) [来自 Sheoldred, the Apocalypse]
 [T29 主1] 我方 下地: Plains
-[T29 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T29 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Sheoldred, the Apocalypse 造成 1 点伤害
-[T29 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 Nethergoyf 造成 1 点伤害
-[T29 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Token [W, 生物, Cat, 1/1] 造成 4 点伤害
-[T29 战斗伤害] 伤害: Nethergoyf 对 Token [W, 生物, Cat, 1/1] 造成 3 点伤害
-[T29 战斗伤害] 伤害: Nethergoyf 对 Token [W, 生物, Cat, 1/1] 造成 3 点伤害
+[T29 战斗伤害] 伤害: Cat 对 Nethergoyf 造成 1 点伤害
+[T29 战斗伤害] 伤害: Cat 对 Sheoldred, the Apocalypse 造成 1 点伤害
+[T29 战斗伤害] 伤害: Cat 对 Nethergoyf 造成 1 点伤害
+[T29 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 Cat 造成 4 点伤害
+[T29 战斗伤害] 伤害: Nethergoyf 对 Cat 造成 3 点伤害
+[T29 战斗伤害] 伤害: Nethergoyf 对 Cat 造成 3 点伤害
 [T29 战斗伤害] 伤害: Essence Channeler 对 敌方 Powermatrix74 造成 12 点伤害
-[T29 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Powermatrix74 造成 1 点伤害
-[T29 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
-[T29 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
-[T29 战斗伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T29 战斗伤害] 伤害: Cat 对 敌方 Powermatrix74 造成 1 点伤害
+[T29 战斗伤害] 我方 的 Cat 致命伤害死亡进坟场
+[T29 战斗伤害] 我方 的 Cat 致命伤害死亡进坟场
+[T29 战斗伤害] 我方 的 Cat 致命伤害死亡进坟场
 [T29 战斗伤害] 生命变化: 敌方 45 -> 32 (-13) [来自 Essence Channeler]
 [T29 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T29 战斗伤害] 生命变化: 敌方 32 -> 33 (+1) [来自 The Meathook Massacre]
@@ -575,120 +575,120 @@ Match ID : 7da1f076-f760-4e3b-bef4-e1d0838495f7
 [T29 战斗伤害] 敌方 异能结算: The Meathook Massacre
 [T29 战斗伤害] 生命变化: 敌方 34 -> 35 (+1) [来自 The Meathook Massacre]
 [T29 结束] 我方 异能结算: Ocelot Pride
-[T29 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
-[T29 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Ocelot Pride]
-[T29 结束] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ocelot Pride]
-[T29 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T29 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
+[T29 结束] 我方 派出衍生物: Phyrexian Mite [来自 Ocelot Pride]
+[T29 结束] 我方 派出衍生物: Ajani's Pridemate [来自 Ocelot Pride]
+[T29 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 31 -> 32 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 [T29 结束] 我方 异能结算: Soul Warden
 [T29 结束] 生命变化: 我方 32 -> 33 (+1) [来自 Soul Warden]
 [T29 结束] 我方 异能结算: Ajani Resolute
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
-[T29 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
-[T29 结束] 指示物: Token [W, 生物, Cat Soldier, 12/12] +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
+[T29 结束] 我方 异能结算: Ajani's Pridemate
+[T29 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T29 结束] 我方 异能结算: Essence Channeler
 [T29 结束] 指示物: Essence Channeler +1 指示物#1
 [T29 结束] 我方 异能结算: Way of the Mentor
-[T29 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
+[T29 结束] 指示物: Jace +1 忠诚
 [T29 结束] 指示物: Ajani Resolute +1 忠诚
 
 --- Turn 30 [敌方 Powermatrix74] ---
 [T30 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T30 抓牌] 生命变化: 敌方 35 -> 37 (+2) [来自 Sheoldred, the Apocalypse]
 [T30 主1] 敌方 施放: Invoke Despair
-[T30 主1] 我方 牺牲: Token [W, 生物, Cat, 1/1] [来自 Invoke Despair]
+[T30 主1] 我方 牺牲: Cat [来自 Invoke Despair]
 [T30 主1] 我方 牺牲: Way of the Mentor [来自 Invoke Despair]
 [T30 主1] 我方 牺牲: Ajani Resolute [来自 Invoke Despair]
 [T30 主1] 敌方 结算进坟场: Invoke Despair

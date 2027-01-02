@@ -25,7 +25,7 @@ Match ID : d4cb3f39-0319-448b-9d2e-734b304b33f4
 --- Turn 3 [敌方 BlueFuzzyCrocs] ---
 [T3 战斗伤害] 伤害: Skirk Prospector 对 我方 cureall 造成 1 点伤害
 [T3 战斗伤害] 生命变化: 我方 20 -> 19 (-1) [来自 Skirk Prospector]
-[T3 主2] 敌方 下地: Cragcrown Pathway // Timbercrown Pathway (背面)
+[T3 主2] 敌方 下地: Timbercrown Pathway
 [T3 主2] 敌方 施放: Goblin Anarchomancer
 [T3 主2] 敌方 结算进场: Goblin Anarchomancer
 [T3 主2] 我方 异能结算: Soul Warden
@@ -102,10 +102,10 @@ Match ID : d4cb3f39-0319-448b-9d2e-734b304b33f4
 [T9 主1] 我方 异能结算: Soul Warden
 [T9 主1] 生命变化: 我方 12 -> 13 (+1) [来自 Soul Warden]
 [T9 主1] 敌方 异能结算: Goblin Matron
-[T9 主1] 展示卡牌 (敌方): [Unknown#98876 [R, 生物, Goblin, 2/2]]
+[T9 主1] 展示卡牌 (敌方): [Goblin Chieftain]
 [T9 主1] 敌方 洗牌库 [来自 Goblin Matron]
-[T9 主1] 敌方 施放: Unknown#98876 [R, 生物, Goblin, 2/2]
-[T9 主1] 敌方 结算进场: Unknown#98876 [R, 生物, Goblin, 2/2]
+[T9 主1] 敌方 施放: Goblin Chieftain
+[T9 主1] 敌方 结算进场: Goblin Chieftain
 [T9 主1] 我方 异能结算: Soul Warden
 [T9 主1] 生命变化: 我方 13 -> 14 (+1) [来自 Soul Warden]
 [T9 战斗伤害] 伤害: Goblin Anarchomancer 对 Soul Warden 造成 3 点伤害
@@ -113,7 +113,7 @@ Match ID : d4cb3f39-0319-448b-9d2e-734b304b33f4
 [T9 战斗伤害] 伤害: Goblin Anarchomancer 对 我方 cureall 造成 3 点伤害
 [T9 战斗伤害] 伤害: Hexing Squelcher 对 我方 cureall 造成 3 点伤害
 [T9 战斗伤害] 伤害: Goblin Matron 对 我方 cureall 造成 2 点伤害
-[T9 战斗伤害] 伤害: Unknown#98876 [R, 生物, Goblin, 2/2] 对 我方 cureall 造成 2 点伤害
+[T9 战斗伤害] 伤害: Goblin Chieftain 对 我方 cureall 造成 2 点伤害
 [T9 战斗伤害] 伤害: Skirk Prospector 对 我方 cureall 造成 2 点伤害
 [T9 战斗伤害] 我方 的 Soul Warden 致命伤害死亡进坟场
 [T9 战斗伤害] 生命变化: 我方 14 -> 2 (-12) [来自 Goblin Anarchomancer]

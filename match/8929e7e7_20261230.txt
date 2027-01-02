@@ -37,7 +37,7 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T4 先攻伤害] 生命变化: 我方 20 -> 22 (+2) [来自 Ocelot Pride]
 [T4 先攻伤害] 生命变化: 敌方 20 -> 18 (-2) [来自 Ocelot Pride]
 [T4 结束] 我方 异能结算: Ocelot Pride
-[T4 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T4 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 
 --- Turn 5 [敌方 Raynsworld] ---
 [T5 主1] 敌方 下地: Island
@@ -58,9 +58,9 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T6 先攻伤害] 敌方 的 Goldvein Hydra 致命伤害死亡进坟场
 [T6 先攻伤害] 生命变化: 我方 21 -> 23 (+2) [来自 Ocelot Pride]
 [T6 先攻伤害] 敌方 异能结算: Goldvein Hydra
-[T6 先攻伤害] 敌方 派出衍生物: Token [神器, Treasure] [来自 Goldvein Hydra]
+[T6 先攻伤害] 敌方 派出衍生物: Treasure [来自 Goldvein Hydra]
 [T6 结束] 我方 异能结算: Ocelot Pride
-[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T6 结束] 我方 异能结算: Haliya, Guided by Light
 [T6 结束] 生命变化: 我方 23 -> 24 (+1) [来自 Haliya, Guided by Light]
 [T6 结束] 我方 异能结算: Haliya, Guided by Light
@@ -73,7 +73,7 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 
 --- Turn 8 [我方 cureall] ---
 [T8 抓牌] 我方 抓牌: Soul Warden
-[T8 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T8 主1] 我方 下地: Boulderloft Pathway
 [T8 主1] 我方 施放: Soul Warden
 [T8 主1] 我方 结算进场: Soul Warden
 [T8 主1] 我方 异能结算: Haliya, Guided by Light
@@ -87,7 +87,7 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T8 主1] 我方 异能结算: Haliya, Guided by Light
 [T8 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Haliya, Guided by Light]
 [T8 结束] 我方 异能结算: Ocelot Pride
-[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T8 结束] 我方 异能结算: Soul Warden
 [T8 结束] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
 [T8 结束] 我方 异能结算: Soul Warden
@@ -101,7 +101,7 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T8 结束] 我方 异能结算: Haliya, Guided by Light
 [T8 结束] 生命变化: 我方 33 -> 34 (+1) [来自 Haliya, Guided by Light]
 [T8 结束] 我方 异能结算: Ocelot Pride
-[T8 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T8 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T8 结束] 我方 异能结算: Soul Warden
 [T8 结束] 生命变化: 我方 34 -> 35 (+1) [来自 Soul Warden]
 [T8 结束] 我方 异能结算: Soul Warden
@@ -144,19 +144,19 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T10 先攻伤害] 伤害: Ocelot Pride 对 敌方 Raynsworld 造成 2 点伤害
 [T10 先攻伤害] 生命变化: 我方 48 -> 50 (+2) [来自 Ocelot Pride]
 [T10 先攻伤害] 生命变化: 敌方 18 -> 16 (-2) [来自 Ocelot Pride]
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
 [T10 战斗伤害] 伤害: Soul Warden 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
 [T10 战斗伤害] 伤害: Delney, Streetwise Lookout 对 敌方 Raynsworld 造成 2 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T10 战斗伤害] 生命变化: 敌方 16 -> 5 (-11) [来自 Token [W, 生物, Cat, 1/1]]
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T10 战斗伤害] 生命变化: 敌方 16 -> 5 (-11) [来自 Cat]
 [T10 结束] 我方 异能结算: Ocelot Pride
-[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T10 结束] 我方 异能结算: Soul Warden
 [T10 结束] 生命变化: 我方 50 -> 51 (+1) [来自 Soul Warden]
 [T10 结束] 我方 异能结算: Soul Warden
@@ -170,7 +170,7 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T10 结束] 我方 异能结算: Haliya, Guided by Light
 [T10 结束] 生命变化: 我方 55 -> 56 (+1) [来自 Haliya, Guided by Light]
 [T10 结束] 我方 异能结算: Ocelot Pride
-[T10 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T10 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T10 结束] 我方 异能结算: Soul Warden
 [T10 结束] 生命变化: 我方 56 -> 57 (+1) [来自 Soul Warden]
 [T10 结束] 我方 异能结算: Soul Warden
@@ -199,15 +199,15 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 [T10 结束] 我方 抓牌: Essence Channeler [来自 Haliya, Guided by Light]
 
 --- Turn 11 [敌方 Raynsworld] ---
-[T11 主1] 敌方 施放: Unknown#96390 [UG, 法术]
-[T11 主1] 敌方 牺牲: Token [神器, Treasure]
-[T11 主1] 敌方 牺牲: Token [神器, Treasure]
-[T11 主1] 敌方 Haazda Marshal: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
-[T11 主1] 敌方 Sabotender: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
-[T11 主1] 敌方 Elderfang Ritualist: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
-[T11 主1] 敌方 Oculus Whelp: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
-[T11 主1] 敌方 Spider-Man, Brooklyn Visionary: 过渡区 -> 战场 (Conjure) [来自 Unknown#96390 [UG, 法术]]
-[T11 主1] 敌方 结算进坟场: Unknown#96390 [UG, 法术]
+[T11 主1] 敌方 施放: Ornate Imitations
+[T11 主1] 敌方 牺牲: Treasure
+[T11 主1] 敌方 牺牲: Treasure
+[T11 主1] 敌方 Haazda Marshal: 过渡区 -> 战场 (Conjure) [来自 Ornate Imitations]
+[T11 主1] 敌方 Sabotender: 过渡区 -> 战场 (Conjure) [来自 Ornate Imitations]
+[T11 主1] 敌方 Elderfang Ritualist: 过渡区 -> 战场 (Conjure) [来自 Ornate Imitations]
+[T11 主1] 敌方 Oculus Whelp: 过渡区 -> 战场 (Conjure) [来自 Ornate Imitations]
+[T11 主1] 敌方 Spider-Man, Brooklyn Visionary: 过渡区 -> 战场 (Conjure) [来自 Ornate Imitations]
+[T11 主1] 敌方 结算进坟场: Ornate Imitations
 [T11 主1] 我方 异能结算: Soul Warden
 [T11 主1] 生命变化: 我方 68 -> 69 (+1) [来自 Soul Warden]
 [T11 主1] 我方 异能结算: Soul Warden
@@ -241,21 +241,21 @@ Match ID : 8929e7e7-fe92-471f-9346-b1e237cf3654
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Ocelot Pride
 [T12 主1] 我方 下地: Brushland
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat, 1/1] 对 敌方 Raynsworld 造成 1 点伤害
-[T12 战斗伤害] 生命变化: 敌方 5 -> -9 (-14) [来自 Token [W, 生物, Cat, 1/1]]
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 伤害: Cat 对 敌方 Raynsworld 造成 1 点伤害
+[T12 战斗伤害] 生命变化: 敌方 5 -> -9 (-14) [来自 Cat]
 
 ============================================================
 === 对局结束: 我方 cureall 获胜 (Game) | 总回合(半回合): 12 ===

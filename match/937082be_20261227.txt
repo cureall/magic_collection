@@ -34,7 +34,7 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T3 战斗伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Soul Warden]
 
 --- Turn 4 [敌方 MyMottv] ---
-[T4 主1] 敌方 下地: Unknown#84968 [地]
+[T4 主1] 敌方 下地: Wastes
 
 --- Turn 5 [我方 cureall] ---
 [T5 抓牌] 我方 抓牌: Plains
@@ -42,18 +42,18 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T5 主1] 我方 施放: Way of the Mentor
 [T5 主1] 我方 结算进场: Way of the Mentor
 [T5 主1] 我方 异能结算: Way of the Mentor
-[T5 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
-[T5 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
+[T5 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T5 主1] 指示物: Jace +5 忠诚
 [T5 主1] 我方 异能结算: Ajani Resolute
 [T5 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Ajani Resolute]
 [T5 主1] 我方 异能结算: Ajani Resolute
 [T5 主1] 指示物: Ajani Resolute +1 忠诚
 [T5 主1] 我方 异能结算: Way of the Mentor
 [T5 主1] 指示物: Ajani Resolute +1 忠诚
-[T5 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
-[T5 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] -3 忠诚
-[T5 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚3]
-[T5 主1] 我方 抓牌: Razorverge Thicket [来自 Token [U, 鹏洛客, Jace, 忠诚3]]
+[T5 主1] 指示物: Jace +1 忠诚
+[T5 主1] 指示物: Jace -3 忠诚
+[T5 主1] 我方 异能结算: Jace
+[T5 主1] 我方 抓牌: Razorverge Thicket [来自 Jace]
 [T5 战斗伤害] 伤害: Soul Warden 对 敌方 MyMottv 造成 1 点伤害
 [T5 战斗伤害] 生命变化: 敌方 19 -> 18 (-1) [来自 Soul Warden]
 
@@ -69,7 +69,7 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T6 主1] 指示物: Ajani Resolute +1 忠诚
 [T6 主1] 我方 异能结算: Way of the Mentor
 [T6 主1] 指示物: Ajani Resolute +1 忠诚
-[T6 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
+[T6 主1] 指示物: Jace +1 忠诚
 
 --- Turn 7 [我方 cureall] ---
 [T7 抓牌] 我方 抓牌: Brushland
@@ -82,64 +82,64 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
 [T7 主1] 我方 异能结算: Way of the Mentor
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +1 忠诚
+[T7 主1] 指示物: Jace +1 忠诚
 [T7 主1] 我方 异能结算: Soul Warden
 [T7 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T7 主1] 我方 异能结算: Ajani Resolute
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
 [T7 主1] 我方 异能结算: Way of the Mentor
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T7 主1] 指示物: Jace +1 忠诚
 [T7 主1] 指示物: Ajani Resolute -4 忠诚
 [T7 主1] 我方 异能结算: Ajani Resolute
-[T7 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T7 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
 [T7 主1] 我方 异能结算: Soul Warden
 [T7 主1] 生命变化: 我方 25 -> 26 (+1) [来自 Soul Warden]
-[T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
-[T7 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T7 主1] 我方 异能结算: Ajani's Pridemate
+[T7 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T7 主1] 我方 异能结算: Ajani Resolute
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
-[T7 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T7 主1] 我方 异能结算: Ajani's Pridemate
+[T7 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T7 主1] 我方 异能结算: Way of the Mentor
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T7 主1] 指示物: Jace +1 忠诚
 [T7 主1] 我方 异能结算: Soul Warden
 [T7 主1] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
 [T7 主1] 我方 异能结算: Ajani Resolute
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
-[T7 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T7 主1] 我方 异能结算: Ajani's Pridemate
+[T7 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T7 主1] 我方 异能结算: Way of the Mentor
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
-[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
-[T7 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] -3 忠诚
-[T7 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚5]
-[T7 主1] 我方 抓牌: Way of the Mentor [来自 Token [U, 鹏洛客, Jace, 忠诚5]]
+[T7 主1] 指示物: Jace +1 忠诚
+[T7 主1] 指示物: Jace -3 忠诚
+[T7 主1] 我方 异能结算: Jace
+[T7 主1] 我方 抓牌: Way of the Mentor [来自 Jace]
 
 --- Turn 8 [敌方 MyMottv] ---
-[T8 主1] 敌方 下地: Unknown#84968 [地]
+[T8 主1] 敌方 下地: Wastes
 [T8 主1] 敌方 施放: Glaring Fleshraker
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
-[T8 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Glaring Fleshraker]
+[T8 主1] 敌方 派出衍生物: Eldrazi Spawn [来自 Glaring Fleshraker]
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 27 -> 28 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚6] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚7] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 29 -> 28 (-1) [来自 Glaring Fleshraker]
@@ -148,45 +148,45 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T8 主1] 生命变化: 我方 28 -> 29 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚8] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚9] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 30 -> 29 (-1) [来自 Glaring Fleshraker]
 [T8 主1] 敌方 施放: It That Heralds the End
-[T8 主1] 敌方 牺牲: Token [生物, Eldrazi Spawn]
+[T8 主1] 敌方 牺牲: Eldrazi Spawn
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
-[T8 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Glaring Fleshraker]
+[T8 主1] 敌方 派出衍生物: Eldrazi Spawn [来自 Glaring Fleshraker]
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚10] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 11/11]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 11/11] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚11] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 31 -> 30 (-1) [来自 Glaring Fleshraker]
@@ -194,25 +194,25 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 30 -> 29 (-1) [来自 Glaring Fleshraker]
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
-[T8 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Glaring Fleshraker]
+[T8 主1] 敌方 派出衍生物: Eldrazi Spawn [来自 Glaring Fleshraker]
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 12/12]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 12/12] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 13/13]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 13/13] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 31 -> 30 (-1) [来自 Glaring Fleshraker]
@@ -224,20 +224,20 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 [T8 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 14/14]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 14/14] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 我方 异能结算: Soul Warden
 [T8 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 15/15]
-[T8 主1] 指示物: Token [W, 生物, Cat Soldier, 15/15] +1 指示物#1
+[T8 主1] 我方 异能结算: Ajani's Pridemate
+[T8 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 [T8 主1] 敌方 异能结算: Glaring Fleshraker
 [T8 主1] 伤害: Glaring Fleshraker 对 我方 cureall 造成 1 点伤害
 [T8 主1] 生命变化: 我方 31 -> 30 (-1) [来自 Glaring Fleshraker]
@@ -248,73 +248,73 @@ Match ID : 937082be-6cdf-4f05-af1e-1d43c4c13865
 --- Turn 9 [我方 cureall] ---
 [T9 抓牌] 我方 抓牌: Sheltered by Ghosts
 [T9 主1] 我方 下地: Brushland
-[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚12] -3 忠诚
-[T9 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚12]
-[T9 主1] 我方 抓牌: Ocelot Pride [来自 Token [U, 鹏洛客, Jace, 忠诚12]]
+[T9 主1] 指示物: Jace -3 忠诚
+[T9 主1] 我方 异能结算: Jace
+[T9 主1] 我方 抓牌: Ocelot Pride [来自 Jace]
 [T9 主1] 我方 施放: Ocelot Pride
 [T9 主1] 我方 结算进场: Ocelot Pride
 [T9 主1] 我方 异能结算: Soul Warden
 [T9 主1] 生命变化: 我方 29 -> 30 (+1) [来自 Soul Warden]
 [T9 主1] 我方 异能结算: Ajani Resolute
 [T9 主1] 指示物: Ajani Resolute +1 忠诚
-[T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 16/16]
-[T9 主1] 指示物: Token [W, 生物, Cat Soldier, 16/16] +1 指示物#1
+[T9 主1] 我方 异能结算: Ajani's Pridemate
+[T9 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T9 主1] 我方 异能结算: Way of the Mentor
 [T9 主1] 指示物: Ajani Resolute +1 忠诚
-[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚13] +1 忠诚
+[T9 主1] 指示物: Jace +1 忠诚
 [T9 主1] 我方 异能结算: Soul Warden
 [T9 主1] 生命变化: 我方 30 -> 31 (+1) [来自 Soul Warden]
 [T9 主1] 我方 异能结算: Ajani Resolute
 [T9 主1] 指示物: Ajani Resolute +1 忠诚
-[T9 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 17/17]
-[T9 主1] 指示物: Token [W, 生物, Cat Soldier, 17/17] +1 指示物#1
+[T9 主1] 我方 异能结算: Ajani's Pridemate
+[T9 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T9 主1] 我方 异能结算: Way of the Mentor
 [T9 主1] 指示物: Ajani Resolute +1 忠诚
-[T9 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚14] +1 忠诚
+[T9 主1] 指示物: Jace +1 忠诚
 [T9 主1] 指示物: Ajani Resolute -10 忠诚
 [T9 主1] 我方 异能结算: Ajani Resolute
 [T9 主1] 我方 施放: Sheltered by Ghosts
 [T9 主1] 我方 结算进场: Sheltered by Ghosts
-[T9 主1] 贴附: Sheltered by Ghosts -> Token [W, 生物, Cat Soldier, 20/19]
+[T9 主1] 贴附: Sheltered by Ghosts -> Ajani's Pridemate
 [T9 主1] 我方 异能结算: Sheltered by Ghosts
 [T9 主1] 敌方 的 It That Heralds the End 从战场被放逐 [来自 Sheltered by Ghosts]
-[T9 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 20/19] 对 Glaring Fleshraker 造成 20 点伤害
-[T9 战斗伤害] 伤害: Glaring Fleshraker 对 Token [W, 生物, Cat Soldier, 20/19] 造成 2 点伤害
+[T9 战斗伤害] 伤害: Ajani's Pridemate 对 Glaring Fleshraker 造成 20 点伤害
+[T9 战斗伤害] 伤害: Glaring Fleshraker 对 Ajani's Pridemate 造成 2 点伤害
 [T9 战斗伤害] 敌方 的 Glaring Fleshraker 致命伤害死亡进坟场
-[T9 战斗伤害] 生命变化: 我方 31 -> 51 (+20) [来自 Token [W, 生物, Cat Soldier, 20/19]]
+[T9 战斗伤害] 生命变化: 我方 31 -> 51 (+20) [来自 Ajani's Pridemate]
 [T9 战斗伤害] 我方 异能结算: Ajani Resolute
 [T9 战斗伤害] 指示物: Ajani Resolute +1 忠诚
-[T9 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 21/20]
-[T9 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 21/20] +1 指示物#1
+[T9 战斗伤害] 我方 异能结算: Ajani's Pridemate
+[T9 战斗伤害] 指示物: Ajani's Pridemate +1 指示物#1
 [T9 战斗伤害] 我方 异能结算: Way of the Mentor
 [T9 战斗伤害] 指示物: Ajani Resolute +1 忠诚
-[T9 战斗伤害] 指示物: Token [U, 鹏洛客, Jace, 忠诚15] +1 忠诚
+[T9 战斗伤害] 指示物: Jace +1 忠诚
 [T9 结束] 我方 异能结算: Ocelot Pride
-[T9 结束] 我方 派出衍生物: Token [W, 生物, Cat, 3/3] [来自 Ocelot Pride]
+[T9 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T9 结束] 我方 异能结算: Soul Warden
 [T9 结束] 生命变化: 我方 51 -> 52 (+1) [来自 Soul Warden]
 [T9 结束] 我方 异能结算: Ajani Resolute
 [T9 结束] 指示物: Ajani Resolute +1 忠诚
-[T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 22/21]
-[T9 结束] 指示物: Token [W, 生物, Cat Soldier, 22/21] +1 指示物#1
+[T9 结束] 我方 异能结算: Ajani's Pridemate
+[T9 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T9 结束] 我方 异能结算: Way of the Mentor
 [T9 结束] 指示物: Ajani Resolute +1 忠诚
-[T9 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚16] +1 忠诚
+[T9 结束] 指示物: Jace +1 忠诚
 [T9 结束] 我方 异能结算: Soul Warden
 [T9 结束] 生命变化: 我方 52 -> 53 (+1) [来自 Soul Warden]
 [T9 结束] 我方 异能结算: Ajani Resolute
 [T9 结束] 指示物: Ajani Resolute +1 忠诚
-[T9 结束] 我方 异能结算: Token [W, 生物, Cat Soldier, 23/22]
-[T9 结束] 指示物: Token [W, 生物, Cat Soldier, 23/22] +1 指示物#1
+[T9 结束] 我方 异能结算: Ajani's Pridemate
+[T9 结束] 指示物: Ajani's Pridemate +1 指示物#1
 [T9 结束] 我方 异能结算: Way of the Mentor
 [T9 结束] 指示物: Ajani Resolute +1 忠诚
-[T9 结束] 指示物: Token [U, 鹏洛客, Jace, 忠诚17] +1 忠诚
+[T9 结束] 指示物: Jace +1 忠诚
 
 --- Turn 10 [敌方 MyMottv] ---
 [T10 主1] 敌方 施放: Forsaken Monument
-[T10 主1] 敌方 牺牲: Token [生物, Eldrazi Spawn]
+[T10 主1] 敌方 牺牲: Eldrazi Spawn
 [T10 主1] 敌方 异能结算: Glaring Fleshraker
-[T10 主1] 敌方 派出衍生物: Token [生物, Eldrazi Spawn] [来自 Glaring Fleshraker]
+[T10 主1] 敌方 派出衍生物: Eldrazi Spawn [来自 Glaring Fleshraker]
 
 ============================================================
 === 对局结束: 我方 cureall 获胜 (Concede) | 总回合(半回合): 10 ===

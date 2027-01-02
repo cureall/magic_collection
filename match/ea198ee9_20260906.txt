@@ -18,7 +18,7 @@ Match ID : ea198ee9-5737-4e53-a2a7-37a70317427a
 [T2 主1] 敌方 下地: Mountain
 [T2 主1] 敌方 施放: Strike It Rich
 [T2 主1] 敌方 结算进坟场: Strike It Rich
-[T2 主1] 敌方 派出衍生物: Token [神器, Treasure] [来自 Strike It Rich]
+[T2 主1] 敌方 派出衍生物: Treasure [来自 Strike It Rich]
 
 --- Turn 3 [我方 cureall] ---
 [T3 抓牌] 我方 抓牌: Sheoldred's Edict
@@ -27,22 +27,22 @@ Match ID : ea198ee9-5737-4e53-a2a7-37a70317427a
 [T3 主1] 我方 结算进场: Deep-Cavern Bat
 [T3 主1] 我方 异能结算: Deep-Cavern Bat
 [T3 主1] 敌方 的 Cindercone Smite 从手牌被放逐 [来自 Deep-Cavern Bat]
-[T3 主1] 展示卡牌 (敌方): [Mountain, Unknown#98883 [RG, 瞬间], Jeska's Will, Pyretic Ritual, Laelia, the Blade Reforged]
+[T3 主1] 展示卡牌 (敌方): [Mountain, Manamorphose, Jeska's Will, Pyretic Ritual, Laelia, the Blade Reforged]
 
 --- Turn 4 [敌方 astraltemptest] ---
 [T4 主1] 敌方 下地: Mountain
 [T4 主1] 敌方 施放: Jeska's Will
-[T4 主1] 敌方 牺牲: Token [神器, Treasure]
+[T4 主1] 敌方 牺牲: Treasure
 [T4 主1] 敌方 结算进坟场: Jeska's Will
 [T4 主1] 敌方 施放: Pyretic Ritual
 [T4 主1] 敌方 结算进坟场: Pyretic Ritual
 [T4 主1] 敌方 施放: Urabrask // The Great Work
 [T4 主1] 敌方 结算进场: Urabrask // The Great Work
-[T4 主1] 敌方 施放: Unknown#98883 [RG, 瞬间]
+[T4 主1] 敌方 施放: Manamorphose
 [T4 主1] 敌方 异能结算: Urabrask // The Great Work
 [T4 主1] 伤害: Urabrask // The Great Work 对 我方 cureall 造成 1 点伤害
 [T4 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Urabrask // The Great Work]
-[T4 主1] 敌方 结算进坟场: Unknown#98883 [RG, 瞬间]
+[T4 主1] 敌方 结算进坟场: Manamorphose
 [T4 主1] 敌方 施放: Laelia, the Blade Reforged
 [T4 主1] 敌方 结算进场: Laelia, the Blade Reforged
 [T4 宣告攻击] 敌方 异能结算: Laelia, the Blade Reforged
@@ -113,7 +113,7 @@ Match ID : ea198ee9-5737-4e53-a2a7-37a70317427a
 [T10 主1] 敌方 施放: Hex Magic
 [T10 主1] 敌方 牺牲: Urabrask // The Great Work
 [T10 主1] 敌方 的 Wish 从手牌被放逐 [来自 Hex Magic]
-[T10 主1] 敌方 的 Unknown#101316 [R, 法术/Kindred, Elemental] 从手牌被放逐 [来自 Hex Magic]
+[T10 主1] 敌方 的 Limitless Rekindling 从手牌被放逐 [来自 Hex Magic]
 [T10 主1] 敌方 的 Ghitu Embercoiler 从手牌被放逐 [来自 Hex Magic]
 [T10 主1] 敌方 结算进坟场: Hex Magic
 [T10 主1] 我方 异能结算: Sheoldred, the Apocalypse

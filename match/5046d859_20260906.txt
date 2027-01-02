@@ -42,7 +42,7 @@ Match ID : 5046d859-1483-4ae0-8d9e-e9f99b3d7d0d
 [T6 主1] 敌方 下地: Mountain
 [T6 主1] 敌方 施放: Krenko's Command
 [T6 主1] 敌方 结算进坟场: Krenko's Command
-[T6 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Krenko's Command]
+[T6 主1] 敌方 派出衍生物: Goblin [来自 Krenko's Command]
 [T6 主1] 敌方 异能结算: Impact Tremors
 [T6 主1] 伤害: Impact Tremors 对 我方 cureall 造成 1 点伤害
 [T6 主1] 生命变化: 我方 20 -> 19 (-1) [来自 Impact Tremors]
@@ -57,16 +57,16 @@ Match ID : 5046d859-1483-4ae0-8d9e-e9f99b3d7d0d
 [T7 主1] 我方 结算进场: Glissa Sunslayer
 [T7 主1] 我方 施放: Malamet Battle Glyph
 [T7 主1] 指示物: Glissa Sunslayer +1 指示物#1
-[T7 主1] 伤害: Token [R, 生物, Goblin, 1/1] 对 Glissa Sunslayer 造成 1 点伤害
-[T7 主1] 伤害: Glissa Sunslayer 对 Token [R, 生物, Goblin, 1/1] 造成 4 点伤害
+[T7 主1] 伤害: Goblin 对 Glissa Sunslayer 造成 1 点伤害
+[T7 主1] 伤害: Glissa Sunslayer 对 Goblin 造成 4 点伤害
 [T7 主1] 我方 结算进坟场: Malamet Battle Glyph
-[T7 主1] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+[T7 主1] 敌方 的 Goblin 致命伤害死亡进坟场
 [T7 主1] 我方 施放: Malamet Battle Glyph
 [T7 主1] 指示物: Glissa Sunslayer +1 指示物#1
-[T7 主1] 伤害: Token [R, 生物, Goblin, 1/1] 对 Glissa Sunslayer 造成 1 点伤害
-[T7 主1] 伤害: Glissa Sunslayer 对 Token [R, 生物, Goblin, 1/1] 造成 5 点伤害
+[T7 主1] 伤害: Goblin 对 Glissa Sunslayer 造成 1 点伤害
+[T7 主1] 伤害: Glissa Sunslayer 对 Goblin 造成 5 点伤害
 [T7 主1] 我方 结算进坟场: Malamet Battle Glyph
-[T7 主1] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+[T7 主1] 敌方 的 Goblin 致命伤害死亡进坟场
 
 --- Turn 8 [敌方 manuel 1989] ---
 [T8 主1] 敌方 下地: Mountain
@@ -84,14 +84,14 @@ Match ID : 5046d859-1483-4ae0-8d9e-e9f99b3d7d0d
 [T9 主1] 指示物: Nissa, Ascended Animist +5 忠诚
 [T9 主1] 指示物: Nissa, Ascended Animist +1 忠诚
 [T9 主1] 我方 异能结算: Nissa, Ascended Animist
-[T9 主1] 我方 派出衍生物: Token [G, 生物, Phyrexian Horror, 6/6] [来自 Nissa, Ascended Animist]
+[T9 主1] 我方 派出衍生物: Phyrexian Horror [来自 Nissa, Ascended Animist]
 
 --- Turn 10 [敌方 manuel 1989] ---
 [T10 主1] 敌方 下地: Mountain
 [T10 主1] 敌方 施放: Goblin Gang Leader
 [T10 主1] 敌方 结算进场: Goblin Gang Leader
 [T10 主1] 敌方 异能结算: Goblin Gang Leader
-[T10 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Goblin Gang Leader]
+[T10 主1] 敌方 派出衍生物: Goblin [来自 Goblin Gang Leader]
 [T10 主1] 敌方 异能结算: Impact Tremors
 [T10 主1] 伤害: Impact Tremors 对 我方 cureall 造成 1 点伤害
 [T10 主1] 生命变化: 我方 16 -> 15 (-1) [来自 Impact Tremors]
@@ -107,82 +107,82 @@ Match ID : 5046d859-1483-4ae0-8d9e-e9f99b3d7d0d
 [T11 主1] 我方 施放: Delighted Halfling
 [T11 主1] 我方 结算进场: Delighted Halfling
 [T11 主1] 我方 施放: Malamet Battle Glyph
-[T11 主1] 伤害: Token [G, 生物, Phyrexian Horror, 6/6] 对 Goblin Gang Leader 造成 6 点伤害
-[T11 主1] 伤害: Goblin Gang Leader 对 Token [G, 生物, Phyrexian Horror, 6/6] 造成 2 点伤害
+[T11 主1] 伤害: Phyrexian Horror 对 Goblin Gang Leader 造成 6 点伤害
+[T11 主1] 伤害: Goblin Gang Leader 对 Phyrexian Horror 造成 2 点伤害
 [T11 主1] 我方 结算进坟场: Malamet Battle Glyph
 [T11 主1] 敌方 的 Goblin Gang Leader 致命伤害死亡进坟场
 [T11 主1] 指示物: Nissa, Ascended Animist -1 忠诚
 [T11 主1] 我方 异能结算: Nissa, Ascended Animist
 [T11 主1] 敌方 的 Impact Tremors 被消灭进坟场 [来自 Nissa, Ascended Animist]
 [T11 主1] 我方 异能结算: Mirrex
-[T11 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T11 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 
 --- Turn 12 [敌方 manuel 1989] ---
 [T12 主1] 敌方 下地: Mountain
 [T12 主1] 敌方 施放: Krenko, Tin Street Kingpin
 [T12 主1] 敌方 结算进场: Krenko, Tin Street Kingpin
 [T12 宣告阻挡] 敌方 施放: Fiery Annihilation
-[T12 宣告阻挡] 伤害: Fiery Annihilation 对 Token [G, 生物, Phyrexian Horror, 6/6] 造成 5 点伤害
+[T12 宣告阻挡] 伤害: Fiery Annihilation 对 Phyrexian Horror 造成 5 点伤害
 [T12 宣告阻挡] 敌方 结算进坟场: Fiery Annihilation
-[T12 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Token [G, 生物, Phyrexian Horror, 6/6] 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Delighted Halfling 造成 1 点伤害
-[T12 战斗伤害] 伤害: Delighted Halfling 对 Token [R, 生物, Goblin, 1/1] 造成 1 点伤害
-[T12 战斗伤害] 伤害: Token [G, 生物, Phyrexian Horror, 6/6] 对 Token [R, 生物, Goblin, 1/1] 造成 6 点伤害
-[T12 战斗伤害] 我方 的 Token [G, 生物, Phyrexian Horror, 6/6] 致命伤害死亡进坟场
-[T12 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
-[T12 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+[T12 战斗伤害] 伤害: Goblin 对 Phyrexian Horror 造成 1 点伤害
+[T12 战斗伤害] 伤害: Goblin 对 Delighted Halfling 造成 1 点伤害
+[T12 战斗伤害] 伤害: Delighted Halfling 对 Goblin 造成 1 点伤害
+[T12 战斗伤害] 伤害: Phyrexian Horror 对 Goblin 造成 6 点伤害
+[T12 战斗伤害] 我方 的 Phyrexian Horror 致命伤害死亡进坟场
+[T12 战斗伤害] 敌方 的 Goblin 致命伤害死亡进坟场
+[T12 战斗伤害] 敌方 的 Goblin 致命伤害死亡进坟场
 
 --- Turn 13 [我方 cureall] ---
 [T13 抓牌] 我方 抓牌: Takenuma, Abandoned Mire
 [T13 主1] 指示物: Nissa, Ascended Animist +1 忠诚
 [T13 主1] 我方 异能结算: Nissa, Ascended Animist
-[T13 主1] 我方 派出衍生物: Token [G, 生物, Phyrexian Horror, 6/6] [来自 Nissa, Ascended Animist]
+[T13 主1] 我方 派出衍生物: Phyrexian Horror [来自 Nissa, Ascended Animist]
 [T13 战斗伤害] 伤害: Poison Dart Frog 对 敌方 manuel 1989 造成 1 点伤害
-[T13 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 manuel 1989 造成 1 点伤害
+[T13 战斗伤害] 伤害: Phyrexian Mite 对 敌方 manuel 1989 造成 1 点伤害
 [T13 战斗伤害] 指示物: 敌方 manuel 1989 +1 指示物#3
 [T13 战斗伤害] 生命变化: 敌方 19 -> 17 (-2) [来自 Poison Dart Frog]
 
 --- Turn 14 [敌方 manuel 1989] ---
 [T14 主1] 敌方 施放: Dragon Fodder
 [T14 主1] 敌方 结算进坟场: Dragon Fodder
-[T14 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Dragon Fodder]
+[T14 主1] 敌方 派出衍生物: Goblin [来自 Dragon Fodder]
 [T14 主1] 敌方 施放: Goblin Instigator
 [T14 主1] 敌方 结算进场: Goblin Instigator
 [T14 主1] 敌方 异能结算: Goblin Instigator
-[T14 主1] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Goblin Instigator]
+[T14 主1] 敌方 派出衍生物: Goblin [来自 Goblin Instigator]
 [T14 结束] 我方 异能结算: Mirrex
-[T14 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T14 结束] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 
 --- Turn 15 [我方 cureall] ---
 [T15 抓牌] 我方 抓牌: Bramble Familiar // Fetch Quest
 [T15 主1] 指示物: Nissa, Ascended Animist +1 忠诚
 [T15 主1] 我方 异能结算: Nissa, Ascended Animist
-[T15 主1] 我方 派出衍生物: Token [G, 生物, Phyrexian Horror, 7/7] [来自 Nissa, Ascended Animist]
-[T15 主1] 我方 施放: Unknown#86870 [G, 法术, Adventure]
-[T15 主1] 我方 磨牌: Tear Asunder [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: Mirrex [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: Vraska, the Silencer [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: Tear Asunder [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: Forest [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: Intrepid Paleontologist [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 磨牌: A-Llanowar Loamspeaker [来自 Unknown#86870 [G, 法术, Adventure]]
-[T15 主1] 我方 Vraska, the Silencer: 坟场 -> 战场 (Put) [来自 Unknown#86870 [G, 法术, Adventure]]
+[T15 主1] 我方 派出衍生物: Phyrexian Horror [来自 Nissa, Ascended Animist]
+[T15 主1] 我方 施放: Fetch Quest
+[T15 主1] 我方 磨牌: Tear Asunder [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: Mirrex [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: Vraska, the Silencer [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: Tear Asunder [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: Forest [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: Intrepid Paleontologist [来自 Fetch Quest]
+[T15 主1] 我方 磨牌: A-Llanowar Loamspeaker [来自 Fetch Quest]
+[T15 主1] 我方 Vraska, the Silencer: 坟场 -> 战场 (Put) [来自 Fetch Quest]
 [T15 主1] 我方 结算进入放逐区: Bramble Familiar // Fetch Quest
-[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Token [R, 生物, Goblin, 1/1] 造成 1 点伤害
-[T15 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Token [R, 生物, Goblin, 1/1] 造成 1 点伤害
-[T15 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 1 点伤害
-[T15 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 1 点伤害
-[T15 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
-[T15 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
-[T15 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
-[T15 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T15 战斗伤害] 伤害: Phyrexian Mite 对 Goblin 造成 1 点伤害
+[T15 战斗伤害] 伤害: Phyrexian Mite 对 Goblin 造成 1 点伤害
+[T15 战斗伤害] 伤害: Goblin 对 Phyrexian Mite 造成 1 点伤害
+[T15 战斗伤害] 伤害: Goblin 对 Phyrexian Mite 造成 1 点伤害
+[T15 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
+[T15 战斗伤害] 敌方 的 Goblin 致命伤害死亡进坟场
+[T15 战斗伤害] 敌方 的 Goblin 致命伤害死亡进坟场
+[T15 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
 
 --- Turn 16 [敌方 manuel 1989] ---
 [T16 主1] 敌方 施放: Raid Bombardment
 [T16 主1] 敌方 结算进场: Raid Bombardment
 [T16 宣告攻击] 敌方 异能结算: Krenko, Tin Street Kingpin
 [T16 宣告攻击] 指示物: Krenko, Tin Street Kingpin +1 指示物#1
-[T16 宣告攻击] 敌方 派出衍生物: Token [R, 生物, Goblin, 1/1] [来自 Krenko, Tin Street Kingpin]
+[T16 宣告攻击] 敌方 派出衍生物: Goblin [来自 Krenko, Tin Street Kingpin]
 [T16 宣告攻击] 敌方 异能结算: Raid Bombardment
 [T16 宣告攻击] 伤害: Raid Bombardment 对 Nissa, Ascended Animist 造成 1 点伤害
 [T16 宣告攻击] 指示物: Nissa, Ascended Animist -1 忠诚
@@ -192,15 +192,15 @@ Match ID : 5046d859-1483-4ae0-8d9e-e9f99b3d7d0d
 [T16 宣告攻击] 敌方 异能结算: Raid Bombardment
 [T16 宣告攻击] 伤害: Raid Bombardment 对 Nissa, Ascended Animist 造成 1 点伤害
 [T16 宣告攻击] 指示物: Nissa, Ascended Animist -1 忠诚
-[T16 战斗伤害] 伤害: Krenko, Tin Street Kingpin 对 Token [G, 生物, Phyrexian Horror, 6/6] 造成 2 点伤害
-[T16 战斗伤害] 伤害: Token [R, 生物, Goblin, 1/1] 对 Token [G, 生物, Phyrexian Horror, 7/7] 造成 1 点伤害
+[T16 战斗伤害] 伤害: Krenko, Tin Street Kingpin 对 Phyrexian Horror 造成 2 点伤害
+[T16 战斗伤害] 伤害: Goblin 对 Phyrexian Horror 造成 1 点伤害
 [T16 战斗伤害] 伤害: Goblin Instigator 对 Vraska, the Silencer 造成 1 点伤害
-[T16 战斗伤害] 伤害: Token [G, 生物, Phyrexian Horror, 6/6] 对 Krenko, Tin Street Kingpin 造成 6 点伤害
-[T16 战斗伤害] 伤害: Token [G, 生物, Phyrexian Horror, 7/7] 对 Token [R, 生物, Goblin, 1/1] 造成 7 点伤害
+[T16 战斗伤害] 伤害: Phyrexian Horror 对 Krenko, Tin Street Kingpin 造成 6 点伤害
+[T16 战斗伤害] 伤害: Phyrexian Horror 对 Goblin 造成 7 点伤害
 [T16 战斗伤害] 伤害: Vraska, the Silencer 对 Goblin Instigator 造成 3 点伤害
 [T16 战斗伤害] 敌方 的 Krenko, Tin Street Kingpin 致命伤害死亡进坟场
 [T16 战斗伤害] 敌方 的 Goblin Instigator 致命伤害死亡进坟场
-[T16 战斗伤害] 敌方 的 Token [R, 生物, Goblin, 1/1] 致命伤害死亡进坟场
+[T16 战斗伤害] 敌方 的 Goblin 致命伤害死亡进坟场
 [T16 战斗伤害] 我方 异能结算: Vraska, the Silencer
 
 --- Turn 17 [我方 cureall] ---

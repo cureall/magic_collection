@@ -20,10 +20,10 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 
 --- Turn 2 [敌方 ミスタ] ---
 [T2 主1] 敌方 下地: Swamp
-[T2 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
-[T2 主1] 生命变化: 敌方 20 -> 16 (-4) [来自 Unknown#34952 [B, 瞬间]]
-[T2 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Unknown#34952 [B, 瞬间]]
-[T2 主1] 敌方 结算进坟场: Unknown#34952 [B, 瞬间]
+[T2 主1] 敌方 施放: Snuff Out
+[T2 主1] 生命变化: 敌方 20 -> 16 (-4) [来自 Snuff Out]
+[T2 主1] 我方 的 Ocelot Pride 被消灭进坟场 [来自 Snuff Out]
+[T2 主1] 敌方 结算进坟场: Snuff Out
 
 --- Turn 3 [我方 cureall] ---
 [T3 抓牌] 我方 抓牌: Haliya, Guided by Light
@@ -51,15 +51,15 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 [T5 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
 [T5 主1] 我方 施放: Haliya, Guided by Light
 [T5 主1] 我方 结算进场: Haliya, Guided by Light
-[T5 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
-[T5 主1] 生命变化: 敌方 16 -> 12 (-4) [来自 Unknown#34952 [B, 瞬间]]
+[T5 主1] 敌方 施放: Snuff Out
+[T5 主1] 生命变化: 敌方 16 -> 12 (-4) [来自 Snuff Out]
 [T5 主1] 我方 施放: Reprieve
 [T5 主1] 伤害: Brushland 对 我方 cureall 造成 1 点伤害
 [T5 主1] 生命变化: 我方 19 -> 18 (-1) [来自 Brushland]
-[T5 主1] 敌方 的 Unknown#34952 [B, 瞬间] 从堆叠回到手牌 [来自 Reprieve]
+[T5 主1] 敌方 的 Snuff Out 从堆叠回到手牌 [来自 Reprieve]
 [T5 主1] 我方 抓牌: Enduring Innocence [来自 Reprieve]
 [T5 主1] 我方 结算进坟场: Reprieve
-[T5 主1] 展示卡牌 (敌方): [Unknown#34952 [B, 瞬间]]
+[T5 主1] 展示卡牌 (敌方): [Snuff Out]
 [T5 主1] 我方 异能结算: Altar of the Brood
 [T5 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
 [T5 主1] 我方 异能结算: Haliya, Guided by Light
@@ -95,10 +95,10 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 [T9 抓牌] 我方 抓牌: Belladonna Took
 [T9 主1] 我方 施放: Haliya, Guided by Light
 [T9 主1] 我方 结算进场: Haliya, Guided by Light
-[T9 主1] 敌方 施放: Unknown#34952 [B, 瞬间]
-[T9 主1] 生命变化: 敌方 12 -> 8 (-4) [来自 Unknown#34952 [B, 瞬间]]
-[T9 主1] 我方 的 Haliya, Guided by Light 被消灭进坟场 [来自 Unknown#34952 [B, 瞬间]]
-[T9 主1] 敌方 结算进坟场: Unknown#34952 [B, 瞬间]
+[T9 主1] 敌方 施放: Snuff Out
+[T9 主1] 生命变化: 敌方 12 -> 8 (-4) [来自 Snuff Out]
+[T9 主1] 我方 的 Haliya, Guided by Light 被消灭进坟场 [来自 Snuff Out]
+[T9 主1] 敌方 结算进坟场: Snuff Out
 [T9 主1] 我方 异能结算: Altar of the Brood
 [T9 主1] 敌方 磨牌: Swamp [来自 Altar of the Brood]
 [T9 主1] 我方 异能结算: Haliya, Guided by Light
@@ -125,7 +125,7 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 [T11 主1] 我方 施放: Belladonna Took
 [T11 主1] 我方 结算进场: Belladonna Took
 [T11 主1] 我方 异能结算: Altar of the Brood
-[T11 主1] 敌方 磨牌: Unknown#98803 [B, 生物, Human Pilot, 2/1] [来自 Altar of the Brood]
+[T11 主1] 敌方 磨牌: Cantor of the Refrain [来自 Altar of the Brood]
 [T11 主1] 我方 异能结算: Haliya, Guided by Light
 [T11 主1] 生命变化: 我方 18 -> 19 (+1) [来自 Haliya, Guided by Light]
 [T11 结束] 我方 异能结算: Haliya, Guided by Light
@@ -135,8 +135,8 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 [T12 抓牌] 生命变化: 敌方 8 -> 10 (+2) [来自 Sheoldred, the Apocalypse]
 [T12 主1] 敌方 施放: Phyrexian Obliterator
 [T12 主1] 敌方 结算进场: Phyrexian Obliterator
-[T12 主1] 敌方 施放: Unknown#98803 [B, 生物, Human Pilot, 2/1]
-[T12 主1] 敌方 结算进场: Unknown#98803 [B, 生物, Human Pilot, 2/1]
+[T12 主1] 敌方 施放: Cantor of the Refrain
+[T12 主1] 敌方 结算进场: Cantor of the Refrain
 [T12 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
 [T12 战斗伤害] 生命变化: 我方 19 -> 15 (-4) [来自 Sheoldred, the Apocalypse]
 
@@ -156,12 +156,12 @@ Match ID : 446e24e1-f7fd-45c9-ba0f-a308d8564bfe
 [T14 抓牌] 敌方 异能结算: Sheoldred, the Apocalypse
 [T14 抓牌] 生命变化: 敌方 10 -> 12 (+2) [来自 Sheoldred, the Apocalypse]
 [T14 主1] 敌方 下地: Swamp
-[T14 战斗伤害] 伤害: Unknown#98803 [B, 生物, Human Pilot, 2/1] 对 Belladonna Took 造成 2 点伤害
-[T14 战斗伤害] 伤害: Belladonna Took 对 Unknown#98803 [B, 生物, Human Pilot, 2/1] 造成 2 点伤害
+[T14 战斗伤害] 伤害: Cantor of the Refrain 对 Belladonna Took 造成 2 点伤害
+[T14 战斗伤害] 伤害: Belladonna Took 对 Cantor of the Refrain 造成 2 点伤害
 [T14 战斗伤害] 伤害: Phyrexian Obliterator 对 我方 cureall 造成 5 点伤害
 [T14 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 我方 cureall 造成 4 点伤害
 [T14 战斗伤害] 我方 的 Belladonna Took 致命伤害死亡进坟场
-[T14 战斗伤害] 敌方 的 Unknown#98803 [B, 生物, Human Pilot, 2/1] 致命伤害死亡进坟场
+[T14 战斗伤害] 敌方 的 Cantor of the Refrain 致命伤害死亡进坟场
 [T14 战斗伤害] 生命变化: 我方 14 -> 5 (-9) [来自 Phyrexian Obliterator]
 
 --- Turn 15 [我方 cureall] ---

@@ -46,10 +46,10 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 --- Turn 6 [我方 cureall] ---
 [T6 抓牌] 我方 抓牌: Llanowar Wastes
 [T6 主1] 我方 下地: Cavern of Souls
-[T6 主1] 我方 施放: Unknown#86812 [B, 法术, Adventure]
+[T6 主1] 我方 施放: Locthwain Scorn
 [T6 主1] 我方 结算进入放逐区: Virtue of Persistence // Locthwain Scorn
 [T6 主1] 敌方 的 Speaker of the Heavens 防御力归零进坟场
-[T6 主1] 生命变化: 我方 19 -> 21 (+2) [来自 Unknown#86812 [B, 法术, Adventure]]
+[T6 主1] 生命变化: 我方 19 -> 21 (+2) [来自 Locthwain Scorn]
 [T6 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
 [T6 战斗伤害] 生命变化: 我方 21 -> 22 (+1) [来自 Deep-Cavern Bat]
 [T6 战斗伤害] 生命变化: 敌方 22 -> 21 (-1) [来自 Deep-Cavern Bat]
@@ -187,7 +187,7 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T17 主1] 敌方 异能结算: Basri Ket
 [T17 主1] 指示物: A-Ocelot Pride +1 指示物#1
 [T17 结束] 敌方 异能结算: A-Ocelot Pride
-[T17 结束] 敌方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T17 结束] 敌方 派出衍生物: Cat [来自 A-Ocelot Pride]
 [T17 结束] 敌方 异能结算: Soul Warden
 [T17 结束] 生命变化: 敌方 23 -> 24 (+1) [来自 Soul Warden]
 [T17 结束] 敌方 异能结算: Soul Warden
@@ -213,11 +213,11 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T18 主1] 我方 结算进坟场: Cut Down
 [T18 主1] 我方 下地: Mirrex
 [T18 主1] 我方 异能结算: Mirrex
-[T18 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T18 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T18 主1] 我方 异能结算: Soul Warden
 [T18 主1] 生命变化: 我方 22 -> 23 (+1) [来自 Soul Warden]
-[T18 先攻伤害] 伤害: Glissa Sunslayer 对 Token [W, 生物, Cat, 1/1] 造成 3 点伤害
-[T18 先攻伤害] 敌方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T18 先攻伤害] 伤害: Glissa Sunslayer 对 Cat 造成 3 点伤害
+[T18 先攻伤害] 敌方 的 Cat 致命伤害死亡进坟场
 [T18 战斗伤害] 伤害: Deep-Cavern Bat 对 Basri Ket 造成 1 点伤害
 [T18 战斗伤害] 指示物: Basri Ket -1 忠诚
 [T18 战斗伤害] 生命变化: 我方 23 -> 24 (+1) [来自 Deep-Cavern Bat]
@@ -226,7 +226,7 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T19 主1] 敌方 下地: Plains
 [T19 主1] 指示物: Basri Ket +1 忠诚
 [T19 主1] 敌方 异能结算: Basri Ket
-[T19 主1] 指示物: Token [W, 生物, Cat, 2/2] +1 指示物#1
+[T19 主1] 指示物: Cat +1 指示物#1
 
 --- Turn 20 [我方 cureall] ---
 [T20 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
@@ -247,22 +247,22 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T20 主1] 我方 异能结算: Soul Warden
 [T20 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Soul Warden]
 [T20 主1] 我方 异能结算: Mirrex
-[T20 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T20 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T20 主1] 我方 异能结算: Soul Warden
 [T20 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T20 先攻伤害] 伤害: Glissa Sunslayer 对 Basri Ket 造成 3 点伤害
 [T20 先攻伤害] 指示物: Basri Ket -3 忠诚
-[T20 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 Token [W, 生物, Cat, 2/2] 造成 1 点伤害
+[T20 战斗伤害] 伤害: Phyrexian Mite 对 Cat 造成 1 点伤害
 [T20 战斗伤害] 伤害: Deep-Cavern Bat 对 Basri Ket 造成 1 点伤害
-[T20 战斗伤害] 伤害: Token [W, 生物, Cat, 2/2] 对 Token [神器/生物, Phyrexian Mite, 1/1] 造成 2 点伤害
+[T20 战斗伤害] 伤害: Cat 对 Phyrexian Mite 造成 2 点伤害
 [T20 战斗伤害] 指示物: Basri Ket -1 忠诚
-[T20 战斗伤害] 我方 的 Token [神器/生物, Phyrexian Mite, 1/1] 致命伤害死亡进坟场
+[T20 战斗伤害] 我方 的 Phyrexian Mite 致命伤害死亡进坟场
 [T20 战斗伤害] 敌方 的 Basri Ket 忠诚归零进坟场
 [T20 战斗伤害] 生命变化: 我方 25 -> 26 (+1) [来自 Deep-Cavern Bat]
 [T20 结束] 我方 异能结算: A-Ocelot Pride
-[T20 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
-[T20 结束] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 A-Ocelot Pride]
-[T20 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T20 结束] 我方 派出衍生物: Cat [来自 A-Ocelot Pride]
+[T20 结束] 我方 派出衍生物: Phyrexian Mite [来自 A-Ocelot Pride]
+[T20 结束] 我方 派出衍生物: Cat [来自 A-Ocelot Pride]
 [T20 结束] 我方 异能结算: Soul Warden
 [T20 结束] 生命变化: 我方 26 -> 27 (+1) [来自 Soul Warden]
 [T20 结束] 我方 异能结算: Soul Warden
@@ -276,7 +276,7 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T21 主1] 敌方 施放: Shadowspear
 [T21 主1] 敌方 结算进场: Shadowspear
 [T21 主1] 敌方 异能结算: Shadowspear
-[T21 主1] 贴附: Shadowspear -> Token [W, 生物, Cat, 3/3]
+[T21 主1] 贴附: Shadowspear -> Cat
 
 --- Turn 22 [我方 cureall] ---
 [T22 维持] 我方 异能结算: Virtue of Persistence // Locthwain Scorn
@@ -289,7 +289,7 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T22 抓牌] 我方 异能结算: Sheoldred, the Apocalypse
 [T22 抓牌] 生命变化: 我方 27 -> 29 (+2) [来自 Sheoldred, the Apocalypse]
 [T22 主1] 我方 异能结算: Speaker of the Heavens
-[T22 主1] 我方 派出衍生物: Token [W, 生物, Angel, 4/4] [来自 Speaker of the Heavens]
+[T22 主1] 我方 派出衍生物: Angel [来自 Speaker of the Heavens]
 [T22 主1] 我方 异能结算: A-Guide of Souls
 [T22 主1] 指示物: 我方 cureall +1 指示物#35
 [T22 主1] 生命变化: 我方 29 -> 30 (+1) [来自 A-Guide of Souls]
@@ -312,7 +312,7 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T22 宣告攻击] 我方 异能结算: Sheoldred, the Apocalypse
 [T22 宣告攻击] 生命变化: 我方 37 -> 39 (+2) [来自 Sheoldred, the Apocalypse]
 [T22 宣告攻击] 我方 施放: Fatal Push
-[T22 宣告攻击] 敌方 的 Token [W, 生物, Cat, 3/3] 被消灭进坟场 [来自 Fatal Push]
+[T22 宣告攻击] 敌方 的 Cat 被消灭进坟场 [来自 Fatal Push]
 [T22 宣告攻击] 我方 结算进坟场: Fatal Push
 [T22 先攻伤害] 伤害: Glissa Sunslayer 对 敌方 Mr.Macphisto 造成 3 点伤害
 [T22 先攻伤害] 生命变化: 敌方 24 -> 21 (-3) [来自 Glissa Sunslayer]
@@ -322,17 +322,17 @@ Match ID : e489be47-ab07-4c9c-a017-2774748e3cc8
 [T22 先攻伤害] 生命变化: 我方 39 -> 38 (-1) [来自 Glissa Sunslayer]
 [T22 先攻伤害] 我方 异能结算: Sheoldred, the Apocalypse
 [T22 先攻伤害] 生命变化: 我方 38 -> 40 (+2) [来自 Sheoldred, the Apocalypse]
-[T22 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T22 战斗伤害] 伤害: Phyrexian Mite 对 敌方 Mr.Macphisto 造成 1 点伤害
 [T22 战斗伤害] 伤害: Deep-Cavern Bat 对 敌方 Mr.Macphisto 造成 1 点伤害
 [T22 战斗伤害] 伤害: Sheoldred, the Apocalypse 对 敌方 Mr.Macphisto 造成 4 点伤害
-[T22 战斗伤害] 伤害: Token [神器/生物, Phyrexian Mite, 1/1] 对 敌方 Mr.Macphisto 造成 1 点伤害
+[T22 战斗伤害] 伤害: Phyrexian Mite 对 敌方 Mr.Macphisto 造成 1 点伤害
 [T22 战斗伤害] 指示物: 敌方 Mr.Macphisto +2 指示物#3
 [T22 战斗伤害] 生命变化: 我方 40 -> 41 (+1) [来自 Deep-Cavern Bat]
-[T22 战斗伤害] 生命变化: 敌方 21 -> 14 (-7) [来自 Token [神器/生物, Phyrexian Mite, 1/1]]
+[T22 战斗伤害] 生命变化: 敌方 21 -> 14 (-7) [来自 Phyrexian Mite]
 [T22 结束] 我方 异能结算: A-Ocelot Pride
-[T22 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
-[T22 结束] 我方 派出衍生物: Token [W, 生物, Angel, 4/4] [来自 A-Ocelot Pride]
-[T22 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 A-Ocelot Pride]
+[T22 结束] 我方 派出衍生物: Cat [来自 A-Ocelot Pride]
+[T22 结束] 我方 派出衍生物: Angel [来自 A-Ocelot Pride]
+[T22 结束] 我方 派出衍生物: Cat [来自 A-Ocelot Pride]
 [T22 结束] 我方 异能结算: A-Guide of Souls
 [T22 结束] 指示物: 我方 cureall +1 指示物#35
 [T22 结束] 生命变化: 我方 41 -> 42 (+1) [来自 A-Guide of Souls]

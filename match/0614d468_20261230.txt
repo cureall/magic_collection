@@ -35,7 +35,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T3 先攻伤害] 生命变化: 我方 19 -> 20 (+1) [来自 Ocelot Pride]
 [T3 先攻伤害] 生命变化: 敌方 20 -> 19 (-1) [来自 Ocelot Pride]
 [T3 结束] 我方 异能结算: Ocelot Pride
-[T3 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T3 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T3 结束] 我方 异能结算: Belladonna Took
 [T3 结束] 生命变化: 我方 20 -> 21 (+1) [来自 Belladonna Took]
 
@@ -70,7 +70,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T6 主1] 指示物: Kumano Faces Kakkazan // Etching of Kumano +1 指示物#108
 [T6 主1] 敌方 异能结算: Kumano Faces Kakkazan // Etching of Kumano
 [T6 主1] 敌方 的 Kumano Faces Kakkazan // Etching of Kumano 从战场被放逐
-[T6 主1] 敌方 的 Kumano Faces Kakkazan // Etching of Kumano (背面) 从放逐区回到战场 [来自 Kumano Faces Kakkazan // Etching of Kumano]
+[T6 主1] 敌方 的 Etching of Kumano 从放逐区回到战场 [来自 Kumano Faces Kakkazan // Etching of Kumano]
 [T6 主1] 敌方 下地: Mountain
 [T6 主1] 敌方 施放: Dreadhorde Arcanist
 [T6 主1] 敌方 结算进场: Dreadhorde Arcanist
@@ -92,9 +92,9 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T7 主1] 我方 异能结算: Ajani Resolute
 [T7 主1] 指示物: Ajani Resolute +1 忠诚
 [T7 结束] 我方 异能结算: Ocelot Pride
-[T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T7 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 [T7 结束] 我方 异能结算: Ocelot Pride
-[T7 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T7 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 
 --- Turn 8 [敌方 J3romee] ---
 [T8 主1] 敌方 下地: Mountain
@@ -108,7 +108,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T9 抓牌] 我方 抓牌: Mirrex
 [T9 主1] 我方 下地: Mirrex
 [T9 主1] 我方 异能结算: Mirrex
-[T9 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T9 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T9 主1] 敌方 异能结算: Roiling Vortex
 [T9 主1] 我方 异能结算: Ajani Resolute
 
@@ -141,10 +141,10 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T13 维持] 生命变化: 我方 16 -> 14 (-2) [来自 Roiling Vortex]
 [T13 抓牌] 我方 抓牌: Plains
 [T13 主1] 我方 异能结算: Mirrex
-[T13 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T13 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T13 主1] 我方 施放选项: 模式选择 (ability#149495)
 [T13 主1] 我方 异能结算: Gala Greeters
-[T13 主1] 我方 派出衍生物: Token [神器, Treasure] [来自 Gala Greeters]
+[T13 主1] 我方 派出衍生物: Treasure [来自 Gala Greeters]
 [T13 主1] 敌方 异能结算: Roiling Vortex
 [T13 主1] 我方 异能结算: Ajani Resolute
 [T13 结束] 敌方 施放: Magma Jet
@@ -157,8 +157,8 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T14 维持] 敌方 异能结算: Roiling Vortex
 [T14 维持] 伤害: Roiling Vortex 对 敌方 J3romee 造成 1 点伤害
 [T14 维持] 生命变化: 敌方 17 -> 16 (-1) [来自 Roiling Vortex]
-[T14 先攻伤害] 伤害: Amped Raptor 对 Token [W, 生物, Cat, 1/1] 造成 4 点伤害
-[T14 先攻伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T14 先攻伤害] 伤害: Amped Raptor 对 Cat 造成 4 点伤害
+[T14 先攻伤害] 我方 的 Cat 致命伤害死亡进坟场
 
 --- Turn 15 [我方 cureall] ---
 [T15 维持] 敌方 异能结算: Roiling Vortex
@@ -167,7 +167,7 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T15 抓牌] 我方 抓牌: Hushwood Verge
 [T15 主1] 我方 下地: Hushwood Verge
 [T15 主1] 我方 异能结算: Mirrex
-[T15 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T15 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T15 主1] 我方 施放选项: 模式选择 (ability#60590)
 [T15 主1] 我方 异能结算: Gala Greeters
 [T15 主1] 指示物: Gala Greeters +1 指示物#1
@@ -176,8 +176,8 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T16 维持] 敌方 异能结算: Roiling Vortex
 [T16 维持] 伤害: Roiling Vortex 对 敌方 J3romee 造成 1 点伤害
 [T16 维持] 生命变化: 敌方 16 -> 15 (-1) [来自 Roiling Vortex]
-[T16 先攻伤害] 伤害: Amped Raptor 对 Token [W, 生物, Cat, 1/1] 造成 4 点伤害
-[T16 先攻伤害] 我方 的 Token [W, 生物, Cat, 1/1] 致命伤害死亡进坟场
+[T16 先攻伤害] 伤害: Amped Raptor 对 Cat 造成 4 点伤害
+[T16 先攻伤害] 我方 的 Cat 致命伤害死亡进坟场
 [T16 主2] 敌方 施放: Chandra's Pyreling
 [T16 主2] 敌方 结算进场: Chandra's Pyreling
 
@@ -188,16 +188,16 @@ Match ID : 0614d468-8b56-446f-af89-f17578bf1d8c
 [T17 维持] 敌方 异能结算: Chandra's Pyreling
 [T17 抓牌] 我方 抓牌: Ajani Resolute
 [T17 主1] 我方 异能结算: Mirrex
-[T17 主1] 我方 派出衍生物: Token [神器/生物, Phyrexian Mite, 1/1] [来自 Mirrex]
+[T17 主1] 我方 派出衍生物: Phyrexian Mite [来自 Mirrex]
 [T17 主1] 我方 施放选项: 模式选择 (ability#58847)
 [T17 主1] 敌方 异能结算: Roiling Vortex
 [T17 主1] 我方 异能结算: Gala Greeters
 [T17 主1] 敌方 异能结算: Roiling Vortex
 [T17 主1] 我方 异能结算: Ajani Resolute
-[T17 结束] 敌方 施放: Unknown#84177 [R, 瞬间]
-[T17 结束] 伤害: Unknown#84177 [R, 瞬间] 对 我方 cureall 造成 3 点伤害
-[T17 结束] 敌方 结算进坟场: Unknown#84177 [R, 瞬间]
-[T17 结束] 生命变化: 我方 7 -> 4 (-3) [来自 Unknown#84177 [R, 瞬间]]
+[T17 结束] 敌方 施放: Melt Through
+[T17 结束] 伤害: Melt Through 对 我方 cureall 造成 3 点伤害
+[T17 结束] 敌方 结算进坟场: Melt Through
+[T17 结束] 生命变化: 我方 7 -> 4 (-3) [来自 Melt Through]
 [T17 结束] 敌方 异能结算: Chandra's Pyreling
 
 --- Turn 18 [敌方 J3romee] ---

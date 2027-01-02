@@ -37,12 +37,12 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 
 --- Turn 5 [敌方 Spencerhauk] ---
 [T5 主1] 敌方 下地: Shipwreck Marsh
-[T5 主1] 敌方 施放: Unknown#81215 [U, 生物, Zombie, 2/1]
-[T5 主1] 敌方 结算进场: Unknown#81215 [U, 生物, Zombie, 2/1]
+[T5 主1] 敌方 施放: A-Stitched Assistant
+[T5 主1] 敌方 结算进场: A-Stitched Assistant
 [T5 主1] 敌方 异能结算: Champion of the Perished
 [T5 主1] 指示物: Champion of the Perished +1 指示物#1
-[T5 主1] 敌方 异能结算: Unknown#81215 [U, 生物, Zombie, 2/1]
-[T5 主1] 敌方 牺牲: Wretched Throng [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+[T5 主1] 敌方 异能结算: A-Stitched Assistant
+[T5 主1] 敌方 牺牲: Wretched Throng [来自 A-Stitched Assistant]
 [T5 主1] 我方 施放: Fading Hope
 [T5 主1] 敌方 的 Champion of the Perished 从战场回到手牌 [来自 Fading Hope]
 [T5 主1] 展示卡牌 (敌方): [Champion of the Perished]
@@ -51,8 +51,8 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 [T5 主1] 敌方 异能结算: Wretched Throng
 [T5 主1] 展示卡牌 (敌方): [Wretched Throng]
 [T5 主1] 敌方 洗牌库 [来自 Wretched Throng]
-[T5 主1] 敌方 异能结算: Unknown#81215 [U, 生物, Zombie, 2/1]
-[T5 主1] 未知 占卜: 放牌库顶 2 张, 放牌库底 0 张 [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+[T5 主1] 敌方 异能结算: A-Stitched Assistant
+[T5 主1] 未知 占卜: 放牌库顶 2 张, 放牌库底 0 张 [来自 A-Stitched Assistant]
 [T5 主1] 敌方 施放: Champion of the Perished
 [T5 主1] 敌方 结算进场: Champion of the Perished
 
@@ -70,9 +70,9 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 [T7 主1] 敌方 结算进场: Larder Zombie
 [T7 主1] 敌方 异能结算: Champion of the Perished
 [T7 主1] 指示物: Champion of the Perished +1 指示物#1
-[T7 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 2/1] 对 我方 cureall 造成 2 点伤害
+[T7 战斗伤害] 伤害: A-Stitched Assistant 对 我方 cureall 造成 2 点伤害
 [T7 战斗伤害] 伤害: Champion of the Perished 对 我方 cureall 造成 2 点伤害
-[T7 战斗伤害] 生命变化: 我方 18 -> 14 (-4) [来自 Unknown#81215 [U, 生物, Zombie, 2/1]]
+[T7 战斗伤害] 生命变化: 我方 18 -> 14 (-4) [来自 A-Stitched Assistant]
 
 --- Turn 8 [我方 cureall] ---
 [T8 抓牌] 我方 抓牌: Island
@@ -92,11 +92,11 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 --- Turn 10 [我方 cureall] ---
 [T10 抓牌] 我方 抓牌: Fading Hope
 [T10 主1] 我方 下地: Island
-[T10 主1] 我方 施放: Unknown#86755 [U, 瞬间, Adventure]
-[T10 主1] 我方 磨牌: Island [来自 Unknown#86755 [U, 瞬间, Adventure]]
-[T10 主1] 我方 磨牌: Surgical Extraction [来自 Unknown#86755 [U, 瞬间, Adventure]]
-[T10 主1] 我方 磨牌: Spell Pierce [来自 Unknown#86755 [U, 瞬间, Adventure]]
-[T10 主1] 我方 磨牌: Consider [来自 Unknown#86755 [U, 瞬间, Adventure]]
+[T10 主1] 我方 施放: Free the Fae
+[T10 主1] 我方 磨牌: Island [来自 Free the Fae]
+[T10 主1] 我方 磨牌: Surgical Extraction [来自 Free the Fae]
+[T10 主1] 我方 磨牌: Spell Pierce [来自 Free the Fae]
+[T10 主1] 我方 磨牌: Consider [来自 Free the Fae]
 [T10 主1] 我方 结算进入放逐区: Picklock Prankster // Free the Fae
 [T10 战斗伤害] 伤害: Haughty Djinn 对 敌方 Spencerhauk 造成 6 点伤害
 [T10 战斗伤害] 生命变化: 敌方 20 -> 14 (-6) [来自 Haughty Djinn]
@@ -147,8 +147,8 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 [T13 战斗开始] 我方 弃牌: Island [来自 Flow of Knowledge]
 [T13 战斗开始] 我方 弃牌: Island [来自 Flow of Knowledge]
 [T13 战斗开始] 我方 结算进坟场: Flow of Knowledge
-[T13 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 3/2] 对 Picklock Prankster // Free the Fae 造成 3 点伤害
-[T13 战斗伤害] 伤害: Picklock Prankster // Free the Fae 对 Unknown#81215 [U, 生物, Zombie, 3/2] 造成 1 点伤害
+[T13 战斗伤害] 伤害: A-Stitched Assistant 对 Picklock Prankster // Free the Fae 造成 3 点伤害
+[T13 战斗伤害] 伤害: Picklock Prankster // Free the Fae 对 A-Stitched Assistant 造成 1 点伤害
 [T13 战斗伤害] 我方 的 Picklock Prankster // Free the Fae 致命伤害死亡进坟场
 
 --- Turn 14 [我方 cureall] ---
@@ -173,13 +173,13 @@ Match ID : 46c179c3-5658-4b3a-ab26-e3c15d7379bc
 [T15 主1] 我方 牺牲: Tolarian Terror [来自 Liliana of the Veil]
 [T15 主1] 敌方 牺牲: Larder Zombie [来自 Geralf, Visionary Stitcher]
 [T15 主1] 敌方 异能结算: Geralf, Visionary Stitcher
-[T15 主1] 敌方 派出衍生物: Token [U, 生物, Zombie, 5/5] [来自 Geralf, Visionary Stitcher]
+[T15 主1] 敌方 派出衍生物: Zombie [来自 Geralf, Visionary Stitcher]
 [T15 主1] 敌方 异能结算: Champion of the Perished
 [T15 主1] 指示物: Champion of the Perished +1 指示物#1
 [T15 主1] 敌方 异能结算: Champion of the Perished
 [T15 主1] 指示物: Champion of the Perished +1 指示物#1
-[T15 战斗伤害] 伤害: Unknown#81215 [U, 生物, Zombie, 3/2] 对 我方 cureall 造成 3 点伤害
-[T15 战斗伤害] 生命变化: 我方 14 -> 11 (-3) [来自 Unknown#81215 [U, 生物, Zombie, 3/2]]
+[T15 战斗伤害] 伤害: A-Stitched Assistant 对 我方 cureall 造成 3 点伤害
+[T15 战斗伤害] 生命变化: 我方 14 -> 11 (-3) [来自 A-Stitched Assistant]
 
 --- Turn 16 [我方 cureall] ---
 [T16 抓牌] 我方 抓牌: Consider

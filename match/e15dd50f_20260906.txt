@@ -56,13 +56,13 @@ Match ID : e15dd50f-cd97-44c1-b98e-0930a89bedcc
 [T8 主1] 敌方 异能结算: Fabled Passage
 [T8 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Fabled Passage]
 [T8 主1] 敌方 洗牌库 [来自 Fabled Passage]
-[T8 主1] 敌方 施放: Unknown#90142 [R, 法术, Adventure]
+[T8 主1] 敌方 施放: Harried Dash
 [T8 主1] 敌方 结算进入放逐区: Steady Tortoise // Harried Dash
-[T8 主1] 敌方 派出衍生物: Token [W, 生物, Rabbit, 1/1] [来自 Unknown#90142 [R, 法术, Adventure]]
+[T8 主1] 敌方 派出衍生物: Rabbit [来自 Harried Dash]
 [T8 宣告攻击] 敌方 异能结算: Steady Tortoise // Harried Dash
-[T8 战斗伤害] 伤害: Token [W, 生物, Rabbit, 1/1] 对 Silverback Elder 造成 1 点伤害
-[T8 战斗伤害] 伤害: Silverback Elder 对 Token [W, 生物, Rabbit, 1/1] 造成 5 点伤害
-[T8 战斗伤害] 敌方 的 Token [W, 生物, Rabbit, 1/1] 致命伤害死亡进坟场
+[T8 战斗伤害] 伤害: Rabbit 对 Silverback Elder 造成 1 点伤害
+[T8 战斗伤害] 伤害: Silverback Elder 对 Rabbit 造成 5 点伤害
+[T8 战斗伤害] 敌方 的 Rabbit 致命伤害死亡进坟场
 
 --- Turn 9 [我方 cureall] ---
 [T9 抓牌] 我方 抓牌: Tail Swipe

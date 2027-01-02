@@ -32,7 +32,7 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T3 主1] 我方 结算进坟场: Consider
 [T3 主1] 敌方 结算进场: Dwynen's Elite
 [T3 主1] 敌方 异能结算: Dwynen's Elite
-[T3 主1] 敌方 派出衍生物: Token [G, 生物, Elf Warrior, 1/1] [来自 Dwynen's Elite]
+[T3 主1] 敌方 派出衍生物: Elf Warrior [来自 Dwynen's Elite]
 
 --- Turn 4 [我方 cureall] ---
 [T4 抓牌] 我方 抓牌: Surgical Extraction
@@ -45,7 +45,7 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T5 主1] 敌方 洗牌库 [来自 Bushwhack]
 [T5 主1] 敌方 结算进坟场: Bushwhack
 [T5 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
-[T5 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T5 战斗伤害] 伤害: Elf Warrior 对 我方 cureall 造成 1 点伤害
 [T5 战斗伤害] 生命变化: 我方 20 -> 17 (-3) [来自 Dwynen's Elite]
 
 --- Turn 6 [我方 cureall] ---
@@ -61,10 +61,10 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T7 主1] 我方 结算进坟场: Three Steps Ahead
 [T7 主1] 敌方 施放: Fauna Shaman
 [T7 主1] 敌方 结算进场: Fauna Shaman
-[T7 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T7 战斗伤害] 伤害: Elf Warrior 对 我方 cureall 造成 1 点伤害
 [T7 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
 [T7 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
-[T7 战斗伤害] 生命变化: 我方 17 -> 13 (-4) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+[T7 战斗伤害] 生命变化: 我方 17 -> 13 (-4) [来自 Elf Warrior]
 
 --- Turn 8 [我方 cureall] ---
 [T8 抓牌] 我方 抓牌: Consider
@@ -76,11 +76,11 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T9 宣告攻击] 我方 刺探置入坟场: Island [来自 Consider]
 [T9 宣告攻击] 我方 抓牌: Island [来自 Consider]
 [T9 宣告攻击] 我方 结算进坟场: Consider
-[T9 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T9 战斗伤害] 伤害: Elf Warrior 对 我方 cureall 造成 1 点伤害
 [T9 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
 [T9 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
 [T9 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
-[T9 战斗伤害] 生命变化: 我方 13 -> 8 (-5) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+[T9 战斗伤害] 生命变化: 我方 13 -> 8 (-5) [来自 Elf Warrior]
 
 --- Turn 10 [我方 cureall] ---
 [T10 抓牌] 我方 抓牌: Sleight of Hand
@@ -89,7 +89,7 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T10 主1] 我方 结算进坟场: Sleight of Hand
 
 --- Turn 11 [敌方 lrvro] ---
-[T11 主1] 敌方 弃牌: Unknown#97672 [G, 生物, Elf Druid] [来自 Fauna Shaman]
+[T11 主1] 敌方 弃牌: Incubation Druid [来自 Fauna Shaman]
 [T11 主1] 敌方 异能结算: Fauna Shaman
 [T11 主1] 展示卡牌 (敌方): [Allosaurus Shepherd]
 [T11 主1] 敌方 洗牌库 [来自 Fauna Shaman]
@@ -107,10 +107,10 @@ Match ID : 38fd042c-5bc8-490c-9243-3d1041e02348
 [T11 主1] 敌方 的 Ouroboroid 从战场回到手牌 [来自 Fading Hope]
 [T11 主1] 我方 结算进坟场: Fading Hope
 [T11 主1] 展示卡牌 (敌方): [Ouroboroid]
-[T11 战斗伤害] 伤害: Token [G, 生物, Elf Warrior, 1/1] 对 我方 cureall 造成 1 点伤害
+[T11 战斗伤害] 伤害: Elf Warrior 对 我方 cureall 造成 1 点伤害
 [T11 战斗伤害] 伤害: Elvish Mystic 对 我方 cureall 造成 1 点伤害
 [T11 战斗伤害] 伤害: Dwynen's Elite 对 我方 cureall 造成 2 点伤害
-[T11 战斗伤害] 生命变化: 我方 8 -> 4 (-4) [来自 Token [G, 生物, Elf Warrior, 1/1]]
+[T11 战斗伤害] 生命变化: 我方 8 -> 4 (-4) [来自 Elf Warrior]
 
 --- Turn 12 [我方 cureall] ---
 [T12 抓牌] 我方 抓牌: Essence Scatter

@@ -30,13 +30,13 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 
 --- Turn 4 [我方 cureall] ---
 [T4 抓牌] 我方 抓牌: Ocelot Pride
-[T4 主1] 我方 下地: Branchloft Pathway // Boulderloft Pathway (背面)
+[T4 主1] 我方 下地: Boulderloft Pathway
 [T4 主1] 我方 施放: Essence Channeler
 [T4 主1] 我方 结算进场: Essence Channeler
 
 --- Turn 5 [敌方 Pomatski] ---
 [T5 主1] 敌方 下地: Swamp
-[T5 主1] 敌方 施放: Unknown#92197 [B, 结界, Room]
+[T5 主1] 敌方 施放: Unholy Annex
 [T5 主1] 敌方 结算进场: Unholy Annex // Ritual Chamber
 [T5 结束] 敌方 异能结算: Unholy Annex // Ritual Chamber
 [T5 结束] 生命变化: 敌方 20 -> 18 (-2) [来自 Unholy Annex // Ritual Chamber]
@@ -58,7 +58,7 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T6 战斗伤害] 伤害: Essence Channeler 对 敌方 Pomatski 造成 3 点伤害
 [T6 战斗伤害] 生命变化: 敌方 18 -> 15 (-3) [来自 Essence Channeler]
 [T6 结束] 我方 异能结算: Ocelot Pride
-[T6 结束] 我方 派出衍生物: Token [W, 生物, Cat, 1/1] [来自 Ocelot Pride]
+[T6 结束] 我方 派出衍生物: Cat [来自 Ocelot Pride]
 
 --- Turn 7 [敌方 Pomatski] ---
 [T7 主1] 敌方 下地: Swamp
@@ -67,7 +67,7 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T7 主1] 敌方 异能结算: The Meathook Massacre
 [T7 主1] 我方 的 Essence Channeler 防御力归零进坟场
 [T7 主1] 我方 的 Ocelot Pride 防御力归零进坟场
-[T7 主1] 我方 的 Token [W, 生物, Cat, -1/-1] 防御力归零进坟场
+[T7 主1] 我方 的 Cat 防御力归零进坟场
 [T7 主1] 敌方 异能结算: The Meathook Massacre
 [T7 主1] 生命变化: 敌方 15 -> 16 (+1) [来自 The Meathook Massacre]
 [T7 主1] 敌方 异能结算: The Meathook Massacre
@@ -83,21 +83,21 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T8 主1] 我方 施放: Way of the Mentor
 [T8 主1] 我方 结算进场: Way of the Mentor
 [T8 主1] 我方 异能结算: Way of the Mentor
-[T8 主1] 我方 派出衍生物: Token [U, 鹏洛客, Jace] [来自 Way of the Mentor]
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚5] +5 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] -3 忠诚
-[T8 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚2]
-[T8 主1] 我方 抓牌: Enduring Innocence [来自 Token [U, 鹏洛客, Jace, 忠诚2]]
+[T8 主1] 我方 派出衍生物: Jace [来自 Way of the Mentor]
+[T8 主1] 指示物: Jace +5 忠诚
+[T8 主1] 指示物: Jace -3 忠诚
+[T8 主1] 我方 异能结算: Jace
+[T8 主1] 我方 抓牌: Enduring Innocence [来自 Jace]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 生命变化: 我方 21 -> 22 (+1) [来自 Ajani Resolute]
 [T8 主1] 我方 异能结算: Ajani Resolute
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
 [T8 主1] 我方 异能结算: Way of the Mentor
 [T8 主1] 指示物: Ajani Resolute +1 忠诚
-[T8 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
+[T8 主1] 指示物: Jace +1 忠诚
 
 --- Turn 9 [敌方 Pomatski] ---
-[T9 主1] 敌方 施放: Unknown#92197 [B, 结界, Room]
+[T9 主1] 敌方 施放: Unholy Annex
 [T9 主1] 敌方 结算进场: Unholy Annex // Ritual Chamber
 [T9 主1] 敌方 施放: Warlock Class
 [T9 主1] 敌方 结算进场: Warlock Class
@@ -114,26 +114,26 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T10 主1] 我方 结算进场: Gala Greeters
 [T10 主1] 指示物: Ajani Resolute -4 忠诚
 [T10 主1] 我方 异能结算: Ajani Resolute
-[T10 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T10 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
 [T10 主1] 我方 施放选项: 模式选择 (ability#58847)
 [T10 主1] 我方 异能结算: Gala Greeters
 [T10 主1] 生命变化: 我方 21 -> 23 (+2) [来自 Gala Greeters]
 [T10 主1] 我方 异能结算: Ajani Resolute
 [T10 主1] 指示物: Ajani Resolute +1 忠诚
-[T10 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
-[T10 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
+[T10 主1] 我方 异能结算: Ajani's Pridemate
+[T10 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T10 主1] 我方 异能结算: Way of the Mentor
 [T10 主1] 指示物: Ajani Resolute +1 忠诚
-[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚4] +1 忠诚
-[T10 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚1] -3 忠诚
-[T10 主1] 我方 异能结算: Token [U, 鹏洛客, Jace, 忠诚1]
-[T10 主1] 我方 抓牌: Razorverge Thicket [来自 Token [U, 鹏洛客, Jace, 忠诚1]]
+[T10 主1] 指示物: Jace +1 忠诚
+[T10 主1] 指示物: Jace -3 忠诚
+[T10 主1] 我方 异能结算: Jace
+[T10 主1] 我方 抓牌: Razorverge Thicket [来自 Jace]
 [T10 主1] 我方 下地: Razorverge Thicket
 
 --- Turn 11 [敌方 Pomatski] ---
 [T11 主1] 敌方 施放: Bloodletter of Aclazotz
 [T11 主1] 敌方 结算进场: Bloodletter of Aclazotz
-[T11 主1] 敌方 下地: Agadeem's Awakening // Agadeem, the Undercrypt (背面)
+[T11 主1] 敌方 下地: Agadeem, the Undercrypt
 [T11 主1] 我方 施放: Erode
 [T11 主1] 敌方 的 Bloodletter of Aclazotz 被消灭进坟场 [来自 Erode]
 [T11 主1] 敌方 Swamp: 牌库 -> 战场 (Put) [来自 Erode]
@@ -141,7 +141,7 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T11 主1] 我方 结算进坟场: Erode
 [T11 主1] 敌方 异能结算: The Meathook Massacre
 [T11 主1] 生命变化: 我方 23 -> 22 (-1) [来自 The Meathook Massacre]
-[T11 主1] 敌方 异能结算: 触发源(Unknown#96296)
+[T11 主1] 敌方 异能结算: Start Your Engines!
 [T11 结束] 敌方 异能结算: Warlock Class
 [T11 结束] 生命变化: 我方 22 -> 21 (-1) [来自 Warlock Class]
 [T11 结束] 敌方 异能结算: Unholy Annex // Ritual Chamber
@@ -159,24 +159,24 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T12 主1] 生命变化: 我方 21 -> 23 (+2) [来自 Gala Greeters]
 [T12 主1] 我方 异能结算: Ajani Resolute
 [T12 主1] 指示物: Ajani Resolute +1 忠诚
-[T12 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
-[T12 主1] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
+[T12 主1] 我方 异能结算: Ajani's Pridemate
+[T12 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T12 主1] 我方 异能结算: Way of the Mentor
 [T12 主1] 指示物: Ajani Resolute +1 忠诚
-[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚2] +1 忠诚
+[T12 主1] 指示物: Jace +1 忠诚
 [T12 主1] 我方 异能结算: Ajani Resolute
 [T12 主1] 生命变化: 我方 23 -> 24 (+1) [来自 Ajani Resolute]
 [T12 主1] 我方 异能结算: Ajani Resolute
 [T12 主1] 指示物: Ajani Resolute +1 忠诚
-[T12 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 5/5]
-[T12 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T12 主1] 我方 异能结算: Ajani's Pridemate
+[T12 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T12 主1] 我方 异能结算: Way of the Mentor
 [T12 主1] 指示物: Ajani Resolute +1 忠诚
-[T12 主1] 指示物: Token [U, 鹏洛客, Jace, 忠诚3] +1 忠诚
-[T12 主1] 指示物: Token [U, 鹏洛客, Jace] -3 忠诚
-[T12 主1] 我方 的 Token [U, 鹏洛客, Jace] 忠诚归零进坟场
-[T12 主1] 我方 异能结算: Token [U, 鹏洛客, Jace]
-[T12 主1] 我方 抓牌: Soul Warden [来自 Token [U, 鹏洛客, Jace]]
+[T12 主1] 指示物: Jace +1 忠诚
+[T12 主1] 指示物: Jace -3 忠诚
+[T12 主1] 我方 的 Jace 忠诚归零进坟场
+[T12 主1] 我方 异能结算: Jace
+[T12 主1] 我方 抓牌: Soul Warden [来自 Jace]
 [T12 主1] 我方 施放: Soul Warden
 [T12 主1] 我方 结算进场: Soul Warden
 [T12 主1] 我方 施放选项: 模式选择 (ability#60590)
@@ -185,7 +185,7 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T12 主1] 我方 异能结算: Enduring Innocence
 [T12 主1] 我方 抓牌: Brushland [来自 Enduring Innocence]
 [T12 战斗伤害] 伤害: Gala Greeters 对 敌方 Pomatski 造成 2 点伤害
-[T12 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 5/5] 对 敌方 Pomatski 造成 5 点伤害
+[T12 战斗伤害] 伤害: Ajani's Pridemate 对 敌方 Pomatski 造成 5 点伤害
 [T12 战斗伤害] 生命变化: 敌方 8 -> 1 (-7) [来自 Gala Greeters]
 
 --- Turn 13 [敌方 Pomatski] ---
@@ -207,13 +207,13 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T13 主1] 生命变化: 我方 24 -> 25 (+1) [来自 Soul Warden]
 [T13 主1] 我方 异能结算: Ajani Resolute
 [T13 主1] 指示物: Ajani Resolute +1 忠诚
-[T13 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
-[T13 主1] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
+[T13 主1] 我方 异能结算: Ajani's Pridemate
+[T13 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T13 主1] 我方 异能结算: Way of the Mentor
 [T13 主1] 指示物: Ajani Resolute +1 忠诚
 [T13 结束] 敌方 异能结算: Warlock Class
 [T13 结束] 生命变化: 我方 25 -> 23 (-2) [来自 Warlock Class]
-[T13 结束] 敌方 异能结算: 触发源(Unknown#96296)
+[T13 结束] 敌方 异能结算: Start Your Engines!
 [T13 结束] 敌方 异能结算: Unholy Annex // Ritual Chamber
 [T13 结束] 生命变化: 敌方 2 -> 4 (+2) [来自 Unholy Annex // Ritual Chamber]
 [T13 结束] 生命变化: 我方 23 -> 19 (-4) [来自 Unholy Annex // Ritual Chamber]
@@ -226,24 +226,24 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T14 主1] 我方 下地: Hushwood Verge
 [T14 主1] 指示物: Ajani Resolute -4 忠诚
 [T14 主1] 我方 异能结算: Ajani Resolute
-[T14 主1] 我方 派出衍生物: Token [W, 生物, Cat Soldier, 2/2] [来自 Ajani Resolute]
+[T14 主1] 我方 派出衍生物: Ajani's Pridemate [来自 Ajani Resolute]
 [T14 主1] 我方 施放选项: 模式选择 (ability#58847)
 [T14 主1] 我方 异能结算: Gala Greeters
 [T14 主1] 生命变化: 我方 15 -> 17 (+2) [来自 Gala Greeters]
 [T14 主1] 我方 异能结算: Ajani Resolute
 [T14 主1] 指示物: Ajani Resolute +1 忠诚
-[T14 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 3/3]
-[T14 主1] 指示物: Token [W, 生物, Cat Soldier, 3/3] +1 指示物#1
-[T14 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 7/7]
-[T14 主1] 指示物: Token [W, 生物, Cat Soldier, 7/7] +1 指示物#1
+[T14 主1] 我方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T14 主1] 我方 异能结算: Ajani's Pridemate
+[T14 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T14 主1] 我方 异能结算: Way of the Mentor
 [T14 主1] 指示物: Ajani Resolute +1 忠诚
 [T14 主1] 我方 异能结算: Enduring Innocence
 [T14 主1] 我方 抓牌: Altar of the Brood [来自 Enduring Innocence]
 [T14 主1] 我方 施放: Altar of the Brood
 [T14 主1] 我方 结算进场: Altar of the Brood
-[T14 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 7/7] 对 Bloodletter of Aclazotz 造成 7 点伤害
-[T14 战斗伤害] 伤害: Bloodletter of Aclazotz 对 Token [W, 生物, Cat Soldier, 7/7] 造成 2 点伤害
+[T14 战斗伤害] 伤害: Ajani's Pridemate 对 Bloodletter of Aclazotz 造成 7 点伤害
+[T14 战斗伤害] 伤害: Bloodletter of Aclazotz 对 Ajani's Pridemate 造成 2 点伤害
 [T14 战斗伤害] 伤害: Gala Greeters 对 敌方 Pomatski 造成 2 点伤害
 [T14 战斗伤害] 伤害: Enduring Innocence 对 敌方 Pomatski 造成 2 点伤害
 [T14 战斗伤害] 敌方 的 Bloodletter of Aclazotz 致命伤害死亡进坟场
@@ -253,10 +253,10 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T14 战斗伤害] 生命变化: 我方 19 -> 18 (-1) [来自 The Meathook Massacre]
 [T14 战斗伤害] 我方 异能结算: Ajani Resolute
 [T14 战斗伤害] 指示物: Ajani Resolute +1 忠诚
-[T14 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 4/4]
-[T14 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 4/4] +1 指示物#1
-[T14 战斗伤害] 我方 异能结算: Token [W, 生物, Cat Soldier, 8/8]
-[T14 战斗伤害] 指示物: Token [W, 生物, Cat Soldier, 8/8] +1 指示物#1
+[T14 战斗伤害] 我方 异能结算: Ajani's Pridemate
+[T14 战斗伤害] 指示物: Ajani's Pridemate +1 指示物#1
+[T14 战斗伤害] 我方 异能结算: Ajani's Pridemate
+[T14 战斗伤害] 指示物: Ajani's Pridemate +1 指示物#1
 [T14 战斗伤害] 我方 异能结算: Way of the Mentor
 [T14 战斗伤害] 指示物: Ajani Resolute +1 忠诚
 
@@ -272,8 +272,8 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T15 主1] 敌方 异能结算: The Meathook Massacre
 [T15 主1] 生命变化: 敌方 2 -> 3 (+1) [来自 The Meathook Massacre]
 [T15 主1] 指示物: Gala Greeters +1 指示物#1
-[T15 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
-[T15 主1] 指示物: Token [W, 生物, Cat Soldier, 5/5] +1 指示物#1
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T15 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T15 主1] 我方 结算进坟场: Duty Beyond Death
 [T15 主1] 敌方 结算进场: Deep-Cavern Bat
 [T15 主1] 敌方 异能结算: Deep-Cavern Bat
@@ -284,7 +284,7 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T15 主1] 敌方 异能结算: Deep-Cavern Bat
 [T15 结束] 敌方 异能结算: Warlock Class
 [T15 结束] 生命变化: 我方 18 -> 16 (-2) [来自 Warlock Class]
-[T15 结束] 敌方 异能结算: 触发源(Unknown#96296)
+[T15 结束] 敌方 异能结算: Start Your Engines!
 [T15 结束] 敌方 异能结算: Unholy Annex // Ritual Chamber
 [T15 结束] 生命变化: 敌方 3 -> 5 (+2) [来自 Unholy Annex // Ritual Chamber]
 [T15 结束] 生命变化: 我方 16 -> 12 (-4) [来自 Unholy Annex // Ritual Chamber]
@@ -306,22 +306,22 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T16 主1] 生命变化: 我方 8 -> 10 (+2) [来自 Gala Greeters]
 [T16 主1] 我方 异能结算: Ajani Resolute
 [T16 主1] 指示物: Ajani Resolute +1 忠诚
-[T16 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 6/6]
-[T16 主1] 指示物: Token [W, 生物, Cat Soldier, 6/6] +1 指示物#1
-[T16 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 10/10]
-[T16 主1] 指示物: Token [W, 生物, Cat Soldier, 10/10] +1 指示物#1
+[T16 主1] 我方 异能结算: Ajani's Pridemate
+[T16 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T16 主1] 我方 异能结算: Ajani's Pridemate
+[T16 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T16 主1] 我方 异能结算: Way of the Mentor
 [T16 主1] 指示物: Ajani Resolute +1 忠诚
 [T16 主1] 我方 异能结算: Enduring Innocence
 [T16 主1] 我方 抓牌: Prismatic Vista [来自 Enduring Innocence]
 [T16 主1] 指示物: Ajani Resolute -10 忠诚
 [T16 主1] 我方 异能结算: Ajani Resolute
-[T16 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 8/8] 对 Deep-Cavern Bat 造成 8 点伤害
+[T16 战斗伤害] 伤害: Ajani's Pridemate 对 Deep-Cavern Bat 造成 8 点伤害
 [T16 战斗伤害] 伤害: Gala Greeters 对 Bloodletter of Aclazotz 造成 5 点伤害
-[T16 战斗伤害] 伤害: Token [W, 生物, Cat Soldier, 12/12] 对 Deep-Cavern Bat 造成 12 点伤害
-[T16 战斗伤害] 伤害: Deep-Cavern Bat 对 Token [W, 生物, Cat Soldier, 8/8] 造成 1 点伤害
+[T16 战斗伤害] 伤害: Ajani's Pridemate 对 Deep-Cavern Bat 造成 12 点伤害
+[T16 战斗伤害] 伤害: Deep-Cavern Bat 对 Ajani's Pridemate 造成 1 点伤害
 [T16 战斗伤害] 伤害: Bloodletter of Aclazotz 对 Gala Greeters 造成 2 点伤害
-[T16 战斗伤害] 伤害: Deep-Cavern Bat 对 Token [W, 生物, Cat Soldier, 12/12] 造成 1 点伤害
+[T16 战斗伤害] 伤害: Deep-Cavern Bat 对 Ajani's Pridemate 造成 1 点伤害
 [T16 战斗伤害] 敌方 的 Deep-Cavern Bat 致命伤害死亡进坟场
 [T16 战斗伤害] 敌方 的 Bloodletter of Aclazotz 致命伤害死亡进坟场
 [T16 战斗伤害] 敌方 的 Deep-Cavern Bat 致命伤害死亡进坟场
@@ -341,10 +341,10 @@ Match ID : 64a4d757-6b3d-4d41-8987-af7d7492b466
 [T17 主1] 生命变化: 我方 7 -> 8 (+1) [来自 Soul Warden]
 [T17 主1] 我方 异能结算: Ajani Resolute
 [T17 主1] 指示物: Ajani Resolute +1 忠诚
-[T17 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 9/9]
-[T17 主1] 指示物: Token [W, 生物, Cat Soldier, 9/9] +1 指示物#1
-[T17 主1] 我方 异能结算: Token [W, 生物, Cat Soldier, 13/13]
-[T17 主1] 指示物: Token [W, 生物, Cat Soldier, 13/13] +1 指示物#1
+[T17 主1] 我方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
+[T17 主1] 我方 异能结算: Ajani's Pridemate
+[T17 主1] 指示物: Ajani's Pridemate +1 指示物#1
 [T17 主1] 我方 异能结算: Way of the Mentor
 [T17 主1] 指示物: Ajani Resolute +1 忠诚
 [T17 主1] 敌方 异能结算: Gray Merchant of Asphodel
